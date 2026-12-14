@@ -1,0 +1,2757 @@
+{
+  "as_of": "2026-12-14",
+  "bucket": "luma-past-papers",
+  "subject": "Information & Communication Technology",
+  "rights_holder": "Department of Examinations, Sri Lanka",
+  "redistribution_permission": "Project owner confirmed that permission covers ICT question papers in English, Tamil and Sinhala, including R2 storage and app delivery.",
+  "records": [
+    {
+      "id": "ict-2026-en",
+      "year": 2026,
+      "label_year": "2026",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2026 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2026/en/ict-2026-en.pdf",
+      "bytes": 1185832,
+      "pages": 25,
+      "sha256": "db0d05447a9f2cfadffd6c49e3115915ec16c29232c6a59f882b37c371fb6297",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2026/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2026/AL-ICT-2026-Paper-1-English-Medium-itguru.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2026/",
+          "pdf_url": "https://itguru.lk/pastpapers/2026/AL-ICT-2026-Paper-1-English-Medium-itguru.pdf",
+          "pdf_pages": "1-11"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2026/",
+          "pdf_url": "https://itguru.lk/pastpapers/2026/AL-ICT-2026-Paper-2-English-Medium-itguru.pdf",
+          "pdf_pages": "1-14"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2026-si",
+      "year": 2026,
+      "label_year": "2026",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2026 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2026/si/ict-2026-si.pdf",
+      "bytes": 6440080,
+      "pages": 25,
+      "sha256": "369fa5f5b341504165cc2323cd78a9ce27fae322a487c8c4605ec28c1ed4b83a",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2026-al-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2026-al-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2026-al-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2026-al-ict-paper.pdf",
+          "pdf_pages": "1-11,13-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2026-ta",
+      "year": 2026,
+      "label_year": "2026",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2026 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2026/ta/ict-2026-ta.pdf",
+      "bytes": 7138158,
+      "pages": 26,
+      "sha256": "f1cc6849aacaa91c631aafa3dd427b308fafe87483453c1e8b8d6a368fe683b9",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2026-al-ict-past-paper-tamil-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2026/2026-al-ict-past-paper-tamil-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2026-al-ict-past-paper-tamil-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2026/2026-al-ict-past-paper-tamil-medium.pdf",
+          "pdf_pages": "1-11,13-27"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2026-en-marking-scheme",
+      "year": 2026,
+      "label_year": "2026",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2026 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2026/en/ict-2026-en-marking-scheme.pdf",
+      "bytes": 113831,
+      "pages": 19,
+      "sha256": "934bca2e71296255936cc6b419d09f413166fd64f2fd1da251e726c4f64e50e9",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2026/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2026/AL-ICT-2026-Model-Marking-Scheme-v2-English-Medium-itguru.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-en",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2025/en/ict-2025-en.pdf",
+      "bytes": 2263914,
+      "pages": 24,
+      "sha256": "be89e76617a41abee073c3e11c146fbb8241b7196a17ac8bbcfe8686ccdd73ba",
+      "source_name": "Paper Vault / itguru.lk",
+      "source_url": "https://papervault.edu.lk/2025-al-ict-past-paper-english-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/english/2025/2025-al-ict-past-paper-english-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2025-al-ict-past-paper-english-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/english/2025/2025-al-ict-past-paper-english-medium.pdf",
+          "pdf_pages": "1-10"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2025/",
+          "pdf_url": "https://itguru.lk/pastpapers/2025/AL-ICT-2025-Paper-2-English-Medium-itguru-by-Teran-Subasinghe.pdf",
+          "pdf_pages": "1-14"
+        }
+      ],
+      "provenance_notes": "Paper I comes from the exam scan. Paper II is the complete 14-page question section reproduced in the Department marking scheme.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-si",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2025/si/ict-2025-si.pdf",
+      "bytes": 1566057,
+      "pages": 24,
+      "sha256": "204a13c4e0069532aa98db194498b7b76f6408beac064103883fcf4a3fd4a7f9",
+      "source_name": "Tech Logic LK / AL Api Education",
+      "source_url": "https://techlogiclk.com/2025-al-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2025-al-ict-paper-sinhala.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2025-al-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2025-al-ict-paper-sinhala.pdf",
+          "pdf_pages": "1-10"
+        },
+        {
+          "name": "AL Api Education",
+          "source_url": "https://alapiedu.com/Category/paper_hub/PaperSubject?paper_type=Past+Paper&search=&subject=ict",
+          "pdf_url": "https://alapiedu.com/Category/paper_hub/uploads/1775565867_y2025_AL_Ict_Sinhala_Mark_Scheme_Final.pdf",
+          "pdf_pages": "17-30"
+        }
+      ],
+      "provenance_notes": "Paper II includes the 14 official question pages reproduced in the Department marking scheme. Paper I comes from the exam scan.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-ta",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2025/ta/ict-2025-ta.pdf",
+      "bytes": 2056003,
+      "pages": 25,
+      "sha256": "1bad83e1f2c6c415b83c22e573368c05d2f5c3eceecfc844fa76da16d2d46a7e",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2025-al-ict-past-paper-tamil-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2025/2025-al-ict-past-paper-tamil-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2025-al-ict-past-paper-tamil-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2025/2025-al-ict-past-paper-tamil-medium.pdf",
+          "pdf_pages": "1-25"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-en-marking-scheme",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2025/en/ict-2025-en-marking-scheme.pdf",
+      "bytes": 14538596,
+      "pages": 74,
+      "sha256": "020114e80211013d9ee7699a3cd68293e17c361faa9ae4754a14aaef912f4056",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2025-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/50461/2025-a-l-gihani/130133/2025-al-ict-marking-scheme-english-medium-past-papers-wiki.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-si-marking-scheme",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2025/si/ict-2025-si-marking-scheme.pdf",
+      "bytes": 12470394,
+      "pages": 75,
+      "sha256": "45d935c39d78171e5bc79106c528511e934ee011d57933bf86b33653f6f4ef67",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2025-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/39724/2025-a-l-marking/108095/2025-al-ict-marking-sm-past-papers-wiki.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2025-ta-marking-scheme",
+      "year": 2025,
+      "label_year": "2025",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2025 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2025/ta/ict-2025-ta-marking-scheme.pdf",
+      "bytes": 15269043,
+      "pages": 88,
+      "sha256": "6680b675f1cc2f9975a180427e1a043254a453f397e258b4ca2e979d34c10e75",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2025-a-l-ict-marking-scheme-tamil-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/39724/2025-a-l-marking/105303/2025-al-ict-marking-tm-past-papers-wiki.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2024-en",
+      "year": 2024,
+      "label_year": "2024",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2024 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2024/en/ict-2024-en.pdf",
+      "bytes": 1693997,
+      "pages": 26,
+      "sha256": "51205cda365440d895afe4fddbc89db2f6c86b626801ed0987edfc769a91402d",
+      "source_name": "Ministry of Education e-Thaksalawa",
+      "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/51494/mod_resource/content/1/eal_ict_pp_p12_ans_2024.pdf",
+      "original_pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/51494/mod_resource/content/1/eal_ict_pp_p12_ans_2024.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/51494/mod_resource/content/1/eal_ict_pp_p12_ans_2024.pdf",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/51494/mod_resource/content/1/eal_ict_pp_p12_ans_2024.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2024-si",
+      "year": 2024,
+      "label_year": "2024",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2024 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2024/si/ict-2024-si.pdf",
+      "bytes": 3366285,
+      "pages": 26,
+      "sha256": "e04a41184afbd8d8f3f985ca39dcf0597222fbef215fdb0c7d7de363aa2b1307",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2024-al-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2024-al-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2024-al-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2024-al-ict-paper.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2024-ta",
+      "year": 2024,
+      "label_year": "2024",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2024 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2024/ta/ict-2024-ta.pdf",
+      "bytes": 20490112,
+      "pages": 28,
+      "sha256": "bf1721d9d37bb3124fd296491b382de3f99284d3549d1bb96e2f23f6c0894f4c",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/08/2024_al_-ict_tamil_-medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/08/2024_al_-ict_tamil_-medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-28"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2024-en-marking-scheme",
+      "year": 2024,
+      "label_year": "2024",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2024 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2024/en/ict-2024-en-marking-scheme.pdf",
+      "bytes": 3360331,
+      "pages": 31,
+      "sha256": "f274b88eb51c6d9c1aff95b099dc085496efcd4b00e3be67fc014687a76240e8",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2024/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2024/2024-AL-ICT-Paper-English-MarkingScheme-Full.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2024-ta-marking-scheme",
+      "year": 2024,
+      "label_year": "2024",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2024 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2024/ta/ict-2024-ta-marking-scheme.pdf",
+      "bytes": 21817018,
+      "pages": 29,
+      "sha256": "2988dde6b177d39d26f98af103225710b743d27057957fdf684d496865e67e58",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2024-a-l-ict-marking-scheme-tamil-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/27796/20232024-o-l/87836/2024-al-ict-marking-scheme-tamil-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2023-en",
+      "year": 2023,
+      "label_year": "2023 (2024)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2023 (2024) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2023/en/ict-2023-en.pdf",
+      "bytes": 14784285,
+      "pages": 23,
+      "sha256": "47699836df03867b301b8ff47f0419e420949005082402aadaccf1b4932f36bb",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2023/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2023/AL-ICT-2023-P1.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2023/",
+          "pdf_url": "https://itguru.lk/pastpapers/2023/AL-ICT-2023-P1.pdf",
+          "pdf_pages": "1-10"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2023/",
+          "pdf_url": "https://itguru.lk/pastpapers/2023/AL-ICT-2023-P2.pdf",
+          "pdf_pages": "1-13"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2023-si",
+      "year": 2023,
+      "label_year": "2023 (2024)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2023 (2024) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2023/si/ict-2023-si.pdf",
+      "bytes": 3292460,
+      "pages": 23,
+      "sha256": "81c052de9d25a631666f47abb31a70b43fd922c89fd9f7aa90930bba06a97d97",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2023-al-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2023-al-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2023-al-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2023-al-ict-paper.pdf",
+          "pdf_pages": "1-23"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2023-ta",
+      "year": 2023,
+      "label_year": "2023 (2024)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2023 (2024) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2023/ta/ict-2023-ta.pdf",
+      "bytes": 29119375,
+      "pages": 25,
+      "sha256": "448a8843cb3632780596d04be419ede1d36b1655925cdd878faf09653a7f1e94",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2023-al-ict-past-paper-tamil-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2023/2023-al-ict-past-paper-tamil-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2023-al-ict-past-paper-tamil-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2023/2023-al-ict-past-paper-tamil-medium.pdf",
+          "pdf_pages": "1-25"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2023-en-marking-scheme",
+      "year": 2023,
+      "label_year": "2023 (2024)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2023 (2024) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2023/en/ict-2023-en-marking-scheme.pdf",
+      "bytes": 12355336,
+      "pages": 38,
+      "sha256": "55338e554d1e3f8da68b429dba40362fe1e89e344cf67a34d8c158465aaa95bb",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2023/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2023/AL-ICT-2023-MarkingScheme.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2023-si-marking-scheme",
+      "year": 2023,
+      "label_year": "2023 (2024)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2023 (2024) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2023/si/ict-2023-si-marking-scheme.pdf",
+      "bytes": 33486633,
+      "pages": 69,
+      "sha256": "d80731758193e3ebbdbadf287e72ad25e316faca6ed7ed76c1b1fe7ddd4a563e",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/20232024-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/27430/20232024-al-marking/72518/20232024-al-ict-marking-scheme-sinhala-medium-2.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2022-en",
+      "year": 2022,
+      "label_year": "2022 (2023)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2022 (2023) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2022/en/ict-2022-en.pdf",
+      "bytes": 1056963,
+      "pages": 26,
+      "sha256": "7702617f04d45a9eb4fc6cd3b9be219ac98b5931e24dbbb0d3073710216cfbac",
+      "source_name": "School ICT",
+      "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+      "original_pdf_url": "https://schoolict.net/download/al%20past%20papers/2022%20al%20ict%20paper%20english.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "School ICT",
+          "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+          "pdf_url": "https://schoolict.net/download/al%20past%20papers/2022%20al%20ict%20paper%20english.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2022-si",
+      "year": 2022,
+      "label_year": "2022 (2023)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2022 (2023) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2022/si/ict-2022-si.pdf",
+      "bytes": 3358153,
+      "pages": 26,
+      "sha256": "a9b7c0cb1cb677d8e375bd649fd2bffbd5d458f7a085e248c9473efc947ec31b",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2022-al-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2022-al-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2022-al-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2022-al-ict-paper.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2022-ta",
+      "year": 2022,
+      "label_year": "2022 (2023)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2022 (2023) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2022/ta/ict-2022-ta.pdf",
+      "bytes": 1633048,
+      "pages": 26,
+      "sha256": "0aac57c55a39909d765342e3e1f87276cb119c2e67494d25d0f90228fdf787a5",
+      "source_name": "Ministry of Education e-Thaksalawa",
+      "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1683",
+      "original_pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1775/mod_resource/content/1/tal_ICT_pp_22%2823%29.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1683",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1775/mod_resource/content/1/tal_ICT_pp_22%2823%29.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2022-en-marking-scheme",
+      "year": 2022,
+      "label_year": "2022 (2023)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2022 (2023) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2022/en/ict-2022-en-marking-scheme.pdf",
+      "bytes": 1081137,
+      "pages": 31,
+      "sha256": "2fef837bfedd3db3f49ec7ec5e9f5561861f2a040498bf8c319c8f269ddf7903",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/20222023-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/64436/20222023-a-l-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2022-si-marking-scheme",
+      "year": 2022,
+      "label_year": "2022 (2023)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2022 (2023) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2022/si/ict-2022-si-marking-scheme.pdf",
+      "bytes": 1078354,
+      "pages": 31,
+      "sha256": "5a7798b7da929bbdc6d62f77a1e78447207ad9ade500d85116316f90763fa23f",
+      "source_name": "e-Kalvi",
+      "source_url": "https://e-kalvi.com/2022-2023-al-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://drive.google.com/uc?export=download&id=11Erxr4rk2M99Tzh1gui59Vjx1z9KUyvz",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-en",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2021/en/ict-2021-en.pdf",
+      "bytes": 3466794,
+      "pages": 25,
+      "sha256": "85b9492befd8d801ec136dae8a21a4327aeefc5614c074306a1df984c86b3e5a",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2021/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2021/2021-Paper1.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2021/",
+          "pdf_url": "https://itguru.lk/pastpapers/2021/2021-Paper1.pdf",
+          "pdf_pages": "1-12"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2021/",
+          "pdf_url": "https://itguru.lk/pastpapers/2021/2021-Paper2.pdf",
+          "pdf_pages": "1-13"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-si",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2021/si/ict-2021-si.pdf",
+      "bytes": 15174764,
+      "pages": 26,
+      "sha256": "bce1e1d643406a544a01db4ff5c1a6de8bf292eced9970ef4b309ebfec56f322",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2021-a-l-ict-paper/",
+      "original_pdf_url": "https://www.doenets.lk/images/resources/PAPA/20%20S_1765547143859.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2021-a-l-ict-paper/",
+          "pdf_url": "https://www.doenets.lk/images/resources/PAPA/20%20S_1765547143859.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-ta",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2021/ta/ict-2021-ta.pdf",
+      "bytes": 1153526,
+      "pages": 26,
+      "sha256": "0ead5261a299f6c302a841fe7275af44ee03ed8e02eab9295d27181a7ce687fd",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2021_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2021_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-en-marking-scheme",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2021/en/ict-2021-en-marking-scheme.pdf",
+      "bytes": 1564039,
+      "pages": 30,
+      "sha256": "1264d4e27b6cd47152d15b9dcf8a1204ffffc9e766377dc63edbb1bf33e6a7bc",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2021-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/18376/2021-a-l-markings/62023/2021-al-ict-marking-scheme-english-medium-2.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-si-marking-scheme",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2021/si/ict-2021-si-marking-scheme.pdf",
+      "bytes": 2251270,
+      "pages": 56,
+      "sha256": "0b0bf50d4a95578aeb9362abf570965907b0f208c95e38f62a55e642b90cd8c2",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2021-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58036/2021-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2021-ta-marking-scheme",
+      "year": 2021,
+      "label_year": "2021 (2022)",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2021 (2022) ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2021/ta/ict-2021-ta-marking-scheme.pdf",
+      "bytes": 2165055,
+      "pages": 56,
+      "sha256": "f106898e144f2f51f9af5e7ef760a22349297151de84491b4af32d0bf49c7ccb",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2021-a-l-ict-marking-scheme-tamil-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58041/2021-al-ict-marking-scheme-tamil-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-en-new",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/en/ict-2020-en-new.pdf",
+      "bytes": 1314233,
+      "pages": 23,
+      "sha256": "f0cc4364c213ecbe633933244c0260209c44fb3cd8e0ded28366bd469e8dfc0c",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2020-al-ict-past-paper-new-syllabus-english-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/english/2020/2020-al-ict-past-paper-new-syllabus-english-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2020-al-ict-past-paper-new-syllabus-english-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/english/2020/2020-al-ict-past-paper-new-syllabus-english-medium.pdf",
+          "pdf_pages": "1-23"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-en-old-excerpts",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": "Changed questions only",
+      "syllabus_variant": "Old",
+      "title": "2020 ICT — Changed questions from Papers I and II · Old Syllabus (partial scan)",
+      "r2_key": "past-papers/al/ict/2020/en/ict-2020-en-old-excerpts.pdf",
+      "bytes": 1587956,
+      "pages": 4,
+      "sha256": "1f5d5b2eace87985cca93939f1235adf800984437dc1acec3684a9074337cc40",
+      "source_name": "Department of Examinations, Sri Lanka",
+      "source_url": "https://doenets.lk/evaluationreports",
+      "original_pdf_url": "https://doenets.lk/images/resources/EVRE/20-ICT_English_NEW_OLD_1628844001390.PDF",
+      "evidence": "Official question-page extracts",
+      "sources": [
+        {
+          "name": "Department of Examinations, Sri Lanka",
+          "source_url": "https://doenets.lk/evaluationreports",
+          "pdf_url": "https://doenets.lk/images/resources/EVRE/20-ICT_English_NEW_OLD_1628844001390.PDF",
+          "pdf_pages": "53-54,56-57"
+        }
+      ],
+      "provenance_notes": "The Department published only the pages containing changes in the Old Syllabus marking report. Extracted those four question pages, omitting answer keys and marking instructions.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-si-new",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/si/ict-2020-si-new.pdf",
+      "bytes": 1608524,
+      "pages": 23,
+      "sha256": "38c22ec838f33853c8b0ef42d7ced27f36582d36e048ffb1bce7d471eb906707",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2020-al-ict-past-paper-new-syllabus-sinhala-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/sinhala/2020/2020-al-ict-past-paper-new-syllabus-sinhala-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2020-al-ict-past-paper-new-syllabus-sinhala-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/sinhala/2020/2020-al-ict-past-paper-new-syllabus-sinhala-medium.pdf",
+          "pdf_pages": "1-23"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-si-old-excerpts",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": "Changed questions only",
+      "syllabus_variant": "Old",
+      "title": "2020 ICT — Changed questions from Papers I and II · Old Syllabus (partial scan)",
+      "r2_key": "past-papers/al/ict/2020/si/ict-2020-si-old-excerpts.pdf",
+      "bytes": 465184,
+      "pages": 4,
+      "sha256": "b439af1684c2e1268723e311e6bc4b55b6df9589e76c653cb30d29f829217573",
+      "source_name": "Department of Examinations, Sri Lanka",
+      "source_url": "https://doenets.lk/evaluationreports",
+      "original_pdf_url": "https://www.doenets.lk/images/resources/EVRE/20-ict_sinhala_newold_1628844080974.pdf",
+      "evidence": "Official question-page extracts",
+      "sources": [
+        {
+          "name": "Department of Examinations, Sri Lanka",
+          "source_url": "https://doenets.lk/evaluationreports",
+          "pdf_url": "https://www.doenets.lk/images/resources/EVRE/20-ict_sinhala_newold_1628844080974.pdf",
+          "pdf_pages": "53-54,56-57"
+        }
+      ],
+      "provenance_notes": "The Department published only the pages containing changes in the Old Syllabus marking report. Extracted those four question pages, omitting answer keys and marking instructions.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-ta-new",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/ta/ict-2020-ta-new.pdf",
+      "bytes": 1488486,
+      "pages": 23,
+      "sha256": "07efeb839ef2ee6cd82d367abac761e43fd21fc7acaeb8bd4db40957a856fbe3",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2020_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2020_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-23"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-ta-old-excerpts",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": "Changed questions only",
+      "syllabus_variant": "Old",
+      "title": "2020 ICT — Changed questions from Papers I and II · Old Syllabus (partial scan)",
+      "r2_key": "past-papers/al/ict/2020/ta/ict-2020-ta-old-excerpts.pdf",
+      "bytes": 418591,
+      "pages": 4,
+      "sha256": "d30cf8adaf10bd9e337c35c9c0e83f2761f67b2bb5d7aea2d044beccb4097645",
+      "source_name": "Department of Examinations, Sri Lanka",
+      "source_url": "https://doenets.lk/evaluationreports",
+      "original_pdf_url": "https://doenets.lk/images/resources/EVRE/20-ict_%20tamil_oldnew_1628844122280.pdf",
+      "evidence": "Official question-page extracts",
+      "sources": [
+        {
+          "name": "Department of Examinations, Sri Lanka",
+          "source_url": "https://doenets.lk/evaluationreports",
+          "pdf_url": "https://doenets.lk/images/resources/EVRE/20-ict_%20tamil_oldnew_1628844122280.pdf",
+          "pdf_pages": "53-54,56-57"
+        }
+      ],
+      "provenance_notes": "The Department published only the pages containing changes in the Old Syllabus marking report. Extracted those four question pages, omitting answer keys and marking instructions.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-en-marking-scheme",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/en/ict-2020-en-marking-scheme.pdf",
+      "bytes": 7619908,
+      "pages": 31,
+      "sha256": "774a2d58a11daec025970442dc8cdf26e2f1646bb70e861339b1ca6c01f536dc",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2020-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22928/2020-a-l/62020/2020-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-si-new-marking-scheme",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/si/ict-2020-si-new-marking-scheme.pdf",
+      "bytes": 7785055,
+      "pages": 23,
+      "sha256": "83450d24977271eb76d7cbd0f18fe865b99135491423a451af4b6ff40ff17d4d",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2020-a-l-ict-marking-scheme-sinhala-medium-2/",
+      "original_pdf_url": "https://pastpapers.wiki/download/10404/2020-marking-a-l/62146/2020-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2020-si-old-marking-scheme",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "Old",
+      "title": "2020 ICT marking scheme · Old Syllabus",
+      "r2_key": "past-papers/al/ict/2020/si/ict-2020-si-old-marking-scheme.pdf",
+      "bytes": 1581436,
+      "pages": 4,
+      "sha256": "742e777fa924311af5b057d9f4b6af46e93154732495def7fdd66bc608728ce6",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2020-a-l-ict-marking-scheme-sinhala-medium-old-syllabus/",
+      "original_pdf_url": "https://pastpapers.wiki/download/10404/2020-marking-a-l/62151/2020-a-l-ict-marking-scheme-sinhala-medium-old-syllabus.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-en-new",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/en/ict-2019-en-new.pdf",
+      "bytes": 1035870,
+      "pages": 24,
+      "sha256": "0c4517662988a5f48bb3376b653ea11bc446c0dc72808d34c01829f07c309ec7",
+      "source_name": "Ajora Academy",
+      "source_url": "https://ajoraacademy.com/paper/AL/English-Medium/ICT-New-Syllabus/2019",
+      "original_pdf_url": "https://ajoraacademy.com/api/file/AL/English%20Medium/ICT%20%28New%20Syllabus%29/2019/AL-2019-ICT-English-New-ajoraacademy.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ajora Academy",
+          "source_url": "https://ajoraacademy.com/paper/AL/English-Medium/ICT-New-Syllabus/2019",
+          "pdf_url": "https://ajoraacademy.com/api/file/AL/English%20Medium/ICT%20%28New%20Syllabus%29/2019/AL-2019-ICT-English-New-ajoraacademy.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-en-old",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "Old",
+      "title": "2019 ICT — Papers I and II · Old Syllabus",
+      "r2_key": "past-papers/al/ict/2019/en/ict-2019-en-old.pdf",
+      "bytes": 1019936,
+      "pages": 24,
+      "sha256": "05e8d5197d62945b30a6ecae307126c61ddeae12c8fe67147ecbc40b73ce9593",
+      "source_name": "Ajora Academy",
+      "source_url": "https://ajoraacademy.com/paper/AL/English-Medium/ICT-Old-Syllabus/2019",
+      "original_pdf_url": "https://ajoraacademy.com/api/file/AL/English%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-English-Old-ajoraacademy.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ajora Academy",
+          "source_url": "https://ajoraacademy.com/paper/AL/English-Medium/ICT-Old-Syllabus/2019",
+          "pdf_url": "https://ajoraacademy.com/api/file/AL/English%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-English-Old-ajoraacademy.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-si-new",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/si/ict-2019-si-new.pdf",
+      "bytes": 5157574,
+      "pages": 23,
+      "sha256": "be3d149595600503bf3960e15c07d7c2e86cb247b1c3c7c07be80dcdd844b5b6",
+      "source_name": "Paper Vault / Ajora Academy",
+      "source_url": "https://papervault.edu.lk/2019-al-ict-past-paper-new-syllabus-sinhala-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/sinhala/2019/2019-al-ict-past-paper-new-syllabus-sinhala-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2019-al-ict-past-paper-new-syllabus-sinhala-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/sinhala/2019/2019-al-ict-past-paper-new-syllabus-sinhala-medium.pdf",
+          "pdf_pages": "1-10"
+        },
+        {
+          "name": "Ajora Academy",
+          "source_url": "https://ajoraacademy.com/paper/AL/Sinhala-Medium/ICT-New-Syllabus/2019",
+          "pdf_url": "https://ajoraacademy.com/api/file/AL/Sinhala%20Medium/ICT%20%28New%20Syllabus%29/2019/AL-2019-ICT-Sinhala-New-ajoraacademy.pdf",
+          "pdf_pages": "13"
+        },
+        {
+          "name": "Paper Vault",
+          "source_url": "https://papervault.edu.lk/2019-al-ict-past-paper-new-syllabus-sinhala-medium/",
+          "pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/sinhala/2019/2019-al-ict-past-paper-new-syllabus-sinhala-medium.pdf",
+          "pdf_pages": "11-22"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-si-old",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "Old",
+      "title": "2019 ICT — Papers I and II · Old Syllabus",
+      "r2_key": "past-papers/al/ict/2019/si/ict-2019-si-old.pdf",
+      "bytes": 1288064,
+      "pages": 24,
+      "sha256": "4a853774ebcdb788d44f2c76aba59f331b85e8e42662c585b362160d083dad6e",
+      "source_name": "Ajora Academy",
+      "source_url": "https://ajoraacademy.com/paper/AL/Sinhala-Medium/ICT-Old-Syllabus/2019",
+      "original_pdf_url": "https://ajoraacademy.com/api/file/AL/Sinhala%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-Sinhala-Old-ajoraacademy.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ajora Academy",
+          "source_url": "https://ajoraacademy.com/paper/AL/Sinhala-Medium/ICT-Old-Syllabus/2019",
+          "pdf_url": "https://ajoraacademy.com/api/file/AL/Sinhala%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-Sinhala-Old-ajoraacademy.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-ta-new",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT — Papers I and II · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/ta/ict-2019-ta-new.pdf",
+      "bytes": 2278048,
+      "pages": 24,
+      "sha256": "e40808550a95bb6ca370f06e5cdfc5130292fff9b2b41aa6ab77882e9ab5fc6a",
+      "source_name": "Ministry of Education e-Thaksalawa",
+      "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1664",
+      "original_pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1756/mod_resource/content/1/Tam_ICT_I%2CII_pp_AL_2019.PDF",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1664",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1756/mod_resource/content/1/Tam_ICT_I%2CII_pp_AL_2019.PDF",
+          "pdf_pages": "1-11,13-19,21-26"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-ta-old-partial",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II B"
+      ],
+      "section": "Paper II Part B only",
+      "syllabus_variant": "Old",
+      "title": "2019 ICT — Paper I and Paper II Part B · Old Syllabus (partial scan)",
+      "r2_key": "past-papers/al/ict/2019/ta/ict-2019-ta-old-partial.pdf",
+      "bytes": 1020929,
+      "pages": 17,
+      "sha256": "4e8ec25f56ad81d2024f3d111b789266c8933d6224a79bcf5c3415afc49f756e",
+      "source_name": "Ajora Academy",
+      "source_url": "https://ajoraacademy.com/paper/AL/Tamil-Medium/ICT-Old-Syllabus/2019",
+      "original_pdf_url": "https://ajoraacademy.com/api/file/AL/Tamil%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-Tamil-Old-ajoraacademy.pdf",
+      "evidence": "Official question-page extracts",
+      "sources": [
+        {
+          "name": "Ajora Academy",
+          "source_url": "https://ajoraacademy.com/paper/AL/Tamil-Medium/ICT-Old-Syllabus/2019",
+          "pdf_url": "https://ajoraacademy.com/api/file/AL/Tamil%20Medium/ICT%20%28Old%20Syllabus%29/2019/AL-2019-ICT-Tamil-Old-ajoraacademy.pdf",
+          "pdf_pages": "1-11,13-18"
+        }
+      ],
+      "provenance_notes": "Paper I is complete. Paper II contains only Part B (printed pages 9–14). The publisher copy omitted Part A.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-en-marking-scheme",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/en/ict-2019-en-marking-scheme.pdf",
+      "bytes": 1348018,
+      "pages": 17,
+      "sha256": "eb69d651f8c42cc20e63168d5429e37a26ebec96ac2d1008f7ccf8906f8d9f8d",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2019-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22920/2019-a-l/62015/2019-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-si-new-marking-scheme",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/si/ict-2019-si-new-marking-scheme.pdf",
+      "bytes": 4582073,
+      "pages": 20,
+      "sha256": "bdc8eeb52c7a83b5267ffbd03a46c81db28c774f4428e3b70c76cdd8016be852",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2019-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22920/2019-a-l/62136/2019-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-si-old-marking-scheme",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "Old",
+      "title": "2019 ICT marking scheme · Old Syllabus",
+      "r2_key": "past-papers/al/ict/2019/si/ict-2019-si-old-marking-scheme.pdf",
+      "bytes": 3148401,
+      "pages": 18,
+      "sha256": "ff329adf2fdb4594059c4ce8eeffa26f7630f2c7858e85f8ed128dc1ec52e3c1",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2019-a-l-ict-marking-scheme-sinhala-medium-old-syllabus/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22920/2019-a-l/62141/2019-a-l-ict-marking-scheme-sinhala-medium-old-syllabus.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2018-en",
+      "year": 2018,
+      "label_year": "2018",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2018 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2018/en/ict-2018-en.pdf",
+      "bytes": 4339864,
+      "pages": 24,
+      "sha256": "c8360a3be17b74c3c71c0edbf6450419810fc620604d0dd35d5f447975a3d80f",
+      "source_name": "School ICT",
+      "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+      "original_pdf_url": "https://schoolict.net/download/al%20past%20papers/2018%20al%20ict%20paper%20english.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "School ICT",
+          "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+          "pdf_url": "https://schoolict.net/download/al%20past%20papers/2018%20al%20ict%20paper%20english.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2018-si",
+      "year": 2018,
+      "label_year": "2018",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2018 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2018/si/ict-2018-si.pdf",
+      "bytes": 3756080,
+      "pages": 24,
+      "sha256": "4d3aa4ce8101457eb2b1ead8859cefb99b1145a475e7bb57f5ab0628a0f9e7f8",
+      "source_name": "School ICT",
+      "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+      "original_pdf_url": "https://schoolict.net/download/al%20past%20papers/2018%20al%20ict%20paper%20Sinhala.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "School ICT",
+          "source_url": "https://schoolict.net/download-gce-al-ict-past-papers-benefits-and-advantages-%F0%9F%93%8C/",
+          "pdf_url": "https://schoolict.net/download/al%20past%20papers/2018%20al%20ict%20paper%20Sinhala.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2018-ta",
+      "year": 2018,
+      "label_year": "2018",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2018 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2018/ta/ict-2018-ta.pdf",
+      "bytes": 977611,
+      "pages": 24,
+      "sha256": "eccdb7320d6dbc1854ea2aac44e59b25147d2f633c731bb11b896c89146d84ec",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2018_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2018_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-24"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2018-en-marking-scheme",
+      "year": 2018,
+      "label_year": "2018",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2018 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2018/en/ict-2018-en-marking-scheme.pdf",
+      "bytes": 9139742,
+      "pages": 42,
+      "sha256": "2c2c1c42cc3248ccb5c4c167f9659c155b733c76b532b8572e897e3e0a658cf5",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2018-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22915/2018-a-l/62010/2018-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2018-si-marking-scheme",
+      "year": 2018,
+      "label_year": "2018",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2018 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2018/si/ict-2018-si-marking-scheme.pdf",
+      "bytes": 2231471,
+      "pages": 38,
+      "sha256": "98b2b117624a7e9e335eed3f4f6b0d7688c10ac0792a0b63bf9285d861e945f2",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2018-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22915/2018-a-l/62131/2018-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2017-en",
+      "year": 2017,
+      "label_year": "2017",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2017 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2017/en/ict-2017-en.pdf",
+      "bytes": 570130,
+      "pages": 17,
+      "sha256": "30358866c01a1d596a124073b13dac48ae9b6230a05018686b7c3592fdd830bb",
+      "source_name": "Department of Examinations, Sri Lanka",
+      "source_url": "https://doenets.lk/pastpapers",
+      "original_pdf_url": "https://doenets.lk/documents/past-papers/20english0102-09262019192954.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Department of Examinations, Sri Lanka",
+          "source_url": "https://doenets.lk/pastpapers",
+          "pdf_url": "https://doenets.lk/documents/past-papers/20english0102-09262019192954.pdf",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2017-si",
+      "year": 2017,
+      "label_year": "2017",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2017 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2017/si/ict-2017-si.pdf",
+      "bytes": 704958,
+      "pages": 18,
+      "sha256": "d867d8647878a5d020543b4ac3ffb79428d08cafa03cf21e054d3cccf1f8fd7a",
+      "source_name": "Department of Examinations, Sri Lanka",
+      "source_url": "https://doenets.lk/pastpapers",
+      "original_pdf_url": "https://doenets.lk/documents/past-papers/20singhala0102-09262019192716.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Department of Examinations, Sri Lanka",
+          "source_url": "https://doenets.lk/pastpapers",
+          "pdf_url": "https://doenets.lk/documents/past-papers/20singhala0102-09262019192716.pdf",
+          "pdf_pages": "1-18"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2017-ta",
+      "year": 2017,
+      "label_year": "2017",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2017 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2017/ta/ict-2017-ta.pdf",
+      "bytes": 719073,
+      "pages": 18,
+      "sha256": "f47e52428404bde388ecb56d143a1e132e4ecf14211a5ed749cab3e5f75b3f49",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2017_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2017_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-18"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2017-en-marking-scheme",
+      "year": 2017,
+      "label_year": "2017",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2017 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2017/en/ict-2017-en-marking-scheme.pdf",
+      "bytes": 14669821,
+      "pages": 27,
+      "sha256": "2918eafae8ef1a502e3a6b23be069ad0986f4cd433764cdc58fdfb8467f0162b",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2017-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22700/2017-a-l/62005/2017-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2017-si-marking-scheme",
+      "year": 2017,
+      "label_year": "2017",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2017 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2017/si/ict-2017-si-marking-scheme.pdf",
+      "bytes": 8249039,
+      "pages": 11,
+      "sha256": "8caf36d169e9025f3510c29e327da8da60d3e8b4b868f44bf7eb366a291dc174",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2017-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22700/2017-a-l/62126/2017-al-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2016-en",
+      "year": 2016,
+      "label_year": "2016",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2016 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2016/en/ict-2016-en.pdf",
+      "bytes": 5094263,
+      "pages": 13,
+      "sha256": "a8875e3b7e9b52b9d56cc2dc4bf8d9d3e681d5fb28487522dd23e3da2d837b45",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2016/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2016/AL%20ICT%202016%20Paper%20I.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2016/",
+          "pdf_url": "https://itguru.lk/pastpapers/2016/AL%20ICT%202016%20Paper%20I.pdf",
+          "pdf_pages": "1-7"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2016/",
+          "pdf_url": "https://itguru.lk/pastpapers/2016/AL%20ICT%202016%20Paper%20II.pdf",
+          "pdf_pages": "1-6"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2016-si",
+      "year": 2016,
+      "label_year": "2016",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2016 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2016/si/ict-2016-si.pdf",
+      "bytes": 629207,
+      "pages": 16,
+      "sha256": "367ee1345f7d79c3d4529e02aa9112f0419344cd34964a2fdbc702b9dc86621c",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2016-a-l-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2016-a-l-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2016-a-l-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2016-a-l-ict-paper.pdf",
+          "pdf_pages": "1-16"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2016-ta",
+      "year": 2016,
+      "label_year": "2016",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2016 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2016/ta/ict-2016-ta.pdf",
+      "bytes": 639964,
+      "pages": 16,
+      "sha256": "25542893f8cac3f481c8e68b89fd3de9be05c16f4976ec553047cee465eb494c",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2016_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2016_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-16"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2016-en-marking-scheme",
+      "year": 2016,
+      "label_year": "2016",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2016 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2016/en/ict-2016-en-marking-scheme.pdf",
+      "bytes": 6768487,
+      "pages": 11,
+      "sha256": "a1e1a55caec11796f312e28b567c242cdedc1129e9332462fae07981e7bc76d2",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2016-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22697/2016-a-l/62000/2016-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2016-si-marking-scheme",
+      "year": 2016,
+      "label_year": "2016",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2016 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2016/si/ict-2016-si-marking-scheme.pdf",
+      "bytes": 5314361,
+      "pages": 9,
+      "sha256": "eeac28a750b445f062967f4b271254d4c04cda583e7bd26822f8b091b6f67df5",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2016-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22697/2016-a-l/62121/2016-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2015-en",
+      "year": 2015,
+      "label_year": "2015",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2015 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2015/en/ict-2015-en.pdf",
+      "bytes": 7060728,
+      "pages": 16,
+      "sha256": "522dea1ae308cd0e9add2cde6ad01e70d0d443eaf84eddae69b13d042d8f1f1e",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2015/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2015/AL%20ICT%202015%20Paper%20I.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2015/",
+          "pdf_url": "https://itguru.lk/pastpapers/2015/AL%20ICT%202015%20Paper%20I.pdf",
+          "pdf_pages": "1-8"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2015/",
+          "pdf_url": "https://itguru.lk/pastpapers/2015/AL%20ICT%202015%20Paper%20II.pdf",
+          "pdf_pages": "1-8"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2015-si",
+      "year": 2015,
+      "label_year": "2015",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2015 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2015/si/ict-2015-si.pdf",
+      "bytes": 943139,
+      "pages": 17,
+      "sha256": "5b272a4c838baec2bc1b90d329e43e17a97a6ed066119a3616d18590f6559b1c",
+      "source_name": "Tech Logic LK",
+      "source_url": "https://techlogiclk.com/2015-a-l-ict-paper/",
+      "original_pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2015-a-l-ict-paper.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Tech Logic LK",
+          "source_url": "https://techlogiclk.com/2015-a-l-ict-paper/",
+          "pdf_url": "https://res.cloudinary.com/dmenf5s9t/raw/upload/techlogic/ict/2015-a-l-ict-paper.pdf",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2015-ta",
+      "year": 2015,
+      "label_year": "2015",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2015 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2015/ta/ict-2015-ta.pdf",
+      "bytes": 980833,
+      "pages": 17,
+      "sha256": "611e1349fed4b96acecca2c11004b6e0cab1968c997fe82ec110939749f3c2b7",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2015_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://ictmcq.home.blog/wp-content/uploads/2025/09/2015_al_ict_tamil_medium_past_paper_ictmcq.home_.blog_.pdf",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2015-en-marking-scheme",
+      "year": 2015,
+      "label_year": "2015",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2015 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2015/en/ict-2015-en-marking-scheme.pdf",
+      "bytes": 3974498,
+      "pages": 11,
+      "sha256": "6e46210fadaa42d60614cf0448bbc53dd14990287cbc0d0b8d3f57c6de2725ba",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2015-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22694/2015-a-l/61994/2015-al-ict-marking-scheme-english-medium-2.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2015-si-marking-scheme",
+      "year": 2015,
+      "label_year": "2015",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2015 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2015/si/ict-2015-si-marking-scheme.pdf",
+      "bytes": 3765132,
+      "pages": 11,
+      "sha256": "bfb4ce222d360ee979fa928f731a48d9945c5a2c39ac52ea67e9505f2d00b6f1",
+      "source_name": "e-Kalvi",
+      "source_url": "https://e-kalvi.com/2015-al-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://drive.google.com/uc?export=download&id=1cjB7Wju6mddBnrLM7NIIFnAbgFI6w9_z",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2014-en",
+      "year": 2014,
+      "label_year": "2014",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2014 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2014/en/ict-2014-en.pdf",
+      "bytes": 790608,
+      "pages": 16,
+      "sha256": "b233126af4e4f4dd45708a00e4e8bc9da5b0ba479d16cfbe2efa81297bbade04",
+      "source_name": "ICT from ABC",
+      "source_url": "https://ictfromabc.com/",
+      "original_pdf_url": "https://ictfromabc.com/storage/past-papers/al-2014-english_2024-06-16_08-07-31.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "ICT from ABC",
+          "source_url": "https://ictfromabc.com/",
+          "pdf_url": "https://ictfromabc.com/storage/past-papers/al-2014-english_2024-06-16_08-07-31.pdf",
+          "pdf_pages": "1-16"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2014-si",
+      "year": 2014,
+      "label_year": "2014",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2014 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2014/si/ict-2014-si.pdf",
+      "bytes": 3240405,
+      "pages": 17,
+      "sha256": "854e9542bec0254b07001d880dfbf5c8a0a1eb04827505f766c23a718b7f8522",
+      "source_name": "ICT World",
+      "source_url": "https://ictworld.lk/papers.html",
+      "original_pdf_url": "https://drive.google.com/file/d/1-vItXMx5Rn0LZSaEIUQ2W93YNPyO60Cl/view?usp=sharing",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "ICT World",
+          "source_url": "https://ictworld.lk/papers.html",
+          "pdf_url": "https://drive.google.com/file/d/1-vItXMx5Rn0LZSaEIUQ2W93YNPyO60Cl/view?usp=sharing",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2014-ta",
+      "year": 2014,
+      "label_year": "2014",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2014 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2014/ta/ict-2014-ta.pdf",
+      "bytes": 3687159,
+      "pages": 17,
+      "sha256": "3c2b8c97129e0e987a81f850bb10f023ad9eb6fab4aa72a4a02860172f16e9b9",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ) / Ministry of Education e-Thaksalawa",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://drive.google.com/file/d/1O2swiW0jmLJrxrMoT-dfvpaG-D5rR9k-/view?usp=sharing",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://drive.google.com/file/d/1O2swiW0jmLJrxrMoT-dfvpaG-D5rR9k-/view?usp=sharing",
+          "pdf_pages": "1-8"
+        },
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1662",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1754/mod_resource/content/1/tal_ict_II_pp_2014.pdf",
+          "pdf_pages": "1-9"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2014-en-marking-scheme",
+      "year": 2014,
+      "label_year": "2014",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2014 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2014/en/ict-2014-en-marking-scheme.pdf",
+      "bytes": 2956060,
+      "pages": 12,
+      "sha256": "0a1323489e3bd611402d4d78ffe2ed561e105996c30b78899a83d1778d4b6deb",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2014-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22691/2014-a-l/61988/2014-al-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2014-si-marking-scheme",
+      "year": 2014,
+      "label_year": "2014",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2014 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2014/si/ict-2014-si-marking-scheme.pdf",
+      "bytes": 1581960,
+      "pages": 12,
+      "sha256": "d90af896d88c10eff9a30c0e70dc1cf65506db27bd59ca82789ffb78bc2aa229",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2014-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22691/2014-a-l/62114/2014-al-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2013-en",
+      "year": 2013,
+      "label_year": "2013",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2013 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2013/en/ict-2013-en.pdf",
+      "bytes": 5009395,
+      "pages": 16,
+      "sha256": "fc7847e0e0e568f91076f4059dc70830d59408cbf812ff391b9d54b065f52c9f",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2013/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2013/AL%20ICT%202013%20Paper%20I.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2013/",
+          "pdf_url": "https://itguru.lk/pastpapers/2013/AL%20ICT%202013%20Paper%20I.pdf",
+          "pdf_pages": "1-7"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2013/",
+          "pdf_url": "https://itguru.lk/pastpapers/2013/AL%20ICT%202013%20Paper%20II%20A-B.pdf",
+          "pdf_pages": "1-9"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2013-si",
+      "year": 2013,
+      "label_year": "2013",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2013 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2013/si/ict-2013-si.pdf",
+      "bytes": 992748,
+      "pages": 17,
+      "sha256": "409fd3887389da41a410d217454a49fb207e6c60b6addc8b3d52c04f9252647c",
+      "source_name": "ICT from ABC",
+      "source_url": "https://ictfromabc.com/",
+      "original_pdf_url": "https://ictfromabc.com/storage/past-papers/al-2013-sinhala_2024-06-16_08-05-13.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "ICT from ABC",
+          "source_url": "https://ictfromabc.com/",
+          "pdf_url": "https://ictfromabc.com/storage/past-papers/al-2013-sinhala_2024-06-16_08-05-13.pdf",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2013-ta",
+      "year": 2013,
+      "label_year": "2013",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2013 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2013/ta/ict-2013-ta.pdf",
+      "bytes": 2463005,
+      "pages": 17,
+      "sha256": "cd9c5d24276d617ce4b390b4d110ceb2d2db7ea4edafdfc30eca729592ef75d3",
+      "source_name": "Ministry of Education e-Thaksalawa",
+      "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1654",
+      "original_pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1746/mod_resource/content/1/tal_ict_12_pp_2013.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1654",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1746/mod_resource/content/1/tal_ict_12_pp_2013.pdf",
+          "pdf_pages": "1-17"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2013-en-marking-scheme",
+      "year": 2013,
+      "label_year": "2013",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2013 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2013/en/ict-2013-en-marking-scheme.pdf",
+      "bytes": 5680184,
+      "pages": 18,
+      "sha256": "961773d563420baaae379a4931968831decf82ec354519a64b30639892cbbd06",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2013-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22688/2013-a-l/61983/2013-a-l-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2013-si-marking-scheme",
+      "year": 2013,
+      "label_year": "2013",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2013 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2013/si/ict-2013-si-marking-scheme.pdf",
+      "bytes": 2659792,
+      "pages": 18,
+      "sha256": "92cef6b8f9daf7273670c892d3bee605e3ced097f9853f033463a3639e9d84e5",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2013-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22688/2013-a-l/62109/2013-a-l-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2012-en",
+      "year": 2012,
+      "label_year": "2012",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2012 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2012/en/ict-2012-en.pdf",
+      "bytes": 1362187,
+      "pages": 19,
+      "sha256": "25c817fea18e0c6bfd22289b8f14f40db8e0f0dc9109c3317f75fa3dacd61c67",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2012/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2012/AL%20ICT%202012%20Paper%20I.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2012/",
+          "pdf_url": "https://itguru.lk/pastpapers/2012/AL%20ICT%202012%20Paper%20I.pdf",
+          "pdf_pages": "1-8"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2012/",
+          "pdf_url": "https://itguru.lk/pastpapers/2012/AL%20ICT%202012%20Paper%20II%20A-B.pdf",
+          "pdf_pages": "1-11"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2012-si",
+      "year": 2012,
+      "label_year": "2012",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2012 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2012/si/ict-2012-si.pdf",
+      "bytes": 3370030,
+      "pages": 19,
+      "sha256": "32cd8b4d59088d586a2f978abb73786f2ad827feb697eb530fdac1f7bcfd9e79",
+      "source_name": "ICT World",
+      "source_url": "https://ictworld.lk/papers.html",
+      "original_pdf_url": "https://drive.google.com/file/d/1J7oO8iLsW4xoLLFn_faI-v-Xd47xigcq/view?usp=sharing",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "ICT World",
+          "source_url": "https://ictworld.lk/papers.html",
+          "pdf_url": "https://drive.google.com/file/d/1J7oO8iLsW4xoLLFn_faI-v-Xd47xigcq/view?usp=sharing",
+          "pdf_pages": "1-19"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2012-ta",
+      "year": 2012,
+      "label_year": "2012",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2012 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2012/ta/ict-2012-ta.pdf",
+      "bytes": 2611773,
+      "pages": 19,
+      "sha256": "b41781d019dd6daeb918fe716a9a02befc6d410ad65e16cd39a4bc5d0da1a07a",
+      "source_name": "Ministry of Education e-Thaksalawa",
+      "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1610",
+      "original_pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1702/mod_resource/content/1/tal_ict_pp_1_2012.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1610",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1702/mod_resource/content/1/tal_ict_pp_1_2012.pdf",
+          "pdf_pages": "1-8"
+        },
+        {
+          "name": "Ministry of Education e-Thaksalawa",
+          "source_url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=1649",
+          "pdf_url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/1741/mod_resource/content/1/tal_ict_pp_2_2012.pdf",
+          "pdf_pages": "1-11"
+        }
+      ],
+      "provenance_notes": "Paper II uses the first 11 pages of the Ministry PDF. The rest contains other subjects.",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2012-en-marking-scheme",
+      "year": 2012,
+      "label_year": "2012",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2012 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2012/en/ict-2012-en-marking-scheme.pdf",
+      "bytes": 7638712,
+      "pages": 13,
+      "sha256": "f50ea6b681d8ce50fa7763b123e986668552f6d82b912a9a40e2cdc56f8251b4",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2012-a-l-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22685/2012-a-l/61977/2012-a-l-ict-marking-scheme-english-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2012-si-marking-scheme",
+      "year": 2012,
+      "label_year": "2012",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2012 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2012/si/ict-2012-si-marking-scheme.pdf",
+      "bytes": 7803018,
+      "pages": 13,
+      "sha256": "a7b850d878a1e14dcb98b8f40dbd75ad4cdd613dadda54de4502f94668542f03",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2012-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/22685/2012-a-l/62104/2012-al-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2011-en",
+      "year": 2011,
+      "label_year": "2011",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2011 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2011/en/ict-2011-en.pdf",
+      "bytes": 888409,
+      "pages": 18,
+      "sha256": "759252aba8af4d1cdb3019434ef2ebbc0987b427b489b3480bf40d0186a09b3a",
+      "source_name": "itguru.lk",
+      "source_url": "https://itguru.lk/al-ict-past-papers/2011/",
+      "original_pdf_url": "https://itguru.lk/pastpapers/2011/AL-ICT-2011-Paper-1-English-Medium-itguru.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2011/",
+          "pdf_url": "https://itguru.lk/pastpapers/2011/AL-ICT-2011-Paper-1-English-Medium-itguru.pdf",
+          "pdf_pages": "1-8"
+        },
+        {
+          "name": "itguru.lk",
+          "source_url": "https://itguru.lk/al-ict-past-papers/2011/",
+          "pdf_url": "https://itguru.lk/pastpapers/2011/AL-ICT-2011-Paper-2-English-Medium-itguru.pdf",
+          "pdf_pages": "1-10"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2011-si",
+      "year": 2011,
+      "label_year": "2011",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2011 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2011/si/ict-2011-si.pdf",
+      "bytes": 5567875,
+      "pages": 18,
+      "sha256": "7af5bbec0bc9729b347de83ff722f092fbed833f2711f5d16f09196f5ceac020",
+      "source_name": "Past Papers Wiki",
+      "source_url": "https://pastpapers.wiki/",
+      "original_pdf_url": "https://cdn.pastpapers.wiki/download/27/a-l-ict/851/2011-al-ict-past-paper-sinhala-medium.pdf",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Past Papers Wiki",
+          "source_url": "https://pastpapers.wiki/",
+          "pdf_url": "https://cdn.pastpapers.wiki/download/27/a-l-ict/851/2011-al-ict-past-paper-sinhala-medium.pdf",
+          "pdf_pages": "1-18"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2011-ta",
+      "year": 2011,
+      "label_year": "2011",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Question paper",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2011 ICT — Papers I and II",
+      "r2_key": "past-papers/al/ict/2011/ta/ict-2011-ta.pdf",
+      "bytes": 6779501,
+      "pages": 18,
+      "sha256": "0bc0da0be679bd46e2586a43f4c388331788fccf86fca265559caf5b2c831f9d",
+      "source_name": "Sri Lankan ICT past papers (ICTMCQ)",
+      "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+      "original_pdf_url": "https://drive.google.com/file/d/1MnlRfPs3HmJW53hvO_tP-FQKx4_-wX_-/view?usp=sharing",
+      "evidence": "Both paper sequences checked",
+      "sources": [
+        {
+          "name": "Sri Lankan ICT past papers (ICTMCQ)",
+          "source_url": "https://ictmcq.home.blog/al-ict-%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D/",
+          "pdf_url": "https://drive.google.com/file/d/1MnlRfPs3HmJW53hvO_tP-FQKx4_-wX_-/view?usp=sharing",
+          "pdf_pages": "1-18"
+        }
+      ],
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2011-en-marking-scheme",
+      "year": 2011,
+      "label_year": "2011",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "en",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2011 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2011/en/ict-2011-en-marking-scheme.pdf",
+      "bytes": 4539070,
+      "pages": 28,
+      "sha256": "4240ccfcfc46237dfcb33d8ab379e15a228f2b16f8a5835e12ba6235b8d82978",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2011-al-ict-marking-scheme-english-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/23803/2011-a-l/130138/2011-al-ict-marking-scheme-english-medium-past-papers-wiki.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2011-si-marking-scheme",
+      "year": 2011,
+      "label_year": "2011",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "si",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": null,
+      "title": "2011 ICT marking scheme",
+      "r2_key": "past-papers/al/ict/2011/si/ict-2011-si-marking-scheme.pdf",
+      "bytes": 1197972,
+      "pages": 28,
+      "sha256": "d4fb3757b2794d623021eca8a72c79a012833a214f6bac30672d77da785c21a7",
+      "source_name": "Past Papers WiKi",
+      "source_url": "https://pastpapers.wiki/2011-a-l-ict-marking-scheme-sinhala-medium/",
+      "original_pdf_url": "https://pastpapers.wiki/download/23803/2011-a-l/62099/2011-al-ict-marking-scheme-sinhala-medium.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    }
+  ]
+}

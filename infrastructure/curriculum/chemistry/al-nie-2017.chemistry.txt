@@ -1,0 +1,1299 @@
+U|1|Atomic Structure|35
+! The unit's levels add up to 33 periods; the topic list and unit header print 35.
+C|1|Use electron arrangements and energy changes to work out the nature of matter
+L|1.1|Models of atomic structure|6|9
+- Properties of cathode rays
+- Introduction to the atom and subatomic particles
+- Rutherford model
+- Atomic number and mass number
+- Isotopes
+- Nuclides
+- Relative atomic mass
+- Demonstrating the properties of cathode rays [P]
+= Record observations from a demonstration of cathode rays
+= Discuss the properties of cathode rays
+= Describe the atom and its subatomic particles
+= Describe Rutherford's model using the conclusions of the gold leaf (gold foil) experiment
+= State atomic number and mass number (nucleon number)
+= Explain how protons and neutrons in the nucleus define an isotope
+= State what a nuclide is
+= Work out simple calculations with the relative atomic mass of an atom
+= Appreciate scientists' efforts to understand nature
+L|1.2|Electromagnetic radiation|4|10
+- Wave–particle dual nature of matter
+- Electromagnetic radiation: speed (c), wavelength (λ), frequency (ν) and energy (E)
+- c = νλ
+- E = hν, λ = h/mv
+- Electromagnetic spectrum
+= State the de Broglie equation, λ = h/mv
+= Describe the wave–particle duality of matter with the de Broglie equation
+= Name the physical quantities that describe waves and the relationships between them
+= State what electromagnetic radiation is
+= Work out simple problems using c = νλ, E = hν, λ = h/mv and E = mc²
+= Name the ranges of the electromagnetic spectrum
+L|1.3|Evidence for electron energy levels|9|11
+- Variation of successive ionization energies of elements
+- Introduction to Bohr theory and the Bohr model
+- Atomic spectrum of hydrogen
+-- Explaining the hydrogen spectrum with Bohr theory
+- Quantization of energy
+- Existence of electrons in energy levels
+-- Introduction to atomic orbitals s, p, d and f
+- Brief introduction to the four quantum numbers
+-- Principal quantum number (n)
+-- Azimuthal quantum number (l)
+-- Magnetic quantum number (mₗ)
+-- Spin quantum number (mₛ)
+- Shapes of orbitals (s and p only)
+= Recall the ionization energy of an element
+= Describe successive ionization energies
+= Use graphs of successive ionization energies as evidence for main energy levels and sub-levels
+= Describe the Bohr model
+= Explain qualitatively the series of lines in the hydrogen spectrum using the Bohr model
+= State that an atom releases or absorbs energy as photons (quanta)
+= Describe the four quantum numbers
+= Explain how electrons occupy energy levels, up to the fourth level, using quantum numbers
+= State that a set of quantum numbers identifies an electron in an atom
+= State the information each quantum number gives
+= Illustrate the shapes of s and p orbitals
+L|1.4|Ground state electron configurations|6|12
+- Maximum number of electrons in sub-levels
+- Principles and rules for filling electrons
+-- Hund's rule
+-- Pauli exclusion principle
+-- Aufbau principle and its deviations at higher atomic numbers
+- Ground state electron configurations of isolated gaseous atoms and ions, atomic numbers 1 to 54
+- Relatively stable sub-level configurations (s², p³, p⁶, d⁵ and d¹⁰ only)
+= State the number of electrons each sub-level holds
+= State the principles and rules for filling electrons
+= Write the standard electron configuration of isolated gaseous atoms and ions with atomic numbers 1 to 54
+= State a deviation from the Aufbau principle using the accepted configuration of Pd in the 4d series
+= Give examples of stable electron configurations
+L|1.5|The periodic table and periodic trends|8|13
+- Building up the periodic table
+- Introduction to the long form of the periodic table
+-- s, p, d and f blocks
+- Elements in groups 1 to 18
+- Trends of s and p block elements across a period and down a group
+-- Shielding effect and effective nuclear charge (qualitative only)
+-- Atomic radius
+--- Covalent radius
+--- van der Waals radius
+--- Metallic radius
+-- Ionization energy and successive ionization energies
+-- Electron gain energy (quantitatively only, as printed)
+-- Electronegativity (Pauling scale only)
+-- Formation of cations and anions
+= Build up the periodic table from electron configurations
+= Classify elements into the s, p and d blocks by electron configuration
+= Identify the group (1 to 18) and period (1 to 7) of an element from its electron configuration
+= Describe the shielding effect and effective nuclear charge
+= Describe atomic radius as covalent, van der Waals and metallic radius
+= Compare cation and anion radii with the radii of their atoms
+= Explain from a graph how covalent radius of s and p block elements varies across periods and down groups
+= Explain the zigzag variation of first ionization energies using electron configurations
+= State what electron gain energy is
+= Describe how electron gain energy varies across a period and down a group
+= Describe electronegativity on the Pauling scale
+U|2|Structure and Bonding|35
+! The unit header in the body of the syllabus reads "Bonding and Structure".
+C|2|Relate bonding and structure to the properties of matter
+L|2.1|Primary interactions: covalent, ionic and metallic bonding|12|14-15
+- Formation of chemical bonds (primary interactions)
+- Covalent bonding
+-- Single and multiple bonds
+- Structure of molecules and ions
+-- Lewis structures (dot–cross, dot–dot and dot–dash)
+-- Rules for drawing Lewis structures
+- Electronegativity difference and bond character (Pauling electronegativity only)
+- Polarity and dipole moment of a bond
+- Non-polar covalent bonding (e.g. H₂, Cl₂, O₂, N₂)
+- Polar covalent bonding (e.g. HCl, H₂O, NH₃)
+- Dipole moment of molecules
+- Coordinate (dative covalent) bonding (e.g. H₃O⁺, NH₄⁺, NH₃BF₃)
+- Ionic bonding
+-- Ionic lattice
+- Covalent character of ionic bonds
+-- Polarizing power of cations
+-- Polarizability of anions
+- Metallic bonding
+= Overview chemical bonds to see how valence electrons take part by sharing
+= Explain how covalent bonds form by sharing electrons
+= Identify single and multiple bonds
+= Describe the rules for drawing Lewis structures
+= Draw Lewis structures of covalent molecules and polyatomic ions
+= Compare non-polar covalent, polar covalent and ionic bonds from electronegativity differences
+= Describe polar covalent bonds and molecules using polarization and dipole moment, with examples
+= Explain how a dative covalent bond forms
+= Explain how ionic bonds form
+= Explain the structure and physical properties of an ionic lattice using NaCl
+= Explain the covalent character of ionic bonds from cation polarizing power and anion polarizability
+= Compare the ionic and covalent character of compounds
+= Explain the structure of metallic bonding
+= State covalent, ionic and metallic bonds as primary interactions
+L|2.2|Shapes of molecules and ions|16|15-16
+- Concept of resonance
+-- Resonance structures of simple molecules and ions using Lewis dot–dash structures
+- Hybridization of the central atom (sp, sp² and sp³ only; second-period central atoms without unpaired electrons; terminal atoms not required)
+-- Nature of σ and π bonds in molecules and ions
+- Valence shell electron pair repulsion (VSEPR) theory
+-- Predicting shapes of molecules and ions with VSEPR theory (central atom with at most six electron pairs)
+- Geometrical shapes
+-- Linear
+-- Trigonal planar
+-- Tetrahedral
+-- Pyramidal
+-- Angular
+-- Trigonal bipyramidal
+-- See-saw (distorted tetrahedral)
+-- T-shaped
+-- Octahedral
+-- Square pyramidal
+-- Square planar
+- Variation of electronegativity with environment (charge, hybridization and oxidation number only)
+- Displaying shapes with models [P]
+= Draw resonance structures of common species with up to ten atoms using the standard rules
+= Use resonance to explain the equal bond lengths in ozone and the carbonate ion
+= Explain hybridization of atomic orbitals
+= Describe sp, sp² and sp³ hybridization of a central atom with examples
+= State that σ bonds form by linear overlap of s–s, s–p and p–p orbitals
+= State that a π bond forms by lateral overlap of two p orbitals
+= Compare the strength of σ and π bonds
+= Describe σ bond formation by overlap of hybridized orbitals
+= Predict electron pair geometry and molecular shape of molecules and ions using VSEPR theory
+= Compare bond angles of different molecules (exact values are not tested)
+= Build models of molecules to show their shapes
+= Describe qualitatively how electronegativity varies with charge, hybridization and oxidation number
+L|2.3|Secondary interactions|7|17
+- Secondary interactions (van der Waals forces)
+-- Dipole–dipole interactions
+-- Ion–dipole interactions
+-- Hydrogen bonding
+-- Ion–induced dipole interactions
+-- Dipole–induced dipole interactions
+-- Dispersion (London) forces (qualitative only)
+-- Simple molecular lattices formed by secondary interactions (I₂ and H₂O)
+= Describe the types of secondary interactions with examples
+= Relate the secondary interactions in a substance to its physical properties
+= Explain how hydrogen bonds affect the melting points of hydrides of groups 15, 16 and 17
+= State why secondary interactions matter and how they affect physical state
+= Explain how molecular lattices form, using the given examples
+= Predict the physical properties of lattice structures
+U|3|Chemical Calculations|37
+C|3|Work out chemical calculations accurately
+L|3.1|Formulae, moles and composition|13|18-19
+- Oxidation number
+- Chemical formulae and IUPAC names of simple compounds
+- Common names of simple compounds
+- Simple calculations with moles, molar mass and the Avogadro constant
+- Empirical and molecular formulae
+- Expressing composition
+-- Mass fraction: w/w %, ppm (mg kg⁻¹), ppb (µg kg⁻¹)
+-- Volume fraction: v/v %, ppm for gases (µL L⁻¹)
+-- Mole fraction
+-- Weight per volume: ppm as mg dm⁻³ and ppb as µg dm⁻³ for dilute aqueous solutions
+-- Concentration (molarity) as amount per volume: mol dm⁻³, mmol m⁻³, mol m⁻³
+-- Preparation of solutions
+- Handling glassware and a four beam balance [P]
+= Find the oxidation numbers of atoms in a given species
+= Write chemical formulae and name compounds by IUPAC rules
+= State the common names of frequently used compounds
+= State the value of the Avogadro constant (L)
+= Carry out calculations with moles and the Avogadro constant
+= Find the empirical formula from percentage composition
+= Find the molecular formula from the empirical formula and molar mass
+= Find the composition by mass from the molecular formula
+= Review the ways of expressing composition: mass, volume and mole fraction, and concentration
+= Solve problems on mass fraction, volume fraction and mole fraction
+= Define concentration as moles of solute per volume of solution
+= Use ppm and ppb for trace amounts
+= Express composition as mass per volume and amount per volume
+= Solve problems on mass per volume and amount per volume
+= Handle pipettes, burettes, beakers, measuring cylinders and a four beam balance in the laboratory
+L|3.2|Balancing equations|10|19
+- Balancing chemical equations
+-- Inspection method
+-- Redox method
+--- Using oxidation numbers
+--- Using half-ionic equations
+- Balancing simple nuclear reactions
+= Check that an equation conserves mass and charge
+= Balance equations by inspection and by the redox method
+= Balance simple nuclear reactions
+L|3.3|Stoichiometry|14|20
+- Calculations for different types of reactions
+-- Acid–base and redox reactions
+-- Precipitation (gravimetry)
+- Preparation of solutions
+= Calculate quantities in chemical reactions from stoichiometry
+= Explain how to prepare and dilute solutions
+= Prepare a standard solution of Na₂CO₃
+U|4|Gaseous State of Matter|32
+C|4|Investigate the behaviour of the gaseous state of matter
+L|4.1|The three states of matter|2|21
+- Principal states of matter
+-- Solid
+-- Liquid
+-- Gas
+- Arrangement and movement of particles
+- Qualitative comparison of properties
+-- Volume
+-- Density
+-- Shape (under gravity)
+-- Compressibility
+= Investigate how particles are organized in solids, liquids and gases
+= Compare volume, density, shape and compressibility of solids, liquids and gases from particle arrangement and movement
+L|4.2|The ideal gas|10|21-22
+- Introduction to an ideal gas
+- Ideal gas equation and its forms (P, V, T and n as variables): P = CRT, PV = (m/M)RT, PM = dRT
+- Boyle's law, Charles' law and Avogadro's law
+- Consistency of these laws with the ideal gas equation
+- Molar volume
+- Determining the molar volume of a gas [P]
+- Determining the relative atomic mass of magnesium from the molar volume of hydrogen [P]
+= Define an ideal gas
+= Write the ideal gas equation and its forms with their terms
+= State Boyle's, Charles' and Avogadro's laws and show they agree with the ideal gas equation
+= Define the molar volume of a gas
+= Solve problems with the ideal gas equation and its forms
+= Determine the molar volume of oxygen experimentally
+= Determine the relative atomic mass of magnesium experimentally
+L|4.3|Kinetic molecular theory of gases|8|22
+- Kinetic molecular theory of gases
+- Pressure of a gas
+- Mean speed, mean square speed and root mean square speed
+- Kinetic molecular equation, PV = ⅓mNc̄² (derivation not needed)
+-- c̄² = 3RT/M
+- Simplified Maxwell–Boltzmann distribution (graphical)
+- Variation of the distribution with temperature and molar mass
+= State the assumptions of the kinetic molecular theory of gases
+= Describe the factors affecting the pressure of a gas
+= Write expressions for mean speed, mean square speed and root mean square speed
+= State the kinetic molecular equation and describe its terms
+= Derive c̄² = 3RT/M
+= Solve simple problems with c̄² = 3RT/M
+= Describe what Maxwell–Boltzmann curves show about gases
+= Explain how Maxwell–Boltzmann curves change with temperature and molar mass
+L|4.4|Dalton's law of partial pressures|6|23
+- Total pressure and partial pressure
+- Dalton's law of partial pressures
+= Explain partial pressure
+= State Dalton's law of partial pressures
+= Derive Dalton's law from the ideal gas equation
+= Solve problems with Dalton's law of partial pressures
+L|4.5|Real gases|6|23
+- Compressibility factor (only to check ideality)
+- Deviation of real gases from the ideal gas law
+-- Molecular interactions
+-- Volume of molecules
+- Corrections to the ideal gas equation
+-- van der Waals equation (qualitative only)
+- Critical temperature
+= Define the compressibility factor
+= Show graphically how it varies with temperature for real and ideal gases
+= Explain why real gases deviate from ideal behaviour using kinetic molecular theory
+= Present the van der Waals equation as a correction for the deviation of real gases
+= Describe the critical temperature
+= Value that scientific ideas change as new facts come in
+U|5|Energetics|41
+C|5|Predict the stability of chemical systems and whether conversions are feasible from enthalpy and entropy changes
+L|5.1|Enthalpy concepts|5|24
+- Extensive and intensive properties
+- System, surroundings and boundary
+- Standard states of pure substances and solutions
+- State of a system and state functions
+- Heat and enthalpy
+- Integral enthalpy change of a process, ΔH = H(final) − H(initial), in kJ, or per extent of reaction in kJ mol⁻¹
+- Enthalpy changes at standard states, ΔH° = H°(final) − H°(initial)
+= Describe extensive and intensive properties
+= Define system, surroundings, boundary, and closed, open and isolated systems
+= State the standard states of pure substances and solutions
+= Define the state of a system and a state function
+= Explain the enthalpy change of a reaction
+= Describe enthalpy as a state function, not heat
+= State that ΔH is reported as an integral value in kJ or per extent of reaction in kJ mol⁻¹
+= Calculate enthalpy changes with ΔH = H(final) − H(initial)
+= Calculate standard enthalpy changes with ΔH° = H°(final) − H°(initial)
+L|5.2|Enthalpy changes and Hess's law|23|25-26
+- Heat change and heat of reaction using Q = mcΔT
+- Endothermic and exothermic processes
+- Enthalpy changes and standard enthalpy changes
+-- Enthalpy of formation (ΔHf)
+-- Enthalpy of combustion (ΔHc)
+-- Bond dissociation enthalpy (ΔHd)
+-- Mean bond dissociation enthalpy
+-- Enthalpy of neutralization (ΔHneu)
+-- Enthalpy of hydration (ΔHhyd)
+-- Enthalpy of solution (ΔHsol)
+- Enthalpy level diagrams and enthalpy cycles
+-- Difference between an enthalpy level diagram and an enthalpy cycle
+- Hess's law (as an application of a state function)
+-- Calculating enthalpy changes by different methods using Hess's law
+- Determining the enthalpy of neutralization (NaOH/HCl, KOH/HNO₃, NaOH/CH₃COOH, NH₄OH/HCl) [P]
+- Verifying Hess's law by experiment [P]
+= Calculate heat changes at constant pressure with Q = mcΔT
+= Explain endothermic and exothermic reactions with energy diagrams
+= Define the enthalpy changes and standard enthalpy changes in the syllabus
+= State Hess's law
+= Calculate enthalpy changes with enthalpy diagrams and thermochemical cycles, using only formation enthalpies and, separately, only bond dissociation enthalpies
+= Determine the enthalpy of neutralization of acids and bases experimentally
+= State that the neutralization enthalpy of a strong acid with a strong base is constant
+= State that the neutralization enthalpy involving a weak acid or weak base differs from that of strong acids and bases
+= Test Hess's law by preparing 250 cm³ of 1 mol dm⁻³ NaCl by two methods
+L|5.3|Born–Haber cycles|8|26
+- Lattice energy of ionic compounds by the Born–Haber cycle
+-- Enthalpy of sublimation (ΔHs)
+-- Enthalpy of vaporization (ΔHvap)
+-- Enthalpy of fusion (ΔHfus)
+-- Enthalpy of atomization (ΔHatm)
+-- Ionization enthalpy (ΔHI)
+-- Electron gain enthalpy (ΔHEA)
+-- Lattice enthalpy (ΔHLE)
+= Define the enthalpy changes used in a Born–Haber cycle
+= Build the Born–Haber cycle for lattice enthalpy
+= Calculate standard lattice enthalpy with Born–Haber cycles
+= Calculate standard lattice enthalpy with enthalpy diagrams
+= Explain how electron gain enthalpy varies across the second and third periods
+L|5.4|Spontaneity: entropy and Gibbs energy|5|26-27
+- Entropy (S) and entropy change (ΔS)
+- Gibbs energy (G) and Gibbs energy change (ΔG)
+- Relationship between ΔG, ΔH and ΔS
+-- ΔG = ΔH − TΔS
+- Standard Gibbs energy change (ΔG°) and standard entropy change (ΔS°)
+- Relationship between ΔG°, ΔH° and ΔS°
+-- ΔG° = ΔH° − TΔS°
+- Determining the spontaneity of a reaction from ΔG
+-- ΔG = 0: equilibrium
+-- ΔG < 0: spontaneous
+-- ΔG > 0: non-spontaneous
+= Explain entropy and entropy change as a measure of randomness
+= Explain that a system becomes more stable as its randomness increases
+= State that entropy change depends on temperature, physical state and particle arrangement
+= Explain Gibbs energy and Gibbs energy change
+= State that S and G are state functions
+= Calculate ΔS and ΔG as products minus reactants, and with an energy cycle
+= Explain ΔG° and ΔS°
+= State the relationship between ΔG, ΔH and ΔS
+= State the relationship between ΔG°, ΔH° and ΔS°
+= Predict whether a process at constant pressure and temperature is spontaneous from ΔG
+= State that ΔG and ΔS are reported as integral values (kJ, J K⁻¹) or per extent of reaction (ΔG in kJ mol⁻¹, ΔS in kJ K⁻¹ mol⁻¹)
+= Solve problems with standard values of ΔG°, ΔH° and ΔS°
+= Forecast whether a reaction is feasible from ΔG = ΔH − TΔS
+U|6|Chemistry of s, p and d Block Elements|64
+C|6|Investigate the properties of elements and compounds of the s, p and d blocks
+L|6.1|s block elements|10|28
+- Occurrence of s block elements (Na, K, Mg and Ca only)
+- Reactions of selected s block elements
+-- With water
+-- With air / O₂
+-- With N₂
+-- With H₂
+-- With acids
+- Comparing reactions of s block metals with air, water and acids [P]
+- Flame tests for Li, Na, K, Ca, Ba and Sr [P]
+= Describe the occurrence of s block elements and their compounds
+= Write balanced equations for reactions of group 1 and 2 elements with air/O₂, water, acids, N₂ and H₂
+= Observe reactions of Na and Mg with air, oxygen, water and acids as representative elements
+= Compare the reactivity of group 1 and group 2 elements from experimental observations
+= Explain that s block elements act as reducing agents by losing loosely held outer electrons to form stable noble-gas-configuration cations
+= State the flame colours of s block elements
+L|6.2|p block elements and their compounds|23|29-32
+- Occurrence of p block elements (C, N and O only)
+- p block elements (groups 13 to 18)
+- Properties of selected elements and their compounds
+-- Aluminium
+--- Aluminium oxide
+--- Amphoteric properties of aluminium and aluminium oxide
+-- Electron deficiency of aluminium chloride
+- Carbon
+-- Allotropes of carbon (diamond, graphite and fullerene)
+-- Oxides of carbon
+-- Oxoacids of carbon
+- Nitrogen
+-- Oxidation numbers of nitrogen in its compounds
+-- Acyclic oxoacids and oxides
+-- Reactions of HNO₃ with metals and non-metals (Mg, Cu, C, S)
+- Ammonia
+-- Oxidizing and reducing properties (with Na, Mg, Cl₂, CuO)
+- Ammonium salts
+- Thermal decomposition of ammonium salts (halides, NO₃⁻, NO₂⁻, CO₃²⁻, SO₄²⁻, Cr₂O₇²⁻)
+- Oxygen and sulphur
+-- Allotropes
+-- Acyclic oxoacids (H₂SO₄, H₂SO₃, H₂S₂O₃)
+-- Reactions of H₂SO₄ with metals, C and S
+-- Compounds containing oxygen and sulphur
+--- Amphiprotic property of water
+--- Oxidizing and reducing properties of H₂O₂, H₂S and SO₂
+- Halogens
+-- Reactions of chlorine with copper, iron and ammonia
+-- Displacement reactions of halogens with halide ions
+-- Disproportionation of chlorine with water and NaOH
+-- Disproportionation of the chlorate(I) ion
+-- Oxoacids of chlorine
+- Halides
+-- Acidity of hydrogen halides in water
+- Noble gases
+-- Fluorides of xenon
+- Identification of anions [P]
+-- Halides, SO₄²⁻, SO₃²⁻, S₂O₃²⁻, S²⁻, CO₃²⁻, NO₃⁻ and NO₂⁻ (except F⁻) [P]
+- Showing the presence of nitrogen in air [P]
+- Identifying halides [P]
+- Standardizing a thiosulphate solution with KIO₃ and KI [P]
+-- Identifying ammonia gas and ammonium salts (litmus, HCl, Nessler's reagent) [P]
+! The ammonia test is printed nested under the thiosulphate practical; kept as printed.
+= Describe the occurrence of p block elements and compounds compared with the s block
+= Describe reactions of aluminium and aluminium oxide that show their amphoteric nature
+= Describe the electron deficiency of AlCl₃ and the formation of Al₂Cl₆
+= Name the three main allotropes of carbon: diamond, graphite and fullerene
+= Explain the structures of graphite and diamond
+= Explain the melting point, lubricating ability, hardness and electrical conductivity of diamond and graphite
+= Present the structures and properties of CO and CO₂
+= Present the structure of H₂CO₃ and explain its acidity
+= Explain the inertness of nitrogen from its bond energy
+= Give examples of the different oxidation numbers of nitrogen
+= Present the structures of the oxides and oxoacids of nitrogen
+= Write balanced equations for reactions of HNO₃ with Mg, Cu, C and S
+= Write reactions where ammonia is an oxidizing agent (with Na and Mg)
+= Write reactions where ammonia is a reducing agent (with Cl₂ and CuO)
+= Write balanced equations for the thermal decomposition of ammonium salts
+= Identify ammonia gas and the ammonium ion with HCl, litmus and Nessler's reagent
+= Present the allotropes of oxygen and sulphur
+= Present the structures of the oxoacids of sulphur
+= Write reactions showing concentrated H₂SO₄ oxidizing metals, C and S
+= Describe the amphiprotic nature of water using its reactions with NH₃ and HCl
+= Write reactions of H₂O₂ with H⁺/KMnO₄ and H⁺/K₂Cr₂O₇
+= Write reactions in which H₂O₂ is reduced, with KI and Fe²⁺
+= Write reactions in which H₂S is oxidized, with H⁺/KMnO₄, H⁺/K₂Cr₂O₇ and SO₂
+= Write reactions in which H₂S is reduced, with Na and Mg
+= Write reactions in which SO₂ is oxidized, with H⁺/KMnO₄ and OH⁻/KMnO₄
+= Write reactions in which SO₂ is reduced, with H₂S and Mg
+= Describe the physical states and colours of the halogens
+= Write balanced equations for reactions of chlorine with Cu, Fe and NH₃
+= Write balanced equations for halogen displacement reactions
+= Compare the oxidizing power of the halogens
+= Describe the disproportionation of chlorine and of chlorate(I) ions with balanced equations
+= Present the structures of chlorine oxoacids in different oxidation states
+= Compare the acidity and oxidizing power of chlorine oxoacids from their oxidation states
+= Describe the acidity of hydrogen halides in water with examples
+= State the properties of the noble gases with examples (XeF₂, XeF₄, XeF₆)
+= Identify SO₄²⁻, SO₃²⁻, S₂O₃²⁻, S²⁻ and CO₃²⁻ by precipitation
+= Explain the solubility of these precipitates in acids from the nature of the anion
+= Identify NO₃⁻ and NO₂⁻ with dilute HCl, the brown ring test and NaOH/Al
+= Show the presence of nitrogen in air using Mg
+= Identify halide ions with AgNO₃/NH₃, Pb(NO₃)₂ and Cl₂/CCl₄
+= Find the concentration of a thiosulphate solution using KI/KIO₃
+L|6.3|Trends in s and p block compounds|8|32-33
+- Trends in s block compounds down the groups
+-- Solubility of hydroxides, carbonates, bicarbonates, nitrites, nitrates, halides, sulphides, sulphites, chromates, phosphates, oxalates and sulphates
+-- Thermal stability of nitrates, bicarbonates and carbonates
+- Trends in s and p block compounds across a period and down a group
+-- Acidic, basic and amphoteric nature of oxides and hydroxides across period 3
+-- Reactions of hydrides and halides with water across period 3
+-- Reactions of halides with water down group 15
+- Testing the solubility of salts of s block elements [P]
+- Testing the thermal stability of nitrates and carbonates of s block elements [P]
+= Compare the water solubility of s block salts experimentally
+= Compare the thermal stability of s block nitrates, carbonates and bicarbonates experimentally
+= Explain how the acidic, basic and amphoteric nature of s and p block oxides and hydroxides varies across period 3
+= Write balanced equations for reactions of hydrides and halides with water to show trends in hydrolysis
+= Compare how readily group 15 halides hydrolyse
+= Compare the water solubility of salts of s block elements experimentally
+= Compare the thermal stability of nitrates and carbonates of s block elements experimentally
+! The last two outcomes repeat the first two almost word for word; kept as printed.
+L|6.4|d block elements|6|33-34
+- Occurrence and uses of some d block elements and their compounds (Cu, Fe and Ti)
+- Properties of d block elements compared with s and p block elements
+-- Electron configuration and variable oxidation states
+-- Electronegativity
+-- Metallic properties
+-- Catalytic action
+-- Ability to form coloured compounds
+-- Identifying the colours of complex ions in aqueous medium [P]
+= Describe the occurrence and uses of Cu, Fe and Ti and their compounds
+= State the variable oxidation states of period 4 d block elements from their electron configurations
+= Compare how readily d block elements show variable oxidation states with s and p block elements
+= Compare the electronegativity of d block elements with s block elements
+= Compare the metallic properties of d block elements with s block elements
+= Describe the catalytic property of d block elements
+= Describe the ability of d block elements to form coloured complexes
+= Identify the colours of d block complex ions experimentally
+L|6.5|d block compounds: oxides and oxoanions|8|34
+- Acidic, basic and amphoteric nature of oxides of chromium and manganese
+- Oxoanions of chromium and manganese
+-- CrO₄²⁻, Cr₂O₇²⁻ and MnO₄⁻ as oxidizing agents
+- Finding the concentration of an Fe²⁺ solution with acidified KMnO₄ [P]
+- Finding the concentration of a KMnO₄ solution with standard acidified K₂C₂O₄ [P]
+= State the acidic, basic and amphoteric nature of the oxides of chromium and manganese
+= Write balanced redox equations for oxoanions of Cr and Mn in acidic and basic media
+= Determine the Fe²⁺ concentration of a sample with acidified KMnO₄
+= Determine the concentration of a KMnO₄ solution with acidified K₂C₂O₄
+L|6.6|d block complex compounds|9|35
+- Complexes of Cr, Mn, Fe, Co, Ni and Cu ions with monodentate ligands, and their colours
+-- H₂O
+-- Cl⁻
+- IUPAC names of these complexes
+- Reactions of Cr³⁺, Mn²⁺, Fe²⁺, Fe³⁺, Co²⁺, Ni²⁺, Cu²⁺ and Zn²⁺ with NaOH and NH₃(aq) (ammine complexes of Mn²⁺, Fe³⁺ and Cr³⁺ not required)
+- Colours of Cu(II), Ni(II) and Co(II) complexes with hydrochloric acid and ammonia [P]
+- Colours of manganese oxidation states (+2, +4, +6, +7) through redox reactions [P]
+- Identifying Ni²⁺, Fe²⁺, Fe³⁺, Cu²⁺ and Cr³⁺ with NaOH and NH₃ [P]
+= Write the complexes formed by Cr, Mn, Fe, Co, Ni and Cu with H₂O and Cl⁻
+= Name complexes with one type of ligand by IUPAC rules
+= Write reactions of Cr³⁺, Mn²⁺, Fe²⁺, Fe³⁺, Co²⁺, Ni²⁺, Cu²⁺ and Zn²⁺ with NaOH and NH₃(aq)
+= Name the colours of copper(II), cobalt(II) and nickel(II) salts with hydrochloric acid and ammonia
+= Observe the colours of manganese in oxidation states +2, +4, +6 and +7 through redox reactions
+= Identify Ni²⁺, Fe²⁺, Fe³⁺, Cu²⁺ and Cr³⁺ in solution experimentally
+U|7|Basic Concepts of Organic Chemistry|17
+! The unit header in the body of the syllabus prints 18 periods; the topic list and the levels give 17.
+C|7|Investigate the variety of organic compounds
+L|7.1|Organic chemistry as a field|2|36
+- Introduction to organic chemistry
+- Why there are so many organic compounds
+- Importance of organic compounds in daily life
+= State that a large number of natural and synthetic compounds are built mainly on carbon
+= Explain with facts why carbon forms so many compounds
+= Show the importance of organic chemistry in daily life with examples from different fields
+= Accept that organic chemistry is applied in many fields of daily life
+L|7.2|Functional groups|2|36
+- Variety of organic compounds
+-- Aliphatic (acyclic) and aromatic hydrocarbons (benzene and substituted benzenes only)
+-- Alkyl halides and aryl halides
+-- Alcohols and phenols
+-- Ethers
+-- Aldehydes and ketones
+-- Carboxylic acids
+-- Acid chlorides
+-- Esters
+-- Amides
+-- Aliphatic amines and aryl amines
+- Amino acids
+= Recognize hydrocarbons as aliphatic or aromatic from their structural formulae
+= Identify the names and symbols of the functional groups in the syllabus
+= Name classes of organic compounds by the functional groups present
+= Name the homologous series for each functional group and give examples
+L|7.3|Naming aliphatic compounds|6|37-38
+- Trivial names of common organic compounds
+- IUPAC nomenclature within these limits
+-- Main chain of at most six carbon atoms
+-- Only saturated, unbranched, unsubstituted carbon side chains on the main chain
+-- At most one C=C double or C≡C triple bond in total
+-- A C=C or C≡C bond is part of the main chain, not a substituent
+-- At most two substituent groups on the main chain
+-- Substituents limited to −F, −Cl, −Br, −I, −CH₃, −CH₂CH₃, −OH, −NH₂, −NO₂, −CN, −CHO and >C=O
+-- Principal functional group limited to −OH, −CHO, >C=O, −COOH, −COX, −COOR, −NH₂ and −CONH₂
+-- Principal functional group appears only once (aromatic nomenclature is not tested)
+= State the trivial names of common organic compounds from their structural formulae
+= Recognize the need for a standard nomenclature
+= Name compounds within the syllabus limits using IUPAC rules
+= Draw the structural formula from an IUPAC name
+L|7.4|Isomerism|7|38
+- Isomerism
+-- Constitutional (structural) isomers
+--- Chain isomers
+--- Position isomers
+--- Functional group isomers
+-- Stereoisomers
+-- Diastereomers (illustrated by geometrical isomers only)
+= Draw all possible structural formulae for a molecular formula
+= Explain isomerism
+= Classify structures for a molecular formula as chain, position or functional group isomers
+= State the conditions for geometrical and optical isomerism
+= Recognize structures that can exist as enantiomers and diastereomers
+= Summarize all types of isomerism
+U|8|Hydrocarbons and Halohydrocarbons|46
+C|8|Investigate how the structure of hydrocarbons and halohydrocarbons relates to their properties
+L|8.1|Structure of aliphatic hydrocarbons (acyclic only)|5|39
+- Types of hydrocarbons
+-- Alkanes
+-- Alkenes
+-- Alkynes
+- Homologous series
+- Physical properties
+-- Intermolecular forces
+-- Melting and boiling points
+- Hybridization of carbon (sp³, sp² and sp)
+- Shapes of alkanes, alkenes and alkynes
+= Describe the bonds in alkanes, alkenes and alkynes with examples
+= Explain how physical properties vary along the homologous series of alkanes, alkenes and alkynes
+= Relate the shapes of simple alkanes, alkenes and alkynes to carbon hybridization
+L|8.2|Reactions of alkanes, alkenes and alkynes|14|39-41
+- Reactions of alkanes
+- Lack of reactivity of alkanes towards common reagents
+- Reactions with free radicals
+-- Substitution reactions with chlorine
+-- Mechanism of chlorination of methane
+--- Homolytic cleavage of bonds
+--- Free radicals as reaction intermediates
+- Reactions of alkenes
+-- Electrophilic addition as the characteristic reaction of alkenes
+-- Addition of hydrogen halides to simple alkenes and its mechanism
+--- Carbocations as reactive intermediates
+--- Relative stability of primary, secondary and tertiary carbocations
+--- Anomalous behaviour of HBr in the presence of peroxides (mechanism not needed)
+-- Addition of bromine to simple alkenes
+--- Mechanism of addition of bromine to propene
+-- Addition of sulphuric acid and hydrolysis of the addition product
+-- Catalytic addition of hydrogen
+- Reactions of alkenes with cold alkaline KMnO₄ (Baeyer's test)
+- Reactions of alkynes
+- Electrophilic addition as the characteristic reaction of alkynes
+-- Addition of bromine
+-- Addition of hydrogen halide
+-- Addition of water in the presence of mercuric ions and sulphuric acid
+-- Catalytic addition of hydrogen, including partial hydrogenation
+- Acidic nature of alkynes with terminal hydrogen, explained by the nature of bonding
+-- Reactions of alkynes with terminal hydrogen
+--- Na and NaNH₂
+--- Ammoniacal CuCl
+--- Ammoniacal AgNO₃
+- Observing reactions of alkenes and alkynes with alkaline KMnO₄ and bromine water [P]
+- Observing reactions of terminal alkynes with ammoniacal silver nitrate and ammoniacal cuprous chloride [P]
+= Explain why alkanes do not react with polar reagents, from the non-polar C–C and C–H bonds
+= Explain the free radical mechanism of chlorination of methane
+= Explain why alkenes undergo electrophilic addition, from their unsaturated, electron-rich nature
+= Write the mechanism for addition of hydrogen halides to alkenes
+= Identify carbocations as intermediates in hydrogen halide addition
+= Compare the stability of primary, secondary and tertiary carbocations
+= Recognize that carbocation stability decides the direction of hydrogen halide addition
+= Recognize bromine addition as electrophilic, through polarization of Br₂ and initial addition of Br⁺
+= Write the mechanism for addition of bromine to alkenes
+= Write the final product of alkenes with dilute H₂SO₄ followed by hydrolysis
+= Write the product of catalytic hydrogenation of alkenes
+= Write the products of alkenes with alkaline KMnO₄ and the colour change
+= Explain why alkynes undergo electrophilic addition, from their unsaturated, electron-rich nature
+= Write electrophilic additions of alkynes with Br₂, hydrogen halides and dilute H₂SO₄/Hg²⁺
+= Write reactions of alkynes with hydrogen over Ni, Pt or Pd
+= Write the product of partial hydrogenation of alkynes over Pd/BaSO₄/quinoline
+= Recognize that the terminal hydrogen of an alkyne is acidic due to carbon hybridization and can be replaced by metals
+L|8.3|Bonding in benzene|3|42
+- Structure of benzene
+-- Hybridization of carbon atoms
+-- Delocalization of electrons
+-- Concept of resonance
+- Stability of benzene
+= Give reasons why Kekulé's structure does not explain all the properties of benzene
+= Explain the structure and stability of benzene using hybridization and electron delocalization
+= Present evidence for the true structure of benzene
+L|8.4|Reactions of benzene|7|42
+- Preference for substitution over addition
+- Electrophilic substitution as the characteristic reaction
+-- Nitration and its mechanism
+-- Alkylation and its mechanism
+-- Acylation and its mechanism
+-- Halogenation with FeX₃ and its mechanism (X = Cl, Br)
+- Resistance to oxidation
+- Oxidation of alkylbenzenes (except tertiary) and acylbenzenes with H⁺/KMnO₄ and H⁺/K₂Cr₂O₇
+- Difficulty of hydrogenation compared with alkenes
+- Catalytic hydrogenation of benzene
+= Show with examples that benzene prefers substitution to addition
+= Describe electrophilic substitution with the mechanisms of nitration, alkylation, acylation and halogenation
+= Compare reactions of benzene with those of alkanes, alkenes and alkynes
+= Describe why alkyl and acyl groups oxidize more readily when attached to benzene
+L|8.5|Directing effects in monosubstituted benzene|5|43
+- Ortho, para directing groups: −OH, −NH₂, −NHR, −R, −Cl, −Br, −OCH₃
+- Meta directing groups: −COOH, −CHO, −COR, −NO₂ (explanation not needed)
+= Identify substituents of monosubstituted benzene as ortho, para or meta directing
+= State where a second substituent attaches, from the directing effect of the first
+L|8.6|Alkyl halides and Grignard reagents|9|43-44
+- Classification
+-- Primary, secondary and tertiary
+- Polar nature of the C–X bond (X = F, Cl, Br, I)
+- Physical properties (melting point, boiling point, solubility)
+- Nucleophilic substitution reactions of alkyl halides
+-- Elimination as a competing reaction
+-- Hydroxide, cyanide, acetylide, alkynide and alkoxide ions as nucleophiles
+-- Non-reactivity of aryl and vinyl halides compared with alkyl halides
+- Reaction with magnesium (preparing a Grignard reagent)
+-- Need for anhydrous conditions
+-- Nature of the metal–carbon bond
+-- Reactions of Grignard reagents with proton donors
+--- Water
+--- Acids
+--- Alcohols and phenols
+--- Amines
+--- Alkynes with acidic hydrogen
+= Classify alkyl halides as primary, secondary and tertiary
+= Relate nucleophilic substitution of alkyl halides to the polar C–X bond
+= Recognize that nucleophiles can act as bases
+= Explain why aryl and vinyl halides (halogen on sp² carbon) do not react
+= Describe how a Grignard reagent is prepared and its properties
+= Compare the C–Mg and C–X bonds and recognize their polarities are reversed
+= Recognize that the carbon bonded to Mg acts as a base and a nucleophile
+= Write the products of Grignard reagents with the proton donors in the syllabus
+L|8.7|One-step and two-step nucleophilic substitution|3|44
+- One-step reaction: bond making and breaking happen together, no intermediate
+- Two-step reaction: the bond breaks first to give a carbocation intermediate, then the nucleophile bonds to it
+= Recognize two pathways for nucleophilic substitution of alkyl halides
+= Describe one-step substitution where bond breaking and making are simultaneous
+= Describe two-step substitution where the new bond forms after the old one breaks
+U|9|Oxygen Containing Organic Compounds|46
+! The unit header in the body of the syllabus prints 45 periods; the topic list and the levels give 46.
+C|9|Investigate how the structure of oxygen containing organic compounds relates to their properties
+L|9.1|Alcohols|8|45-46
+- Classification of alcohols
+-- Primary, secondary and tertiary
+- Physical properties
+-- Boiling point
+-- Solubility in water and common organic solvents
+- Reactions involving cleavage of the O–H bond
+-- Reaction with sodium (acidic nature of hydrogen bonded to oxygen)
+-- Reaction with carboxylic acid (acylation of alcohols to give esters)
+- Nucleophilic substitution reactions involving cleavage of the C–O bond
+-- Reaction with
+--- HBr and HI
+--- PCl₃ / PBr₃
+--- PCl₅
+-- Reaction with ZnCl₂ and concentrated HCl (Lucas test), explained by the relative stability of the carbocation formed by C–O cleavage; reaction of benzyl alcohol not needed
+- Elimination with concentrated sulphuric acid or Al₂O₃ (dehydration to give alkenes)
+- Oxidation with
+-- H⁺/KMnO₄
+-- H⁺/K₂Cr₂O₇
+-- Pyridinium chlorochromate (primary alcohols to aldehydes, secondary alcohols to ketones)
+- Testing properties of alcohols [P]
+! Outcome 4 prints "cleavage of C-H bond"; the content shows the two ways are O–H and C–O cleavage.
+= Classify alcohols as primary, secondary and tertiary
+= Describe the polar nature of the O–H and C–O bonds
+= Relate the physical properties of alcohols to hydrogen bonding
+= Recognize that alcohols react by O–H bond cleavage or by C–O bond cleavage
+= Explain nucleophilic substitution of alcohols with HBr, HI, PCl₃/PBr₃ and PCl₅
+= Write the dehydration products of alcohols with concentrated H₂SO₄ or Al₂O₃
+= Relate how easily alcohols form carbocations in acid to whether they are primary, secondary or tertiary
+= Recognize that primary, secondary and tertiary alcohols behave differently with oxidizing agents
+= Record the properties of alcohols by testing them
+L|9.2|Phenol|4|46
+- Structure of hydroxybenzene, the simplest phenol
+- Higher acidity of phenols compared with alcohols
+- Reactions of phenols
+-- With sodium metal
+-- With sodium hydroxide
+- Non-reactivity of phenols under conditions where alcohols undergo nucleophilic substitution
+- Testing properties of phenol [P]
+! Outcome 3 prints "reactions of alcohols with Na and sodium hydroxide"; in this phenol level it reads as phenols.
+= Explain why phenols are more acidic than alcohols
+= Explain why phenols do not undergo the nucleophilic substitutions of alcohols
+= State the reactions of phenols with Na and sodium hydroxide
+= Record the properties of phenol with simple tests
+L|9.3|Reactivity of the ring in phenol|2|47
+- Electrophilic substitution reactions
+-- Bromination
+-- Nitration
+= Recognize that substituents enter phenol at the ortho (2, 6) and para (4) positions to −OH
+= Explain why the ring of phenol is more reactive to electrophiles than benzene
+L|9.4|Aldehydes and ketones|16|47-48
+- Nucleophilic addition reactions as characteristic reactions of aldehydes and ketones
+- Reaction with HCN and its mechanism
+- Reaction with Grignard reagent and its mechanism
+- Reaction with 2,4-dinitrophenylhydrazine (2,4-DNP or Brady's reagent), explained as nucleophilic addition followed by dehydration; detailed mechanism not needed
+- Self-condensation reactions of aldehydes and ketones in the presence of sodium hydroxide
+- Reduction of aldehydes and ketones by NaBH₄ or LiAlH₄ followed by hydrolysis (detailed mechanism and intermediate products not needed)
+- Reaction with Zn(Hg)/concentrated HCl (Clemmensen reduction of the carbonyl group to a methylene group)
+- Oxidation of aldehydes
+-- By ammoniacal silver nitrate (Tollens' reagent)
+-- By Fehling's solution
+-- By H⁺/KMnO₄
+-- By H⁺/K₂Cr₂O₇ (compared with the non-reactivity of ketones)
+- Tests for aldehydes and ketones [P]
+= Explain the unsaturated nature of the carbonyl group
+= Explain nucleophilic addition as the characteristic reaction of aldehydes and ketones
+= Explain the mechanisms of nucleophilic addition of Grignard reagents and HCN
+= Recognize the reaction with 2,4-dinitrophenylhydrazine as typical of −NH₂ groups reacting with >C=O
+= Show the reactivity of carbonyl compounds with α-hydrogen, with examples
+= Recognize that hydride reducing agents reduce aldehydes and ketones to alcohols
+= Recognize that aldehydes oxidize more easily than ketones
+= Tell aldehydes and ketones apart with suitable tests
+L|9.5|Carboxylic acids|10|49
+- Physical properties: importance of hydrogen bonding
+-- Melting points / boiling points
+-- Solubility in water and common organic solvents (presence of dimeric structures)
+- Comparison of the reactivity pattern of the −COOH group with the >C=O group in aldehydes and ketones and the −OH group in alcohols and phenols
+- Reactions involving cleavage of the O–H bond
+-- Acidic nature of H bonded to O in carboxylic acids
+-- Acidity of carboxylic acids compared with alcohols and phenol, from the relative stability of their conjugate bases
+- Reactions with
+-- Na
+-- NaOH
+-- NaHCO₃ / Na₂CO₃
+- Reactions involving cleavage of the C–O bond
+-- Reaction with PCl₃ or PCl₅
+-- Reaction with alcohol
+- Reduction of carboxylic acids with LiAlH₄
+- Testing the properties of carboxylic acids [P]
+= Relate the physical properties of carboxylic acids to their structure
+= Recognize that carboxylic acids contain a carbonyl group (>C=O)
+= Compare the acidity of carboxylic acids, alcohols and phenol using reactions with Na, NaOH, Na₂CO₃ and NaHCO₃
+= Recognize that with nucleophiles carboxylic acids undergo substitution while aldehydes and ketones undergo addition
+= Test the properties and reactions of carboxylic acids
+L|9.6|Acid derivatives|6|50
+- Acid chloride
+-- Reaction with aqueous sodium hydroxide and its mechanism
+-- Reactions with
+--- Water
+--- Ammonia
+--- Primary amines
+--- Alcohols
+--- Phenol
+- Esters
+-- Reaction with dilute mineral acids
+-- Reaction with aqueous sodium hydroxide
+-- Reaction with Grignard reagent
+-- Reduction by LiAlH₄
+- Amides
+-- Reaction with aqueous sodium hydroxide
+-- Reduction with LiAlH₄
+= Recognize nucleophilic substitution as the characteristic reaction of acid derivatives
+= Give examples of the characteristic reactions of acid chlorides
+= Give examples of the characteristic reactions of esters
+= Give examples of the characteristic reactions of amides
+= Recognize that these reactions all involve nucleophilic attack on the carbonyl carbon
+= Write the mechanism of an acid chloride with sodium hydroxide
+U|10|Nitrogen Containing Organic Compounds|14
+C|10|Investigate how the structure of nitrogen containing organic compounds relates to their properties
+L|10.1|Amines and aniline|8|51
+- Types of amines
+-- Aliphatic and aromatic amines
+--- Primary amines
+--- Secondary amines
+--- Tertiary amines
+-- Aniline as an aromatic amine
+--- Reaction of aniline with bromine
+- Reactions of primary amines only
+-- With alkyl halides
+-- With aldehydes and ketones
+-- With acid chlorides
+-- With nitrous acid
+= Classify amines as primary, secondary and tertiary
+= Write reactions of primary amines with the reagents in the syllabus
+= Apply these reactions in conversions between amines and other functional groups in the syllabus
+= Explain why aniline is more reactive than benzene in electrophilic substitution
+= Write the reaction of aniline with bromine
+L|10.2|Basicity of amines|2|51
+- Basicity of amines compared with alcohols
+- Basicity of primary aliphatic amines compared with aniline
+- Basicity of amines compared with amides
+= Compare the basicity of primary amines with alcohols, aniline and primary amides from how available the lone pair on nitrogen is
+L|10.3|Diazonium salts|4|52
+- Reactions in which the diazonium group is replaced by an atom or another group
+-- Reactions with
+--- Water
+--- Hypophosphorous acid
+--- CuCl
+--- CuCN
+--- CuBr
+--- KI
+- Reactions in which the diazonium ion acts as an electrophile
+-- Coupling reaction with phenol
+-- Coupling reaction with 2-naphthol
+= Describe how a diazonium salt is prepared
+= Write reactions of diazonium salts with water, H₃PO₂, CuCl, CuCN, CuBr and KI
+= Recognize that the −N≡N⁺ group is easily replaced because N₂ is a good leaving group
+= Recognize that the −N≡N⁺ group can act as an electrophile
+= Test for aniline with a diazonium salt and record observations
+U|11|Chemical Kinetics|41
+C|11|Use chemical kinetics to find and control the rate of chemical reactions
+L|11.1|Reaction rate and the factors affecting it|6|53-54
+- Rate of a reaction
+- Rate in terms of concentration for aA + bB → cC + dD
+- Rate with respect to reactant A: −(ΔC_A/Δt)
+- Rate with respect to product D: ΔC_D/Δt
+- Factors affecting the rate of reactions
+-- Temperature
+-- Concentration / pressure
+-- Physical nature (surface area of reactants)
+-- Catalysts
+= Give examples of reactions with different rates and compare them
+= State the factors affecting rate: temperature, concentration, pressure, physical nature (surface area) and catalysts
+= Generalize a reaction as aA + bB → cC + dD
+= State that concentration change is the basic measure of reaction rate
+= Define rate as −(ΔC_A/Δt) for reactant A or ΔC_D/Δt for product D
+= Explain that reactants are used and products formed at different rates in one reaction
+= State that these rates depend on the stoichiometric coefficients
+= State the generalized rate = −(1/a)(ΔC_A/Δt) = (1/d)(ΔC_D/Δt)
+= State that rate is change in concentration per unit time for any change
+= Show with examples that the time for a fixed change can measure rate (rate ∝ 1/t)
+= Explain that properties that depend on amount or concentration, such as colour intensity or turbidity, can compare rates
+= Give examples of slow reactions where the time is easy to measure
+L|11.2|Collision theory|6|55
+- Energy diagram for a single-step reaction
+-- Activation energy
+- Conditions for a reaction to occur
+-- Collision of molecules
+-- Correct orientation
+-- Overcoming the activation energy
+- Effect of temperature on reaction rate
+= Draw energy diagrams for single-step reactions
+= Define activation energy
+= List the conditions needed for a reaction to occur
+= State that raising temperature raises the kinetic energy of molecules
+= Draw simplified Maxwell–Boltzmann curves at two temperatures and compare molecular kinetic energies
+= Explain the faster rate at higher temperature from higher kinetic energy and more collisions
+= Explain more collisions per unit volume per unit time using concentration
+= State that the number of correctly oriented collisions is proportional to the total number of collisions
+L|11.3|Rate laws and order|16|56-57
+- Ways to express rate
+-- Initial rate
+-- Instantaneous rate
+-- Average rate
+- Effect of concentration on rate
+-- Rate law, order with respect to each component, overall order
+-- Rate constant
+-- Zeroth, first and second order reactions only
+-- Half-life of a first order reaction and its graph (equation not needed)
+- Finding the order and rate constant
+-- Initial rate method
+- Effect of acid concentration on the rate of reaction of Mg with acids [P]
+- Effect of concentration on the rate of reaction between Na₂S₂O₃ and HNO₃ [P]
+= Show initial, instantaneous and average rates with suitable graphs
+= Explain how the order with respect to a reactant and its concentration affect rate
+= Define the rate law, rate = k[A]ˣ[B]ʸ
+= Define the terms in the rate law
+= Write rate laws for zeroth, first and second order reactions
+= Derive the units of the rate constant (coherent and non-coherent SI) for zeroth, first and second order reactions
+= Interpret the overall order of a reaction
+= Show graphically how rate varies with concentration for zeroth, first and second order reactions
+= Define and interpret half-life
+= Explain that the half-life of a first order reaction does not depend on initial concentration
+= Give examples of reactions of different orders
+= Carry out experiments that show zeroth, first and second order reactions
+= Find the order with respect to each reactant from experimental data
+= Solve problems on rate laws and order
+L|11.4|Physical nature and catalysts|2|57
+- Effect of physical nature and catalysts on reaction rate
+= State that a larger surface area of a solid reactant raises the rate through more collisions
+= Describe how a catalyst works in terms of activation energy
+L|11.5|Reaction mechanisms|11|58
+- Elementary reactions
+- Multistep reactions
+-- Energy diagrams
+-- Transition states and intermediates
+- Rate-determining step and its effect on the overall rate
+- Finding the order with respect to Fe³⁺ for the reaction between Fe³⁺ and I⁻ [P]
+! The outcome on mechanism and order is printed twice; both are kept so outcomes match the print one to one.
+= Tell elementary reactions from multistep reactions
+= Explain how the mechanism of a reaction relates to its order
+= Draw energy profiles
+= Mark intermediates and transition states on an energy diagram
+= Explain molecularity and order for elementary and multistep reactions
+= Build energy profiles that explain what follows collisions, using energetics
+= Explain how Fe³⁺ concentration affects the rate of the Fe³⁺–I⁻ reaction
+= Explain how the mechanism of a reaction relates to its order (repeated in print)
+= Find the rate-determining step and mechanism from energy profiles
+U|12|Equilibrium|94
+C|12|Use equilibrium principles to find the macroscopic properties of closed systems in dynamic equilibrium
+L|12.1|Chemical equilibrium|19|59-60
+- Systems in equilibrium: dynamic processes and reversibility
+- Homogeneous and heterogeneous equilibria
+-- Chemical
+-- Ionic
+-- Solubility
+-- Phase
+-- Electrode
+- Equilibrium law
+-- Equilibrium constant
+- Chemical equilibrium
+-- Kc, Kp and Q
+-- Kp = Kc(RT)^Δn
+- Equilibrium position
+-- Factors affecting the equilibrium position
+-- Le Chatelier's principle
+- Studying a dynamic equilibrium with the Fe³⁺/SCN⁻ system [P]
+- Effect of temperature on the NO₂/N₂O₄ equilibrium [P]
+= Explain dynamic equilibrium using reversible reactions in closed systems
+= State that macroscopic properties stay constant at equilibrium
+= Describe equilibrium using changes of state, solutions, chemical and ionic systems, sparingly soluble salts and electrodes
+= State the equilibrium law
+= Write Kc and Kp for the given homogeneous and heterogeneous systems
+= Define Q
+= Compare Q and K
+= State that the equilibrium constant is fixed at constant temperature
+= Derive the relationship between Kp and Kc
+= Explain the equilibrium position
+= Describe how concentration, pressure, temperature and catalysts affect the equilibrium position
+= State Le Chatelier's principle
+= Predict with Le Chatelier's principle how changes in concentration, pressure and temperature shift an equilibrium
+= Solve problems with Kc, Kp and Kp = Kc(RT)^Δn
+= Examine the effect of concentration on the Fe³⁺/SCN⁻ equilibrium
+= Examine the effect of pressure on the NO₂/N₂O₄ equilibrium
+L|12.2|Acids, bases and ionic equilibria|26|60-62
+- Acids, bases and salts
+-- Theories of acids and bases
+-- Conjugate acids and bases
+- Dissociation constants Kw, Ka and Kb
+- Ostwald's dilution law
+- pH
+- pH of monobasic acids and monoacidic bases
+- pH of salt solutions
+- Acid–base titrations
+-- Simple calculations from titrations
+-- Titration curves
+- Theory of indicators
+- Finding the equivalence point (visual methods with indicators only)
+-- Choosing an indicator from its pK_In
+- Testing the pH of salt solutions to find whether they are acidic, basic or neutral [P]
+- Titrating Na₂CO₃ with HCl using phenolphthalein and methyl orange [P]
+= Describe the Arrhenius, Brønsted–Lowry and Lewis theories with examples
+= Classify acids and bases as weak or strong
+= Explain conjugate acids and bases with examples
+= Write the Kw expression from the self-ionization of water
+= Give expressions for Ka and Kb
+= Derive equations for Ka, Kb and the dilution law
+= Derive the relationship between Ka and Kb of a conjugate acid–base pair
+= Solve problems with Kw, Ka and Kb
+= Define pH
+= Explain the hydrolysis of salts
+= Calculate the pH of solutions of acids and bases
+= Calculate the pH of salt solutions, considering hydrolysis of cations and anions
+= Solve titration problems
+= State that pH indicators are weak acids or weak bases
+= Explain that indicators have different colours in their un-ionized and ionized forms
+= State that an indicator's colour change range depends on its dissociation constant (K_In)
+= Explain that an indicator is chosen so its pK_In matches the equivalence point pH or the steep part of the curve
+= Use indicator theory to choose an indicator for a titration
+= Calculate the pH at the equivalence point of acid–base reactions
+= Sketch titration curves for different acid–base titrations
+= State that pH changes sharply near the equivalence point for a small added volume
+= Discuss qualitatively the titration curve of Na₂CO₃ with HCl
+= Find experimentally whether salt solutions are acidic, basic or neutral by testing pH
+= Titrate Na₂CO₃ with HCl using phenolphthalein and methyl orange
+L|12.3|Buffer solutions|12|62
+- Buffer solutions (qualitative and quantitative)
+- Henderson equation, derivation and uses (monobasic and monoacidic systems only; no quadratic equations)
+- pH of a buffer system
+= Define a buffer solution
+= Investigate buffer solutions qualitatively and quantitatively
+= Derive the Henderson equation for monobasic and monoacidic buffers
+= Use the Henderson equation in simple calculations
+= Explain the pH of a buffer qualitatively and quantitatively
+L|12.4|Solubility product|12|63
+- Solubility product (Ksp) and ionic product
+-- Precipitation
+-- Solubility
+-- Common ion effect
+- Use in qualitative analysis of cations (group analysis)
+- Determining the solubility product of Ca(OH)₂ [P]
+= State that some ionic compounds are very soluble in water and some only sparingly
+= Apply equilibrium to a sparingly soluble electrolyte using Ksp
+= State the condition for an ionic compound to precipitate from solution
+= Solve problems on the Ksp of sparingly soluble electrolytes
+= Apply the common ion effect
+= Identify cations by precipitation and the solubility of the precipitate in different reagents
+= Explain the solubility of precipitates using the solubility product
+= Divide the listed cations into five groups from the solubility products of their compounds under different conditions
+= Determine the Ksp of Ca(OH)₂ experimentally
+L|12.5|Phase equilibria in one-component systems|4|64
+- Pure liquid systems
+-- Liquid–vapour equilibrium
+-- Liquid–vapour equilibrium in terms of molecular motion
+-- Saturated vapour pressure and boiling point
+-- How the vapour pressure of water and other liquids varies with temperature
+-- Critical temperature
+-- Phase diagram of a one-component system
+--- Phase diagram of water
+--- Triple point
+- Vapour pressure and boiling point
+= State what a phase is, with examples
+= Identify pure liquid systems
+= Explain liquid–vapour equilibrium from molecular motion
+= Define saturated vapour pressure
+= Define boiling temperature
+= Explain how the vapour pressure of liquids varies with temperature
+= Identify how vapour pressure relates to boiling point
+= Define critical temperature
+= Name the triple point of water from its phase diagram
+L|12.6|Binary liquid systems|12|65
+- Liquid–liquid systems
+-- Completely miscible liquid pairs
+- Raoult's law
+- Ideal solutions
+- Non-ideal solutions
+- Phase diagrams for completely miscible liquids, excluding azeotropes
+-- Vapour pressure–composition graphs
+- Temperature–composition phase diagrams and fractional distillation
+= Classify liquid pairs as completely miscible, partially miscible or immiscible, with examples
+= Apply equilibrium and kinetics to a binary liquid system to derive Raoult's law
+= Define an ideal solution
+= Explain how and why non-ideal solutions deviate from Raoult's law, using composition–vapour pressure graphs
+= Use Raoult's law to find liquid and vapour compositions at equilibrium
+= Describe ideal and non-ideal behaviour of binary systems
+= State that simple distillation separates non-volatile components from a volatile liquid
+= Give examples of simple and fractional distillation
+= State that fractional distillation separates volatile components of a liquid mixture
+L|12.7|Partition between immiscible liquids|9|66
+- Completely immiscible liquid pairs
+- Partition coefficient
+- Determining the distribution coefficient of ethanoic acid between water and 2-butanol [P]
+= Give examples of immiscible liquid pairs: CCl₄/H₂O, CHCl₃/H₂O, C₆H₆/H₂O
+= Explain the partition coefficient, K_D
+= State the conditions for the Nernst distribution law
+= Solve problems with K_D
+= Determine the distribution coefficient of ethanoic acid between water and 2-butanol experimentally
+U|13|Electrochemistry|33
+C|13|Investigate the importance of electrochemical systems
+L|13.1|Conductivity of solutions|4|67
+- Types of electrolytes
+- Conductance (1/R)
+- Conductivity as the reciprocal of resistivity, κ = l/(AR)
+- Factors affecting conductivity
+-- Nature of solute: aqueous strong, weak and non-electrolytes; molten electrolytes
+-- Concentration
+-- Temperature
+= State what strong, weak and non-electrolytes are
+= Give examples of strong, weak and non-electrolytes in water
+= Compare electrical and ionic conductors by their current-carrying particles
+= Explain that reactions at both electrodes are needed for current to pass through an electrolyte
+= Define resistance and resistivity
+= Define conductance and conductivity
+= State the factors affecting the conductivity of an electrolyte solution
+L|13.2|Electrodes and electrode reactions|6|68
+- Reversible electrodes in equilibrium and their reactions
+-- Metal–metal ion
+-- Metal–insoluble salt
+-- Gas electrodes (O₂, H₂, Cl₂)
+-- Redox electrodes, e.g. Pt(s) | Fe³⁺(aq), Fe²⁺(aq)
+= Sketch a metal–metal ion electrode
+= Write reversible electrode reactions for common metal–metal ion electrodes, with examples
+= Describe the potential difference at the electrode–electrolyte interface
+= Illustrate gas, metal–metal ion, metal–insoluble salt and redox electrodes
+= Write reversible electrode reactions for each type of electrode
+= Define the standard electrode
+= Write electrodes in standard notation
+L|13.3|Electrochemical cells|15|69-70
+- Liquid junction
+-- Salt bridge
+-- Separator
+- Cells without a liquid junction
+- Electrochemical cells
+-- Cell reactions
+-- Electromotive force of a cell
+- Electrode potential (E)
+- Standard electrode potential (E°): E°cell = E°(cathode) − E°(anode) (Nernst equation not needed)
+- Different types of practical cells
+-- Daniell cell
+- Electrochemical series
+-- Properties of elements from their position in the series
+-- Position of metals in the series and their occurrence and extraction
+- Finding the relative position of common metals in the electrochemical series [P]
+- Preparing a standard Ag(s) | AgCl(s) | Cl⁻(aq) electrode [P]
+= State the use of a liquid junction, salt bridge or separator
+= Give an example of a cell without a liquid junction
+= Describe the electrode potential of an electrode
+= Introduce the standard hydrogen electrode as a reference electrode
+= Define standard electrode potential
+= Explain how to measure the standard electrode potential of an electrode
+= State the factors affecting electrode potential
+= State silver–silver chloride and calomel electrodes as practical reference electrodes
+= Give examples of electrochemical cells with diagrams
+= Write cells in conventional notation using the standard rules
+= Write the electrode reactions of a simple cell
+= Define electromotive force
+= Solve simple problems on electromotive force
+= Describe the factors affecting electromotive force
+= Name cells used in daily life (Leclanché cell, lead–acid accumulator)
+= Draw a Daniell cell
+= Build the electrochemical series from standard electrode potentials
+= Relate the position of metals in the series to their occurrence, extraction and chemical properties
+= Find the relative position of common metals in the electrochemical series experimentally
+= Prepare a standard Ag(s) | AgCl(s) | Cl⁻(aq) electrode in the laboratory
+L|13.4|Electrolysis|8|71
+- Principles of electrolysis
+- Electrolysis of water
+- Electrolysis of aqueous CuSO₄ / CuCl₂ with copper electrodes
+- Electrolysis of aqueous CuSO₄ with platinum electrodes
+- Electrolysis of aqueous NaCl / Na₂SO₄ with carbon electrodes
+- Electrolysis of molten NaCl (principle only)
+- Using the Faraday constant in electrochemical calculations
+= Define electrolysis
+= Describe the principles of electrolysis
+= Predict the products of simple electrolytic systems
+= Solve simple problems with the Faraday constant
+U|14|Industrial Chemistry and Environmental Pollution|65
+! The term table lists levels 14.1 to 14.8; the syllabus has seven levels in this unit.
+C|14|Investigate selected chemical industries to see how principles are applied and to identify industrial pollutants
+L|14.1|Industries based on s block elements|11|72
+- Basic factors in designing a chemical industry
+- Choosing raw materials
+- Production of
+-- Magnesium from bittern (Dow process)
+-- NaOH (membrane cell method)
+-- Soap
+-- Na₂CO₃ (Solvay process)
+- Preparing a soap sample in the laboratory [P]
+= List the factors to consider in designing a chemical industry
+= Describe the factors in choosing natural raw materials for an industry
+= Describe the physical and chemical principles in producing Mg, NaOH and Na₂CO₃, and their uses
+= Prepare soap in the laboratory and describe how to improve its quality
+L|14.2|Industries based on p block elements|8|72
+- Production and uses of
+-- Ammonia (Haber process)
+-- Nitric acid (Ostwald process)
+-- Sulphuric acid (Contact process)
+= Describe the physical and chemical principles in producing ammonia, nitric acid and sulphuric acid, and identify their uses
+L|14.3|Industries based on d block elements|4|73
+- Production and uses of titanium dioxide from rutile (chloride process)
+- Production and uses of iron in the blast furnace
+= Describe the production of titanium dioxide and the principles involved
+= Describe the uses of TiO₂
+= Describe the principles of extracting iron in the blast furnace
+L|14.4|Polymers|8|73
+- Addition and condensation polymers and polymerization
+-- Polythene, polyvinyl chloride (PVC), polystyrene, Teflon
+-- Polyesters and nylon
+-- Bakelite
+-- Plastic additives
+-- Natural polymers
+- Structure, properties and uses of natural rubber (NR)
+-- Coagulation of rubber latex and its prevention
+-- Vulcanization of NR
+= Introduce polymers, monomers and repeating units
+= Classify polymers as natural or synthetic, with examples
+= Classify polymers by polymerization type as addition or condensation
+= Identify the monomer, polymer, repeating unit, properties and uses of the given polymers
+= Describe types of plastic additives and their effects on the environment
+= Describe the structure, properties and uses of natural rubber
+= Describe the vulcanization of rubber
+= Explain the coagulation of rubber latex and how it is prevented
+L|14.5|Industries based on plant materials|12|74
+- Plant-based industries: ethanol, vinegar, biodiesel
+- Extracting and separating plant compounds by steam distillation (essential oils; structural formulae not tested)
+- Uses of ethanol, vinegar, essential oils and biodiesel
+- Extracting cinnamon oil from cinnamon leaves by steam distillation [P]
+- Preparing biodiesel [P]
+- Determining the percentage of acetic acid in vinegar [P]
+= Describe plants as a renewable raw material
+= Write equations for forming ethanol and vinegar from glucose
+= Describe the production of biodiesel
+= Describe essential oils as complex mixtures of volatile plant constituents
+= Explain the principles of steam distillation for extracting essential oils
+= State the uses of ethanol, vinegar, essential oils and biodiesel
+= Extract cinnamon oil from cinnamon leaves in the laboratory
+= Prepare a sample of biodiesel in the laboratory
+= Find the percentage of acetic acid in a vinegar sample in the laboratory
+L|14.6|Air pollution from industry|7|75
+- Air quality parameters (COₓ, NOₓ, SOₓ, CₓHᵧ, particulate matter)
+- Acid rain
+- Photochemical smog
+- Ozone layer depletion
+- Global warming
+= Name air quality parameters: COₓ, NOₓ, SOₓ, CₓHᵧ and particulate matter
+= Explain the chemistry of acid rain and its effects on the environment
+= Explain the chemistry of photochemical smog and its effects on the environment
+= Explain ozone layer depletion and its effects on the environment
+= Explain the chemistry of the greenhouse effect and global warming, and their effects on the environment
+= Describe measures that reduce air pollution
+L|14.7|Water pollution from industry|15|76
+- Water quality parameters: pH, temperature, conductivity, turbidity, hardness, dissolved oxygen (DO) and chemical oxygen demand (COD)
+- Eutrophication by NO₃⁻ and PO₄³⁻, mainly from overuse of fertilizers
+- Dissolved organic compounds in industrial effluent (e.g. latex industry)
+- Heavy metal ions (Cd, As, Pb, Hg)
+- Chemical oxygen demand (COD) and dissolved oxygen (DO)
+- Thermal pollution
+- Acidity and basicity
+- Turbidity and hardness of water
+- Determining dissolved oxygen in water by the Winkler method [P]
+= Name water quality parameters: pH, temperature, conductivity, turbidity, hardness, DO and COD
+= Record pH, temperature, conductivity, turbidity and hardness of a polluted water sample
+= Describe eutrophication by NO₃⁻ and PO₄³⁻ and its consequences
+= Describe the consequences of dissolved organic pollutants
+= Explain the common heavy metal water pollutants and their effects on the environment
+= Explain how DO and COD identify water pollution
+= Explain water pollution through acidity or basicity, thermal pollution, turbidity and hardness
+= Describe measures that reduce pollution by industrial discharge
+= Determine the dissolved oxygen level of fresh water experimentally

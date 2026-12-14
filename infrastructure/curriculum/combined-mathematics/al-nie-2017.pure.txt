@@ -1,0 +1,729 @@
+U|1|Real numbers|2
+C|1|Analyse the system of real numbers
+L|1.1|The set of real numbers|1|20
+- Historical evolution of the number system
+- Notations for sets of numbers: ℤ, ℤ⁺, ℚ, ℚ′, ℝ, ℝ⁺
+- Geometrical representation of real numbers
+-- Number line
+= Explain how the number systems evolved
+= Introduce notation for sets of numbers
+= Represent a real number geometrically
+L|1.2|Surds and decimals|1|20
+- Decimal representation of a real number
+-- Decimals: infinite, recurring and non-recurring decimals
+- Simplification of expressions involving surds
+= Classify decimal numbers
+= Rationalise the denominator of expressions with surds
+
+U|2|Functions|4
+C|2|Analyse functions of a single variable
+L|2.1|Review of functions|2|20
+- Intuitive idea of a function
+-- Constants and variables
+-- Expressions relating two variables
+-- Functions of a single variable
+-- Functional notation
+-- Domain, codomain and range
+-- One-one functions
+-- Onto functions
+-- Inverse functions
+= Explain the intuitive idea of a function
+= Recognise constants and variables
+= Describe the relationship between two variables
+= Explain inverse functions
+= Explain domain and codomain
+= Explain one-one functions and onto functions
+L|2.2|Types of functions|2|21
+- Types of functions
+-- Constant, linear, piecewise and modulus (absolute value) functions
+- Graph of a function
+- Composite functions
+= Recognise special functions
+= Sketch the graph of a function
+= Find composite functions
+
+U|3|Quadratic functions and equations|25
+C|3|Analyse quadratic functions
+L|3.1|Properties of quadratic functions|10|21
+- Quadratic functions
+-- Definition: f(x) ≡ ax² + bx + c; a, b, c ∈ ℝ and a ≠ 0
+-- Completing the square
+-- Discriminant
+- Properties of a quadratic function
+-- Greatest value, least value
+-- Existence or non-existence of real zeros
+-- Graphs of quadratic functions
+= Introduce quadratic functions
+= Explain what a quadratic function is
+= Sketch the properties of a quadratic function
+= Sketch the graph of a quadratic function
+= Describe the different types of graphs of the quadratic function
+= Describe the zeros of quadratic functions
+L|3.2|Roots of a quadratic equation|15|21-22
+- Roots of a quadratic equation
+-- Sum and product of the roots
+-- Equations whose roots are symmetric expressions of the roots of a quadratic equation
+-- Nature of roots using the discriminant
+-- Condition for two quadratic equations to have a common root
+-- Transformation of quadratic equations
+= Explain the roots of a quadratic equation
+= Find the roots of a quadratic equation
+= Express the sum and product of the roots in terms of the coefficients
+= Describe the nature of the roots of a quadratic equation
+= Find quadratic equations whose roots are symmetric expressions of α and β
+= Solve problems involving quadratic functions and quadratic equations
+= Transform roots to other forms
+
+U|4|Polynomials|7
+C|4|Manipulate polynomial functions
+L|4.1|Polynomials of a single variable|1|22
+- Polynomials of a single variable
+-- Terms, coefficients, degree, leading term, leading coefficient
+= Define a polynomial of a single variable
+= Distinguish among linear, quadratic and cubic functions
+= State the conditions for two polynomials to be identical
+L|4.2|Algebraic operations on polynomials|1|22
+- Addition, subtraction, multiplication, division and long division
+= Explain the basic mathematical operations on polynomials
+= Divide a polynomial by another polynomial
+L|4.3|Remainder and factor theorems|5|22
+- Division algorithm
+- Remainder theorem
+- Factor theorem and its converse
+- Solution of polynomial equations
+= State the division algorithm
+= State and prove the remainder theorem
+= State the factor theorem
+= Express the converse of the factor theorem
+= Solve problems involving the remainder theorem and factor theorem
+= Define zeros of a polynomial
+= Solve polynomial equations (order ≤ 4)
+
+U|5|Rational functions|6
+C|5|Resolve rational functions into partial fractions
+L|5.1|Partial fractions|6|23
+! The last outcome prints "irational" where "rational" appears to be meant.
+- Rational functions
+-- Proper and improper rational functions
+- Partial fractions of rational functions
+-- With distinct linear factors in the denominator
+-- With recurring linear factors in the denominator
+-- With quadratic factors in the denominator (up to 4 unknowns)
+= Define rational functions
+= Define proper and improper rational functions
+= Find partial fractions of proper rational functions (up to 4 unknowns)
+= Find partial fractions of improper rational functions (up to 4 unknowns)
+
+U|6|Index and logarithmic laws|1
+C|6|Manipulate index and logarithmic laws
+L|6.1|Using index and logarithmic laws|1|23
+- The index laws
+- Logarithmic laws of base
+- Change of base
+= Use index laws
+= Use logarithmic laws
+= Use change of base to solve problems
+
+U|7|Inequalities|14
+C|7|Solve inequalities involving real numbers
+L|7.1|Basic properties of inequalities|4|24
+- Basic properties of inequalities, including the trichotomy law
+- Numerical inequalities
+-- Representing inequalities on the real number line
+-- Introducing intervals using inequalities
+= Define inequalities
+= State the trichotomy law
+= Represent inequalities on a real number line
+= Denote inequalities in interval notation
+L|7.2|Analysing inequalities|4|24
+- Inequalities involving simple algebraic functions
+-- Manipulation of linear, quadratic and rational inequalities
+-- Finding the solutions of these inequalities
+--- Algebraically
+--- Graphically
+= State and prove fundamental results on inequalities
+= Solve inequalities involving algebraic expressions
+= Solve inequalities including rational functions, algebraically and graphically
+L|7.3|Modulus inequalities|6|24
+- Inequalities involving moduli (absolute value)
+-- Manipulation of simple inequalities involving the modulus sign
+-- Solutions of these inequalities
+--- Algebraically
+--- Graphically
+= State the modulus (absolute value) of a real number
+= Sketch graphs involving modulus functions
+= Solve inequalities involving modulus (linear functions only)
+
+U|8|Angular measurement|2
+C|8|Use relations involving angular measures
+L|8.1|Radians and degrees|1|25
+- Angular measure
+- The angle and its sign convention
+- Degree and radian measures
+= Introduce degrees and radians as units of angle
+= Convert degrees into radians and vice versa
+L|8.2|Arc length and sector area|1|25
+- Length of a circular arc, S = rθ
+- Area of a circular sector, A = ½r²θ
+= Find the length of an arc and the area of a circular sector
+
+U|9|Circular functions|16
+C|9|Interpret trigonometric functions
+L|9.1|Basic trigonometric functions|4|25
+- Basic trigonometric functions
+-- Definitions of the six basic trigonometric functions, domain and range
+= Explain trigonometric ratios
+= Define the basic trigonometric (circular) functions
+= Introduce the domains and ranges of circular functions
+L|9.2|Values at common angles|1|25
+- Values of the circular functions of the angles 0, π/6, π/4, π/3 and π/2
+= Find the values of trigonometric functions at given angles
+= State the sign of each basic trigonometric function in each quadrant
+L|9.3|Related angles|3|26
+- Trigonometric relations of the angles −θ, π/2 ± θ, π ± θ, 3π/2 ± θ, 2π ± θ etc.
+= Describe the periodic properties of circular functions
+= Describe the trigonometric relations of −θ, π/2 ± θ, π ± θ, 3π/2 + θ, 2π ± θ in terms of θ
+= Find the values of circular functions at given angles
+L|9.4|Graphs of trigonometric functions|4|26
+- Graphs of the basic trigonometric functions and their periodic properties
+= Represent the circular functions graphically
+= Draw graphs of combined circular functions
+L|9.5|General solutions|4|26
+- General solutions of the form sin θ = sin α, cos θ = cos α and tan θ = tan α
+= Solve trigonometric equations
+
+U|10|Trigonometric identities|14
+C|10|Manipulate trigonometric identities
+L|10.1|Pythagorean identities|4|27
+- Pythagorean identities
+-- Trigonometric identities
+= Explain what an identity is
+= Explain the difference between identities and equations
+= Obtain the Pythagorean identities
+= Solve problems involving Pythagorean identities
+L|10.2|Sum and difference formulae|2|27
+- Sum and difference formulae
+-- Applications involving sum and difference formulae
+= Construct addition formulae
+= Use addition formulae
+L|10.3|Product–sum and sum–product formulae|5|27
+- Product–sum and sum–product formulae
+-- Applications involving product–sum and sum–product formulae
+= Manipulate product–sum and sum–product formulae
+= Solve problems involving sum–product and product–sum formulae
+L|10.4|Double, triple and half angles|3|27
+- Double angle, triple angle and half angle formulae
+- Solutions of equations of the form a cos θ + b sin θ = c, where a, b, c ∈ ℝ
+= Derive formulae for double, triple and half angles
+= Solve problems using double, triple and half angles
+= Solve equations of the form a cos θ + b sin θ = c (only finding solutions is expected)
+
+U|11|Sine and cosine rules|7
+C|11|Apply the sine rule and cosine rule to solve trigonometric problems
+L|11.1|Stating the sine and cosine rules|1|28
+- Sine rule and cosine rule
+= Introduce the usual notation for a triangle
+= State the sine rule for any triangle
+= State the cosine rule for any triangle
+L|11.2|Proving and applying the rules|6|28
+- Problems involving the sine rule and cosine rule
+= Prove the sine rule
+= Prove the cosine rule
+= Solve problems involving the sine rule and cosine rule
+
+U|12|Inverse trigonometric functions|8
+C|12|Solve problems involving inverse trigonometric functions
+L|12.1|Describing inverse trigonometric functions|2|28
+- Inverse trigonometric functions
+- Principal values
+= Define inverse trigonometric functions
+= State the domain and range of inverse trigonometric functions
+L|12.2|Graphs of inverse functions|2|28
+- Sketching graphs of the inverse trigonometric functions sin⁻¹, cos⁻¹, tan⁻¹
+= Draw the graph of an inverse trigonometric function
+L|12.3|Problems with inverse functions|4|28
+- Problems involving inverse trigonometric functions
+= Solve simple problems involving inverse trigonometric functions
+
+U|13|Limits|18
+C|13|Determine the limit of a function
+L|13.1|Limit of a function|2|29
+- Intuitive idea of lim(x→a) f(x) = l, where a, l ∈ ℝ
+= Explain the meaning of a limit
+= Distinguish the cases where the limit of a function does not exist
+L|13.2|Theorems on limits|3|29
+- Basic theorems on limits and their applications
+= Express the theorems on limits
+L|13.3|The limit of (xⁿ − aⁿ)/(x − a)|3|29
+- Proof of lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹, where n is a rational number, and its applications
+= Prove that lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹, where n is a rational number
+= Solve problems involving this result
+L|13.4|The limit of sin x / x|3|29
+- Sandwich theorem (without proof)
+- Proof of lim(x→0) (sin x)/x = 1 and its applications
+= State the sandwich theorem
+= Prove that lim(x→0) (sin x)/x = 1
+= Solve problems using this result
+L|13.5|One-sided limits|2|30
+- Intuitive idea of a one-sided limit
+- Right-hand limit and left-hand limit: lim(x→a⁺) f(x), lim(x→a⁻) f(x)
+= Interpret one-sided limits
+= Find one-sided limits of a given function at a given real number
+L|13.6|Limits at infinity|2|30
+- Limit of a rational function as x → ±∞
+-- Horizontal asymptotes
+= Interpret limits at infinity
+= Explain horizontal asymptotes
+L|13.7|Infinite limits|1|30
+- Infinite limits
+-- Vertical asymptotes using one-sided limits
+= Explain vertical asymptotes
+L|13.8|Continuity at a point|2|30
+- Intuitive idea of continuity
+= Explain continuity at a point using examples
+
+U|14|Differentiation|30
+C|14|Differentiate functions using suitable methods
+L|14.1|The idea of a derivative|6|31
+- Derivative as the slope of the tangent line
+- Derivative as a limit
+- Derivative as a rate of change
+= Explain slope and tangent at a point
+= Define the derivative as a limit
+= Explain rate of change
+L|14.2|Derivatives from first principles|5|31
+- Derivatives from first principles
+-- xⁿ, where n is a rational number
+-- Basic trigonometric functions
+-- Functions formed by elementary algebraic operations on the above
+= Find derivatives from first principles
+L|14.3|Theorems on differentiation|3|31
+- Theorems on differentiation
+-- Constant multiple rule
+-- Sum rule
+-- Product rule
+-- Quotient rule
+-- Chain rule
+= State the basic rules of differentiation
+= Solve problems using the basic rules of differentiation
+L|14.4|Derivatives of inverse trigonometric functions|3|31
+- Derivatives of inverse trigonometric functions
+= Find the derivatives of inverse trigonometric functions
+= Solve problems using the derivatives of inverse trigonometric functions
+L|14.5|Natural exponential function|2|32
+- Properties of the natural exponential function
+-- d/dx (eˣ) = eˣ
+-- Graph of eˣ
+= Define the exponential function eˣ
+= Express the domain and range of the exponential function
+= State that e is an irrational number
+= Describe the properties of eˣ
+= Write estimates of the value of e
+= Write the derivative of the exponential function and use it to solve problems
+= Sketch the graph of y = eˣ
+L|14.6|Natural logarithmic function|3|32
+- Properties of the natural logarithmic function
+-- Definition of ln x or logₑx (x > 0) as the inverse function of eˣ, its domain and range
+-- d/dx (ln x) = 1/x, for x > 0
+-- Graph of ln x
+- Definition of aˣ and its derivative
+= Define the natural logarithmic function
+= Express the domain and range of the logarithmic function
+= Express the properties of ln x
+= Describe the graph of y = ln x
+= Define the function aˣ for a > 0
+= Express the domain and range of y = aˣ
+= Solve problems involving the logarithmic function
+= Deduce the derivative of ln x
+= Deduce the derivative of aˣ
+= Solve problems using the derivatives of ln x and aˣ
+L|14.7|Implicit and parametric functions|6|33
+- Intuitive idea of implicit functions and parametric functions
+- Differentiation of implicit functions and parametric equations, including parametric forms of the parabola y² = 4ax, ellipse x²/a² + y²/b² = 1, hyperbola x²/a² − y²/b² = 1 and xy = c²
+= Define implicit functions
+= Find the derivatives of implicit functions
+= Differentiate parametric functions
+= Write the equations of the tangent and normal to a curve at a given point
+L|14.8|Higher order derivatives|2|33
+- Successive differentiation
+- Derivatives of higher order
+= Find derivatives of higher order
+= Differentiate functions of various types
+= Find relationships among derivatives of various orders
+
+U|15|Applications of derivatives|15
+C|15|Analyse the behaviour of a function using derivatives
+L|15.1|Turning points|5|34
+- Stationary points
+- Increasing and decreasing functions
+- Local maximum points and local minimum points
+- Point of inflection
+- First derivative test and second derivative test
+= Define stationary points of a given function
+= Describe local (relative) maximum and local minimum
+= Use the first derivative test to find maximum and minimum points
+= State that some stationary points are neither a local maximum nor a local minimum
+= Introduce points of inflection
+= Use the second derivative to test whether a turning point is a local maximum or minimum
+L|15.2|Concavity|2|34
+- Concavity and points of inflection
+= Use the second derivative test to find concavity
+L|15.3|Curve sketching|4|34
+- Sketching curves only (including horizontal and vertical asymptotes)
+= Sketch the graph of a function
+L|15.4|Optimisation problems|4|34
+- Optimisation problems
+= Use derivatives to solve real-life problems
+
+U|16|Integration|28
+C|16|Find indefinite and definite integrals of functions
+L|16.1|Indefinite integrals from anti-derivatives|3|35
+- Integration as the reverse process of differentiation (anti-derivatives of a function)
+= Find indefinite integrals using the results of derivatives
+L|16.2|Theorems on integration|2|35
+- Theorems on integration
+= Use theorems on integration
+L|16.3|Fundamental theorem of calculus|2|35
+- Fundamental theorem of calculus
+- Intuitive idea of the definite integral
+- Definite integral and its properties
+- Evaluation of definite integrals
+= Use the fundamental theorem of calculus to solve problems
+= Use the properties of the definite integral
+= Solve problems involving definite integrals
+L|16.4|Integrating rational functions|5|35
+- Indefinite integrals of functions of the form f′(x)/f(x), where f′(x) is the derivative of f(x)
+= Use the formula to find integrals
+L|16.5|Using partial fractions and identities|3|35
+- Use of partial fractions
+- Use of trigonometric identities
+= Use partial fractions for integration
+= Use trigonometric identities for integration
+L|16.6|Integration by substitution|4|36
+- Integration by substitution
+= Use suitable substitutions to find integrals
+L|16.7|Integration by parts|3|36
+- Integration by parts
+= Use integration by parts to solve problems
+L|16.8|Area bounded by curves|4|36
+- Uses of integration
+-- Area under a curve
+-- Area between two curves
+= Use definite integrals to find the area under a curve and between two curves
+L|16.9|Volume of revolution|2|36
+- Use of the formula ∫ₐᵇ π(f(x))² dx to find the volume of revolution
+= Use the integration formula to find the volume of revolution
+
+U|17|Cartesian coordinates|3
+C|17|Use the rectangular Cartesian system and geometrical results
+L|17.1|Distance between two points|1|37
+- Rectangular Cartesian coordinates
+-- Rectangular Cartesian system
+-- Distance between two points
+= Explain the Cartesian coordinate system
+= Define the abscissa and the ordinate
+= Introduce the four quadrants of the Cartesian plane
+= Find the length of a line segment joining two points
+L|17.2|Dividing a line segment|2|37
+- Coordinates of the point that divides a line segment joining two points in a given ratio
+-- Internally
+-- Externally
+= Find the coordinates of the point dividing a line segment internally in a given ratio
+= Find the coordinates of the point dividing a line segment externally in a given ratio
+
+U|18|Straight lines|17
+! The levels add up to 17 periods; the term table prints 16.
+C|18|Interpret the straight line in terms of Cartesian coordinates
+L|18.1|Equation of a straight line|5|38
+- Straight line
+-- Inclination (angle), gradient (slope)
+-- Intercepts on the x and y axes
+-- Various forms of the equation of a straight line
+= Interpret the gradient of a line and the x and y intercepts
+= Derive various forms of the equation of a straight line
+L|18.2|Lines through an intersection|2|38
+- Point of intersection of two non-parallel straight lines
+- Equation of the straight line passing through the point of intersection of two non-parallel lines
+= Find the coordinates of the point of intersection of two non-parallel lines
+= Find the equation of the line through the intersection of two given lines
+L|18.3|Relative position of two points|2|38
+- Condition that two given points are on the same or opposite sides of a given straight line
+= Find the condition for two points to be on the same side or opposite sides of a line
+L|18.4|Angle between two lines|2|38
+- Angle between two straight lines
+- Relationship between the gradients of pairs of
+-- Parallel lines
+-- Perpendicular lines
+= Find the angle between two lines using their gradients
+= Find the condition for two lines to be parallel or perpendicular
+L|18.5|Perpendicular distance and bisectors|6|38
+- Parametric equation of a straight line
+- Perpendicular distance from a point to a straight line
+- Equations of the bisectors of the angles between two intersecting lines
+= Derive the parametric equation of a straight line
+= Find the perpendicular distance from a point to a line using the parametric equation
+= Find the equations of the angle bisectors of two non-parallel lines
+
+U|19|Mathematical induction|5
+C|19|Apply the principle of mathematical induction as a proof for results about positive integers
+L|19.1|Principle of mathematical induction|5|39
+- Method of mathematical induction
+-- Principle of mathematical induction
+-- Applications involving divisibility, summation and inequalities
+= State the principle of mathematical induction
+= Prove various results using the principle of mathematical induction
+
+U|20|Finite series|8
+! The term table groups units 20 and 21 as 18 periods; their levels add up to 19.
+C|20|Find sums of finite series
+L|20.1|Finite series and their properties|3|39
+- Sigma notation
+- Σ(Uᵣ + Vᵣ) = ΣUᵣ + ΣVᵣ, summed from r = 1 to n
+- ΣkUᵣ = kΣUᵣ, where k is a constant
+= Describe a finite sum
+= Use the properties of Σ notation
+L|20.2|Sums of elementary series|5|40
+- Arithmetic series and geometric series
+- Σr, Σr², Σr³ and their applications
+= Find the general term and the sum of an AP and a GP
+= Prove and use the formulae for Σr, Σr², Σr³ to sum series
+
+U|21|Infinite series|11
+C|21|Investigate infinite series
+L|21.1|Summing series by various methods|8|40
+- Summation of series
+-- Method of differences
+-- Method of partial fractions
+-- Principle of mathematical induction
+= Use various methods to find the sum of a series
+L|21.2|Convergence and divergence|3|40
+- Sequences
+- Partial sums
+- Concept of convergence and divergence
+- Sum to infinity
+= Interpret sequences
+= Find the partial sum of an infinite series
+= Explain convergence and divergence using partial sums
+= Find the sum of a convergent series
+
+U|22|Binomial expansion|9
+! The levels add up to 9 periods. The term table lists 22.1 to 22.3 with 12 periods, but the detailed syllabus has no 22.3.
+C|22|Explore the binomial expansion for positive integral indices
+L|22.1|Properties of the binomial expansion|3|41
+- Binomial theorem for positive integral indices
+-- Binomial coefficients, general term
+-- Proof of the theorem using mathematical induction
+= State the binomial theorem for positive integral indices
+= Write the general term and binomial coefficient
+= Prove the theorem using mathematical induction
+L|22.2|Applying the binomial theorem|6|41
+! Highest term and highest coefficient are not expected.
+- Relationships among the binomial coefficients
+- Specific terms
+= Write the relationships among the binomial coefficients
+= Find specific terms of binomial expansions
+
+U|23|Complex numbers|20
+! The levels add up to 20 periods. The term table lists only 23.1 to 23.6, with 18 periods.
+C|23|Interpret the system of complex numbers
+L|23.1|The complex number system|2|41
+- Imaginary unit
+- Introduction of ℂ, the set of complex numbers
+- Real part and imaginary part of a complex number
+- Purely imaginary numbers
+- Equality of two complex numbers
+= State the imaginary unit
+= Define a complex number
+= State the real part and imaginary part of a complex number
+= Use the equality of two complex numbers
+L|23.2|Algebraic operations|2|42
+- Algebraic operations on complex numbers: z₁ + z₂, z₁ − z₂, z₁·z₂, z₁/z₂ (z₂ ≠ 0)
+= Define algebraic operations on complex numbers
+= Use operations between two complex numbers and verify that the results are complex numbers
+= Carry out basic operations on complex numbers
+L|23.3|Complex conjugate|2|42
+- Definition of z̄
+- Proofs of the following results
+-- The conjugate of z₁ + z₂ is z̄₁ + z̄₂
+-- The conjugate of z₁ − z₂ is z̄₁ − z̄₂
+-- The conjugate of z₁·z₂ is z̄₁·z̄₂
+-- The conjugate of z₁/z₂ is z̄₁/z̄₂
+= Define z̄
+= State basic properties of the complex conjugate
+= Prove the basic properties of the complex conjugate
+L|23.4|Modulus of a complex number|4|42
+! The first outcome prints "modulus λ + μ ≠ 0", which appears to be a slip for |z|.
+! The print shows 2Re(z₁·z₂) with no bar on z₂; the correct form with z̄₂ is given here.
+- Definition of |z|, the modulus of a complex number z
+- Proofs of the following results
+-- |z₁·z₂| = |z₁|·|z₂|
+-- |z₁/z₂| = |z₁|/|z₂| if z₂ ≠ 0
+-- z·z̄ = |z|²
+-- |z₁ + z₂|² = |z₁|² + 2Re(z₁·z̄₂) + |z₂|²
+- Applications of these results
+= Define the modulus of a complex number z
+= Prove the basic properties of the modulus
+= Apply the basic properties of the modulus
+L|23.5|The Argand diagram|4|43-44
+! One outcome prints "r = 0" where r > 0 appears to be intended.
+- The Argand diagram
+- Representing z = x + iy by the point (x, y)
+- Geometrical representations of z₁ + z₂, z₁ − z₂, z̄, λz, where λ ∈ ℝ
+- Polar form of a non-zero complex number
+- Definition of arg(z)
+- Definition of Arg z: the principal value θ of the argument, with −π < θ ≤ π
+- Geometrical representation of
+-- z₁·z₂ and z₁/z₂, z₂ ≠ 0
+-- r(cos α + i sin α), where α ∈ ℝ, r > 0
+-- (λz₁ + μz₂)/(λ + μ), where λ, μ ∈ ℝ and λ + μ ≠ 0
+- Proof of the triangle inequality |z₁ + z₂| ≤ |z₁| + |z₂|
+- Deduction of the reverse triangle inequality ||z₁| − |z₂|| ≤ |z₁ − z₂|
+= Represent a complex number on the Argand diagram
+= Construct points representing z₁ + z₂, z̄ and λz, where λ ∈ ℝ
+= Express a non-zero complex number in polar form z = r(cos θ + i sin θ), r > 0, θ ∈ ℝ
+= Define the argument of a complex number
+= Define the principal argument of a non-zero complex number
+= Construct points representing z₁z₂ and z₁/z₂ in the Argand diagram
+= Construct points representing r(cos α + i sin α)
+= Construct points representing (λz₁ + μz₂)/(λ + μ), where λ, μ ∈ ℝ and λ + μ ≠ 0
+= Prove the triangle inequality
+= Deduce the reverse triangle inequality
+= Use these inequalities to solve problems
+L|23.6|De Moivre's theorem|2|44
+- State and prove De Moivre's theorem for a positive integral index
+- Elementary applications of De Moivre's theorem
+= State and prove De Moivre's theorem
+= Solve problems involving elementary applications of De Moivre's theorem
+L|23.7|Locus of a variable complex number|4|44
+- Locus of
+-- |z − z₀| = k and |z − z₀| ≤ k
+-- Arg(z − z₀) = α and Arg(z − z₀) ≤ α, where −π ≤ α ≤ π and z₀ is fixed
+-- |z − z₁| = |z − z₂|, where z₁ and z₂ are given distinct complex numbers
+= Sketch the locus of variable complex numbers in the Argand diagram
+= Obtain the Cartesian equation of a locus
+
+U|24|Permutations and combinations|14
+! The levels add up to 14 periods; the term table prints 15 and lists 24.5, which the detailed syllabus does not have.
+C|24|Use permutations and combinations as models for sorting and arranging
+L|24.1|Factorial|1|45
+- Definition of n!, the factorial of n, for n ∈ ℤ⁺ or n = 0
+-- General form
+-- Recursive relation
+= Define factorial
+= State the recursive relation for factorials
+L|24.2|Fundamental principle of counting|2|45
+- Techniques based on the principles of counting
+= Explain the fundamental principle of counting
+L|24.3|Permutations|6|45
+- Permutations
+-- Definition
+-- The notation ⁿPᵣ and the formulae, where 0 ≤ r ≤ n
+= Define ⁿPᵣ and obtain the formulae for ⁿPᵣ
+= Find the number of permutations of n different objects taken r at a time
+= Find the number of permutations of different objects taken all at a time
+= Find permutations of n objects that are not all different
+= Find the number of permutations of n objects, not all different, taken r at a time
+L|24.4|Combinations|5|46
+- Combinations
+-- Definition
+-- Definition of ⁿCᵣ and its formula
+-- Distinction between permutation and combination
+= Define combination
+= Find the number of combinations of different objects taken r at a time (0 ≤ r ≤ n)
+= Define ⁿCᵣ and find a formula for it
+= Find the number of combinations of n objects, not all different, taken r at a time (0 ≤ r ≤ n)
+= Explain the distinction between permutations and combinations
+
+U|25|Matrices|14
+C|25|Manipulate matrices
+L|25.1|Basic properties of matrices|2|46
+- Definition and notation
+-- Elements, rows, columns
+-- Size of a matrix
+-- Row matrix, column matrix, square matrix, null matrix
+- Equality of two matrices
+- Meaning of λA, where λ is a scalar
+-- Properties of the scalar product
+-- Definition of addition
+-- Compatibility for addition
+-- Properties of addition
+- Multiplication of matrices
+-- Compatibility
+-- Definition of multiplication
+-- Properties of multiplication
+= Define a matrix
+= Define row matrices and column matrices
+= Define the equality of matrices
+= Define the multiplication of a matrix by a scalar
+= State the compatibility condition for addition
+= Use the addition of matrices to solve problems
+= Define subtraction using addition and scalar multiplication
+= State the compatibility condition for multiplication
+= Define multiplication
+= Use the properties of multiplication to solve problems
+L|25.2|Special square matrices|2|47
+- Square matrices
+-- Order of a square matrix
+-- Identity, diagonal, symmetric and skew-symmetric matrices
+-- Triangular matrices (upper, lower)
+= Identify the order of a square matrix
+= Define special types of matrices
+L|25.3|Transpose and inverse|4|47
+- Transpose of a matrix
+-- Definition and notation
+- Determinant of 2 × 2 matrices
+- Inverse of a matrix
+-- Only for 2 × 2 matrices
+= Find the transpose of a matrix
+= Find the determinant of 2 × 2 matrices
+= Find the inverse of a 2 × 2 matrix
+L|25.4|Solving simultaneous equations|6|47
+- Solution of a pair of linear equations in two variables
+-- Existence of a unique solution, infinitely many solutions or no solution, graphically and using the determinant
+-- Solving simultaneous equations using matrices
+= Examine the solutions of a pair of linear equations
+= Solve simultaneous equations using matrices
+= Illustrate the solutions graphically
+
+U|26|Equation of a circle|3
+C|26|Interpret the Cartesian equation of a circle
+L|26.1|Cartesian equation of a circle|3|48
+- Description of a circle
+- General equation of a circle
+- Equation of a circle with two given points as the ends of a diameter
+= Define a circle as the locus of a point at a constant distance from a fixed point
+= Find the equation of a circle with centre at the origin and a given radius
+= Find the equation of a circle with a given centre and radius
+= Interpret the general equation of a circle
+= Find the equation of a circle given the end points of a diameter
+
+U|27|Properties of circles|12
+C|27|Explore geometric properties of circles
+L|27.1|A line and a circle|2|48
+- Conditions for a straight line to intersect, touch or not intersect a circle
+- Equation of the tangent to a circle at a point on the circle
+= Discuss the position of a straight line with respect to a circle
+= Obtain the equation of the tangent at a point on a circle
+L|27.2|Tangents from an external point|3|48
+- Equation of tangents to a circle from an external point
+- Length of tangents drawn from an external point
+- Equation of the chord of contact
+= Obtain the equation of the tangent drawn from an external point
+= Obtain the length of the tangent from an external point
+= Obtain the equation of the chord of contact
+L|27.3|Circles through a line–circle intersection|2|49
+- Equation of a circle through the points of intersection of a straight line and a circle
+= Interpret the equation S + λU = 0
+L|27.4|Position of two circles|3|49
+- Position of two circles
+-- Intersection of two circles
+-- Non-intersection of two circles
+-- Two circles touching externally
+-- Two circles touching internally
+-- One circle lying within the other
+= Describe the condition for two circles to intersect or not intersect
+= Describe the condition for two circles to touch externally or internally
+= Describe the condition for one circle to lie within the other
+L|27.5|Orthogonal circles|2|49
+- Condition for two circles to intersect orthogonally
+= Find the condition for two circles to intersect orthogonally

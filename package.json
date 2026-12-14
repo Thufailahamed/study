@@ -1,0 +1,35 @@
+{
+  "name": "education-platform",
+  "private": true,
+  "packageManager": "pnpm@11.21.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "check": "turbo run typecheck",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "db:migrate": "pnpm --filter @study/api db:migrate",
+    "db:seed": "pnpm --filter @study/api db:seed",
+    "setup": "node scripts/local-init.mjs",
+    "db:import:al": "pnpm --filter @study/api exec node scripts/import-verified-al.mjs",
+    "map:physics": "node scripts/build-physics-map.mjs",
+    "map:chemistry": "node scripts/build-chemistry-map.mjs",
+    "map:biology": "node scripts/build-biology-map.mjs",
+    "map:maths": "node scripts/build-maths-map.mjs"
+  },
+  "devDependencies": {
+    "turbo": "^2",
+    "typescript": "^5.9",
+    "vitest": "^4",
+    "@playwright/test": "^1",
+    "eslint": "^9",
+    "typescript-eslint": "^8",
+    "prettier": "^3",
+    "@types/node": "^24"
+  }
+}

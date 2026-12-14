@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "study-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": { "APP_ENV": "local", "APP_ORIGIN": "http://localhost:3000" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "study-local", "database_id": "00000000-0000-4000-8000-000000000001", "migrations_dir": "../../infrastructure/migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "RESOURCES", "bucket_name": "study-resources-local" },
+    // remote: local dev reads the real past-paper bucket (local R2 simulation is empty).
+    { "binding": "PAPERS", "bucket_name": "luma-past-papers", "remote": true }
+  ],
+  "observability": { "enabled": true },
+  "env": {
+    // Remote deployment: `wrangler deploy --env production`. Secrets: BETTER_AUTH_SECRET (+ MAIL_ENDPOINT, MAIL_TOKEN, TURNSTILE_SECRET for sign-in).
+    "production": {
+      "name": "luma-api",
+      "workers_dev": true,
+      "vars": { "APP_ENV": "production", "APP_ORIGIN": "https://luma-web.thufailahamed627.workers.dev" },
+      "d1_databases": [
+        { "binding": "DB", "database_name": "luma-study", "database_id": "fb2a652a-762a-4e54-a528-48fe2b5e6a3a", "migrations_dir": "../../infrastructure/migrations" }
+      ],
+      "r2_buckets": [{ "binding": "PAPERS", "bucket_name": "luma-past-papers" }]
+    }
+  }
+}

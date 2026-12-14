@@ -1,0 +1,1552 @@
+U|1|Measurement|30
+C|1|Use experimental and mathematical frameworks of physics for systematic investigation
+L|1.1|Scope of physics and the scientific method|2|9
+- Introduction to physics
+-- The subject area of physics and its relation to daily life and nature
+-- Contribution of physics to the development of society
+-- Basic concepts of scientific methodology
+= Explain physics as the study of energy, and of matter in relation to energy and its transformation
+= Describe the range of physics from fundamental particles to the Universe
+= Apply physics principles to daily life and natural phenomena
+= Elaborate how physics is applied in new technology: transport, communication, energy production and use, medicine, earth and space exploration
+= Use the scientific method for investigations
+= Accept that advances in physics rest on observations and inferences
+L|1.2|Using units appropriately|4|10
+- Physical quantities and units
+-- Fundamental physical quantities
+-- International System of Units (SI)
+--- Base units
+--- Supplementary units
+-- Derived physical quantities and derived units
+-- Physical quantities without units
+-- Multiples and submultiples of units
+= Identify basic and derived physical quantities
+= Use appropriate SI base and derived units
+= Appreciate that every physical quantity has a numerical magnitude, with or without a unit
+= Use prefixes and symbols for multiples and submultiples
+= Convert units
+= Use scientific notation
+L|1.3|Investigating physical quantities with dimensions|4|10
+- Dimensions
+- Dimensions of basic physical quantities used in mechanics
+-- Mass
+-- Length
+-- Time
+- Dimensions of derived physical quantities
+- Uses of dimensions
+-- Testing the correctness of a physical equation
+-- Finding the units of a given quantity
+-- Deriving expressions
+= Identify the dimensions of the basic quantities used in mechanics
+= Check equations for dimensional correctness
+= Derive expressions using dimensions
+= Determine units of physical quantities using dimensions
+L|1.4|Taking accurate measurements and minimising errors|12|11-12
+! Print nests "Laboratory measuring instruments" under errors of measurement; moved up a level here. The practical heading ("Using measuring instruments") is moved the same way.
+- Measuring instruments
+- Principle, least count and range
+- Errors of measurement
+-- Systematic error
+-- Random error
+-- Fractional error and percentage error
+- Laboratory measuring instruments
+-- Metre ruler
+-- Vernier calipers
+-- Micrometer screw gauge
+-- Spherometer
+-- Travelling microscope
+-- Triple beam, four beam and electronic balances
+-- Stop clock, stopwatch and digital stopwatch
+-- Digital multimeter
+- Using measuring instruments [P]
+-- Vernier calipers [P]
+-- Micrometer screw gauge [P]
+-- Spherometer [P]
+-- Travelling microscope [P]
+= Describe the importance of measurement in experiments and daily activities
+= Identify the least count of an instrument
+= Select suitable instruments for a measurement
+= Explain the vernier and micrometer principles
+= Use vernier caliper, travelling microscope, micrometer, spherometer, triple beam, four beam and electronic balances, stopwatch and digital stopwatch
+= Explain the effects of systematic errors, including zero error, and random errors
+= Calculate fractional and percentage errors
+= Appreciate why fractional and percentage errors are calculated
+= Practical: depth, internal radius and external radius of a hollow cylinder with a vernier caliper
+= Practical: diameter and thickness of a coin with a micrometer screw gauge
+= Practical: radius of curvature of a curved mirror or lens with a spherometer
+= Practical: internal and external radius of a rubber tube with a travelling microscope
+= Practical: density of a regular object, choosing suitable instruments
+L|1.5|Vector addition and resolution|8|12
+- Scalars and vectors
+-- Scalar quantities
+-- Vector quantities
+-- Geometrical representation of a vector
+-- Resultant of two vectors in the same line and in parallel lines
+-- Two inclined vectors
+--- Parallelogram law
+--- Triangle method
+-- System of vectors
+--- Polygon method
+-- Resolution of vectors
+= Distinguish scalar and vector quantities with examples
+= Represent a vector geometrically
+= Add and subtract coplanar vectors
+= Find the resultant of two inclined vectors by the parallelogram law
+= Find a resultant by the triangle method
+= Find a resultant by the polygon method
+= Resolve a vector into two perpendicular components
+= Give examples where one force replaces several forces and the reverse
+
+U|2|Mechanics|110
+C|2|Build a foundation for analysing motion using the principles of physics
+L|2.1|Motion in one and two dimensions|15|13-14
+! The printed level title is cut off ("two dime").
+- Kinematics
+-- Relative motion
+--- Motion in the same direction
+--- Motion in opposite directions
+- Rectilinear motion under constant acceleration
+-- Graphs of motion
+--- Displacement-time (s-t) graphs
+--- Velocity-time (v-t) graphs
+- Equations of motion
+-- Motion in a straight line
+-- Projectile motion under gravity
+= Give examples of situations described by relative motion
+= Write relative motion equations with standard symbols
+= Calculate relative velocity on parallel paths, same and opposite directions
+= Use s-t and v-t graphs to find displacement, velocity and acceleration
+= Derive the equations of motion from a v-t graph
+= Use constant acceleration equations to describe and predict horizontal, vertical (under gravity) and frictionless inclined plane motion
+= Describe horizontal and vertical motion of a projectile
+= Calculate position and velocity of a projectile
+= Give applications of projectiles
+= Represent motion graphically
+= Describe motion from a graph
+= Solve numerical problems using graphs and equations of motion
+L|2.2|Resultant forces, moments and centre of gravity|15|14-15
+- Resultant of forces
+-- Resultant of two forces
+-- Resultant of a system of coplanar forces
+- Moment of a force
+-- Moment of a force about a point
+-- Moment of a couple
+-- Resultant of parallel forces in the same direction and its line of action
+- Centre of gravity of a body
+-- Centre of gravity of regular shaped bodies
+-- Centre of gravity of regular shaped compound bodies
+- Centre of mass
+- Determining the weight of a body with the law of parallelogram of forces [P]
+! The content lists "regular shaped" twice for centre of gravity; printed as shown.
+= Describe the resultant of forces
+= Write an algebraic expression for a resultant using the parallelogram law
+= Find the resultant of coplanar forces by resolution and the parallelogram law
+= Find the resultant of two like parallel forces and its line of action
+= Describe the centre of gravity as the point of the resultant of parallel forces
+= Find the centre of gravity of regular compound bodies
+= Practical: find a weight with the parallelogram law and verify the law
+= Find the moment of a force and of a couple
+= Explain motion when the force acts through the centre of mass
+= Explain motion when the force acts away from the centre of mass
+= Activity: find the centre of gravity of a plane object
+L|2.3|Newton's laws of motion|20|15-16
+! Print nests the third law and applications under the second law; moved up a level here.
+! Print also nests self-adjusting forces under the second law and free body diagrams under self-adjusting forces; both moved up.
+- Force and motion
+-- Mass
+--- Inertial mass
+--- Gravitational mass
+-- Inertial and non-inertial frames
+-- Newton's first law of motion
+- Momentum
+- Newton's second law of motion
+-- Obtaining F = ma
+-- Definition of the newton
+-- Impulse and impulsive forces
+-- Principle of conservation of linear momentum
+-- Elastic and inelastic collisions
+- Newton's third law of motion
+- Applications of Newton's laws
+- Self-adjusting forces
+-- Tension
+-- Thrust or compression
+-- Frictional forces
+--- Static friction
+--- Limiting friction
+--- Dynamic friction
+- Free body force diagrams
+= State inertia as reluctance to change the state of motion
+= Recognise mass as a measure of translational inertia
+= Introduce gravitational mass as mass obtained from gravitational force
+= State Newton's laws of motion
+= Define force using Newton's first law
+= Derive F = ma
+= Define the newton as the SI unit of force
+= Analyse dynamic situations with constant mass and constant forces using Newton's laws and momentum
+= Use free body diagrams to find the net force
+= Distinguish action and reaction forces
+= Recognise that action and reaction always exist together
+= Recognise impulsive force as a usually variable force acting briefly
+= Give examples of uses of impulsive forces
+= Identify the nature of self-adjusting forces
+= Analyse the effect of friction on moving systems
+= Calculate with limiting and dynamic friction
+= Solve numerical problems with Newton's laws
+= Describe static, limiting and dynamic friction
+= Calculate with momentum and its conservation
+= Activity: demonstrate Newton's laws
+L|2.4|Conditions for equilibrium|10|17
+! Print shows conditions and principle of moments level with "Equilibrium" (nested here), and the weight practical under states of equilibrium (moved out).
+- Equilibrium
+-- Conditions for equilibrium
+-- Principle of moments
+-- Equilibrium under two forces
+-- Equilibrium of coplanar forces
+-- Three non-parallel forces
+-- Three parallel forces
+-- Theorem of triangle of forces
+-- Polygon of forces
+- States of equilibrium
+-- Stable
+-- Unstable
+-- Neutral
+- Determining the weight of a body with the principle of moments [P]
+= Activity: conditions for equilibrium of a point object
+= Activity: conditions for equilibrium of a rigid body under coplanar forces
+= Describe equilibrium conditions for three parallel coplanar forces
+= Describe equilibrium conditions for three non-parallel coplanar forces
+= State the principle of moments
+= Solve equilibrium problems with the triangle of forces and moments
+= Solve equilibrium problems by resolving forces
+= Use equilibrium concepts to stabilise a system
+= Identify the three states of equilibrium
+= Practical: find a weight with the principle of moments
+L|2.5|Work, energy and power|15|18
+- Work, energy and power
+-- Work
+--- Work done by a force in translational motion
+-- Mechanical energy
+--- Kinetic energy
+---- Translational kinetic energy
+--- Potential energy
+---- Gravitational potential energy
+---- Elastic potential energy
+-- Power and efficiency
+-- Principle of conservation of energy
+-- Principle of conservation of mechanical energy
+-- Work-energy principle
+= Calculate energy changes and efficiencies with work, KE, PE and power expressions
+= Express elastic potential energy using tension and extension
+= Express elastic potential energy using force constant and extension
+= Solve problems with conservation of energy and of mechanical energy
+= State the work-energy principle
+= Investigate productive use of energy
+= Recall the concepts of power and efficiency
+= Apply conservation of energy and linear momentum to collisions and explosions
+= Explain the difference between elastic and inelastic collisions
+L|2.6|Rotational motion and circular motion|15|19-21
+- Rotational motion
+-- Angular displacement
+-- Angular velocity
+-- Frequency of rotation
+-- Angular acceleration
+-- Equations of motion under uniform angular acceleration
+-- Moment of inertia
+--- Thin uniform rod
+--- Thin uniform ring
+--- Uniform circular disc and cylinder
+--- Uniform sphere
+-- Angular momentum
+-- Torque
+-- Relationship between torque, moment of inertia and angular acceleration
+-- Principle of conservation of angular momentum
+-- Work done in rotational motion
+-- Rotational kinetic energy
+-- Analogy between linear and rotational motion
+- Uniform circular motion in a horizontal plane
+-- Frequency
+-- Period
+-- Tangential velocity
+-- Centripetal acceleration
+-- Centripetal force
+= Define angular displacement, velocity and acceleration with SI units
+= Relate rpm to angular velocity
+= Relate linear displacement, tangential speed and acceleration to angular quantities
+= Describe rotation using period and frequency
+= Write the equations of rotational motion
+= Solve problems with the equations of rotational motion
+= Explain moment of inertia as the measure of rotational inertia
+= Express the moment of inertia of a point mass: I = mr²
+= Express the moment of inertia of a body: I = Σ mᵢrᵢ²
+= Demonstrate that moment of inertia depends on mass, axis and mass distribution
+= Relate torque to moment of inertia and angular acceleration: τ = Iα
+= Express angular momentum as moment of inertia × angular velocity
+= Predict motion of a rotating body from the torque on it
+= Solve numerical problems on moment of inertia, torque and angular momentum
+= Give examples of conservation of angular momentum
+= Activity: demonstrate conservation of angular momentum
+= Analyse uniform speed motion in a circle
+= Calculate centripetal acceleration in a horizontal circle
+= Identify centripetal forces in various circular motions
+= Relate centripetal acceleration to the forces acting
+L|2.7|Fluids at rest (hydrostatics)|12|21
+- Hydrostatics
+-- Hydrostatic pressure
+-- Atmospheric pressure
+-- Comparing densities of liquids [P]
+--- Using a U-tube [P]
+--- Using Hare's apparatus [P]
+-- Transmission of pressure
+--- Pascal's principle and its applications
+-- Upthrust
+--- Archimedes' principle
+-- Flotation
+--- Conditions for flotation
+--- Principle of flotation
+--- Hydrometer
+--- Determining the density of liquids with a weighted test tube [P]
+= Solve density comparison problems with Hare's apparatus and U-tube
+= Apply Pascal's principle to problems and hydraulic systems
+= Use Archimedes' principle and flotation to solve problems and explain sinking and floating
+= Verify Archimedes' principle theoretically and practically
+= Practical: compare liquid densities with a U-tube and Hare's apparatus
+= Find the density of a liquid with a hydrometer
+= Practical: compare densities with U-tube and Hare's apparatus (repeated in the source)
+L|2.8|Flowing fluids (fluid dynamics)|8|22
+T|-
+- Fluid dynamics
+-- Streamline flow and turbulent flow
+-- Equation of continuity for steady streamline flow
+-- Bernoulli's principle (derivation not required)
+-- Applications of Bernoulli's principle
+= Distinguish streamline and turbulent flow
+= Use the continuity equation for steady streamline flow
+= State the conditions for Bernoulli's principle
+= Apply Bernoulli's principle to problems
+= Activity: demonstrate Bernoulli's principle
+
+U|3|Oscillations and Waves|100
+C|3|Use wave concepts and principles to broaden the range of human senses
+L|3.1|Oscillations and simple harmonic motion|15|23-24
+- Oscillations
+-- Simple harmonic motion (SHM)
+-- Physical quantities of SHM
+--- Amplitude
+--- Frequency
+--- Period
+--- Energy
+-- Definition of SHM
+-- Characteristic equation of SHM: a = −ω²x
+-- SHM as a projection of uniform circular motion
+--- Phase
+--- Phase difference
+-- Displacement equation x = A sin ωt (only for x = 0 at t = 0)
+-- Displacement-time graph of SHM
+-- Small oscillations of a simple pendulum
+--- Period T = 2π√(l/g)
+-- Determining gravitational acceleration with a simple pendulum [P]
+-- Small oscillations of a mass on a light helical spring
+--- Period T = 2π√(m/k)
+-- Determining the spring constant of a light helical spring [P]
+-- Free oscillations
+-- Damped oscillations
+-- Forced oscillations and resonance
+= Describe the conditions for SHM
+= Define SHM
+= Recognise and use a = −ω²x
+= Relate the motion of an oscillator to the forces on it
+= Explain amplitude, frequency and period
+= Describe the exchange of kinetic and potential energy in SHM
+= Illustrate SHM as a projection of circular motion
+= Introduce the phase angle
+= Identify the state of a particle in SHM from its phase
+= Compare two SHMs using phase difference
+= Find displacement of a particle starting from the centre: x = A sin ωt
+= Explain SHM with a displacement-time graph
+= Practical: determine g with a simple pendulum
+= Practical: determine the spring constant of a helical spring
+= Distinguish free, damped and forced oscillations
+= Demonstrate forced oscillation and resonance with Barton's pendulums
+= Give practical examples of forced oscillation and resonance
+= Investigate where resonance is useful and where it must be avoided
+L|3.2|Types of wave motion|8|25
+- Mechanical waves
+-- Transverse waves
+-- Longitudinal waves
+- Graphical representation of a wave
+- Physical quantities of waves
+-- Frequency (f)
+-- Wavelength (λ)
+-- Speed (v)
+-- Amplitude (A)
+- Speed of waves: v = fλ
+= Demonstrate wave motion with a slinky
+= Describe wave motion through SHM of particles
+= Distinguish longitudinal and transverse waves
+= Represent waves graphically and identify in-phase and out-of-phase points
+= Identify wavelength from points in phase
+= Deduce v = fλ from the definitions
+= Solve wave motion problems
+L|3.3|Properties of waves|15|25-26
+! Print writes the refractive index relation with n₂ on the left (normally written ₁n₂).
+- Properties of waves
+-- Reflection
+--- Rigid (hard) reflection
+--- Soft reflection
+-- Refraction
+-- Diffraction
+-- Polarisation
+-- Principle of superposition
+--- Interference
+--- Stationary waves
+--- Beats
+---- Beat frequency f_b = |f₁ − f₂| (derivation not required)
+--- Comparison of stationary and progressive waves
+= Demonstrate wave properties with a ripple tank and a string or slinky
+= State reflection, refraction, interference and diffraction as common wave properties
+= Demonstrate rigid and soft reflection
+= Distinguish rigid and soft reflection
+= Describe refraction through changes of speed, wavelength and direction
+= Define refractive index
+= Relate refractive index to speed, wavelength and angles: n = v₁/v₂ = λ₁/λ₂ = sin i / sin r
+= Calculate refraction problems
+= State the principle of superposition
+= Represent superposition graphically
+= Explain interference, stationary waves and beats qualitatively by superposition
+= Demonstrate stationary waves with a string vibrator
+= State conditions for producing stationary waves
+= Represent stationary waves graphically
+= Compare stationary and progressive waves
+= Demonstrate beats with a CRO and tuning forks
+= Calculate problems on beats and stationary waves
+= Explain diffraction, interference and polarisation qualitatively
+L|3.4|Vibration of strings|12|27
+- Stationary waves in strings
+-- Stationary waves in a stretched string
+-- Speed of transverse waves: v = √(T/m), m = mass per unit length
+-- Modes of vibration of a stretched string
+--- Fundamental tone f₀ = (1/2l)√(T/m)
+--- Overtones and harmonics
+-- Sonometer [P]
+--- Determining a tuning fork frequency by changing string tension [P]
+--- Verifying the relationship between vibrating length and frequency [P]
+-- Speed of longitudinal waves: v = √(E/ρ)
+-- Seismic waves, earthquakes, Richter scale and tsunami
+= Express transverse wave speed with tension and linear density
+= Explain the pattern of resonant frequencies of stationary waves on strings
+= Identify fundamental mode, overtones and harmonics
+= Derive frequencies of the fundamental and overtones
+= Calculate stationary wave patterns on strings
+= Practical: find a tuning fork frequency with a sonometer
+= Practical: investigate vibrating length against frequency
+= Express longitudinal wave speed with elastic modulus and density
+= Describe seismic waves, earthquakes, the Richter scale and tsunami formation qualitatively
+= Prepare a report explaining earthquakes and tsunamis
+L|3.5|Vibration of air columns|10|28
+- Waves in gases
+-- Speed of sound in air: v = √(γP/ρ)
+-- v = √(γRT/M)
+-- Factors affecting the speed of sound in air
+-- Modes of vibration of an air column
+--- Closed tube
+--- Open tube
+-- Determining the speed of sound with a tube closed at one end [P]
+--- Using one tuning fork [P]
+--- Using a set of tuning forks (graphical method) [P]
+= Give the expression for the speed of sound in air
+= Deduce v = √(γRT/M)
+= Describe effects of pressure, temperature, molar mass and humidity on the speed of sound
+= Describe stationary waves in open and closed tubes
+= Explain harmonic frequency patterns in tubes closed at one end and open tubes
+= Obtain fundamental and overtone frequencies of a resonance tube
+= Design an experiment for speed of sound and end correction with one tuning fork
+= Design an experiment for speed of sound and end correction with several tuning forks
+= Calculate stationary waves in resonance tubes
+L|3.6|Doppler effect|5|29
+- Doppler effect
+-- Equations for apparent frequency
+--- Only the observer moving
+--- Only the source moving
+--- Observer and source moving along the same line
+--- Sonic boom
+= Activity: demonstrate the Doppler effect
+= Derive apparent frequency for a moving source from the change in wavelength
+= Derive apparent frequency for a moving observer from relative speed of sound
+= Deduce apparent frequency when source and observer both move
+= Describe phenomena involving apparent frequency change
+= Apply the Doppler effect to sound qualitatively
+= Describe how a shock wave forms
+= Explain applications of the Doppler effect
+L|3.7|Characteristics of sound|5|30
+- Nature of sound
+-- Characteristics of sound
+--- Pitch
+--- Loudness
+--- Quality of sound
+-- Limits of hearing
+--- Threshold of hearing
+--- Threshold of pain
+-- Intensity and intensity level of sound (decibel)
+--- Graph of intensity level against frequency for the human ear
+= Describe the characteristic properties of sound
+= Use the intensity level against frequency graph for the human ear
+= Activity: demonstrate characteristics of sound
+= Calculate intensity and intensity level (dB)
+= Introduce ultrasonic and infrasonic sound qualitatively
+= Use properties of sound in daily life
+= Explain the importance of proper sound levels
+L|3.8|Electromagnetic waves|5|30-31
+- Electromagnetic waves
+-- Electromagnetic spectrum
+-- Properties of electromagnetic waves
+-- Uses of electromagnetic waves
+-- LASER
+--- Principle
+--- Properties
+--- Uses
+= State that EM waves are oscillating electric and magnetic fields
+= State that EM waves come from accelerating or decelerating charges
+= Represent EM waves graphically
+= Categorise EM waves using the spectrum
+= Describe properties of EM waves
+= Describe applications in each main wavelength range
+= Explain the principle of the laser
+= Identify properties and uses of laser beams
+L|3.9|Refraction of light (geometrical optics)|15|31-33
+- Geometrical optics
+-- Refraction
+-- Laws of refraction
+-- Refractive index
+-- Absolute refractive index
+-- Relative refractive index
+-- Relationship between refractive indices
+-- Real depth and apparent depth
+-- Apparent displacement d = t(1 − 1/n)
+-- Determining the refractive index of glass with a travelling microscope [P]
+-- Critical angle
+-- Critical angle and relative refractive index: n = 1/sin C
+-- Total internal reflection
+- Refraction through a prism
+-- Investigating deviation of a ray through a prism [P]
+-- Deviation
+-- d-i graph
+-- Minimum deviation
+-- Prism angle, refractive index and minimum deviation
+-- Determining the refractive index of a prism by the critical angle method [P]
+-- Spectrometer [P]
+--- Main adjustments [P]
+--- Determining the angle of a prism [P]
+--- Finding the angle of minimum deviation [P]
+- Refraction through thin lenses
+-- Real and virtual images of convex and concave lenses
+-- Lens formula with the Cartesian sign convention
+-- Linear magnification
+-- Determining the focal length of convex and concave lenses [P]
+-- Power of a lens
+-- Thin lenses in contact
+= Design activities to locate images formed by refraction
+= State the laws of refraction
+= Define absolute and relative refractive indices
+= Obtain the real depth and apparent depth relationship
+= Obtain the apparent displacement relationship
+= Calculate apparent displacement problems
+= Calculate refraction at plane boundaries and total internal reflection
+= Practical: refractive index of glass with a travelling microscope
+= Describe critical angle and total internal reflection
+= Deduce the critical angle and refractive index relationship
+= Design an experiment for refractive index by the critical angle method
+= Draw a ray diagram through a prism
+= Describe refraction of a ray through a prism
+= Experiment: variation of deviation with angle of incidence
+= Introduce the angle of minimum deviation
+= Derive the prism angle, refractive index and minimum deviation relationship
+= Make the three main adjustments of a spectrometer
+= Use a spectrometer for prism angle and minimum deviation
+= Locate images formed by lenses using the no-parallax method
+= Activity: find images formed by lenses
+= Construct lens images with ray diagrams
+= Define linear magnification
+= Obtain an expression for linear magnification
+= Define the power of a lens
+= Derive the lens formula geometrically with the Cartesian sign convention
+= Use the focal length expression for thin lenses in contact
+= Solve problems on lenses and lens combinations
+= Use lens power sign: converging (+), diverging (−)
+= Experiment: focal length of convex and concave lenses
+L|3.10|Human eye and defects of vision|4|33
+- Human eye
+-- Formation of an image
+-- Visual angle
+-- Defects of vision and correction
+--- Short sight
+--- Long sight
+--- Presbyopia
+= Describe the optical system of the eye
+= Explain image formation in the eye
+= Describe near point, far point and least distance of distinct vision
+= Introduce the visual angle
+= Describe defects of vision and their correction with ray diagrams
+= Calculate sight corrections
+= Describe presbyopia qualitatively
+L|3.11|Optical instruments|6|34
+- Optical instruments
+-- Simple microscope
+--- Normal adjustment
+--- Magnifying power (angular magnification)
+-- Compound microscope
+--- Normal adjustment
+--- Magnifying power (angular magnification)
+--- Image at infinity
+-- Astronomical telescope
+--- Normal adjustment
+--- Magnifying power (angular magnification)
+--- Image at near point
+! "Image at infinity" (compound microscope) and "image at near point" (telescope) look swapped in print; kept as printed.
+= Explain the simple microscope, compound microscope and astronomical telescope
+= Define magnifying power of microscopes and telescopes
+= Draw ray diagrams for simple and compound microscopes and do related calculations
+= Draw ray diagrams for the astronomical telescope
+
+U|4|Thermal Physics|60
+C|4|Use knowledge of heat to meet human needs and for productive scientific work
+L|4.1|Temperature and thermometry|6|35-36
+T|8
+- Temperature
+-- Thermal equilibrium
+-- Zeroth law of thermodynamics
+-- Thermometric properties
+-- Temperature from two fixed points: θ = (x_θ − x_L)/(x_H − x_L) × (θ_H − θ_L) + θ_L
+-- Celsius scale: θ = (x_θ − x_L)/(x_H − x_L) × 100 °C
+-- Absolute (thermodynamic) scale
+-- Absolute zero
+-- Triple point of water
+-- Absolute temperature from the triple point: T = (x_T / x_tr) × 273.16
+-- Celsius and absolute temperatures: T = θ + 273.15
+- Thermometers
+-- Mercury or alcohol in glass thermometer
+= State that thermal energy flows from higher to lower temperature
+= State the zeroth law of thermodynamics
+= Understand that regions at equal temperature are in thermal equilibrium
+= State thermometric properties
+= Give examples of thermometric properties and state fixed points
+= Understand the absolute scale, independent of any substance, and absolute zero
+= State the two fixed point temperature expression
+= State the triple point of water
+= State the absolute temperature expression based on the triple point
+= Explain types of thermometers
+= Relate and use Kelvin and Celsius scales
+= Calculate temperature problems
+= Explain uses of liquid in glass thermometers
+L|4.2|Thermal expansion of solids and liquids|6|36-37
+- Thermal expansion
+-- Expansion of solids
+--- Linear expansion
+--- Area expansion
+--- Volume expansion
+- Relationship between linear, area and volume expansivities
+- Volume expansion of liquids
+-- Real expansion
+-- Apparent expansion
+-- γ_real = γ_apparent + 3α (derivation not required)
+-- Variation of density with temperature
+- Anomalous expansion of water
+= Explain thermal expansion
+= Define linear, area and volume expansivities
+= State expressions for linear, area and volume expansion
+= Relate linear, area and volume expansivities
+= Define real expansion of a liquid
+= Define apparent expansion of a liquid
+= Introduce the relationship between γ_real, γ_apparent and α
+= Calculate expansion problems for solids and liquids
+= Explain density variation of liquids with temperature
+= Explain phenomena from anomalous expansion of water
+= Use expansion of solids and liquids in daily activities
+= Give uses and disadvantages of expansion
+L|4.3|Gas laws|10|37
+- Gas laws
+-- Boyle's law
+--- Determining atmospheric pressure with a quill tube [P]
+-- Charles's law
+--- Investigating volume against temperature at constant pressure [P]
+-- Pressure law
+--- Investigating pressure against temperature at constant volume [P]
+-- Ideal gas equation pV = nRT
+-- Dalton's law of partial pressures
+= State Boyle's law
+= Practical: volume against temperature at constant pressure
+= State Charles's law
+= Practical: pressure against temperature at constant volume
+= State the pressure law
+= Determine atmospheric pressure with a quill tube
+= Derive the ideal gas equation pV = nRT
+= Explain gas behaviour with the gas laws
+= Analyse gas behaviour with the ideal gas equation
+= State Dalton's law of partial pressures
+= Calculate gas law problems
+L|4.4|Kinetic theory of gases|4|38
+- Kinetic theory of gases
+- Elementary assumptions of the kinetic theory
+- pV = (1/3)Nm⟨c²⟩ (derivation not required)
+- Mean translational kinetic energy of an air molecule
+= State the basic assumptions of the kinetic theory
+= Explain gas pressure through molecular motion
+= Relate temperature to mean molecular kinetic energy
+= Explain the distribution of molecular speeds at different temperatures
+= Calculate with the kinetic theory equation
+= Appreciate kinetic theory as a microscopic explanation of gas behaviour
+L|4.5|Heat capacity and heat exchange|8|38
+T|10
+- Heat exchange
+-- Heat capacity
+-- Specific heat capacity of solids and liquids
+-- Molar heat capacities of gases
+-- Determining specific heat capacity of solids by the method of mixtures [P]
+-- Newton's law of cooling
+-- Determining specific heat capacity of a liquid by the method of cooling [P]
+= Define heat capacity of an object
+= Define specific heat capacity of solids and liquids
+= Define principal molar heat capacities of gases
+= Experiment: specific heat capacity of a solid by mixtures
+= Calculate heat exchange
+= State Newton's law of cooling
+= Experiment: specific heat capacity of a liquid by cooling
+= Calculate heat loss with Newton's law of cooling
+L|4.6|Change of state and latent heat|8|39
+- Change of state
+-- State of matter
+--- Molecular account of solids, liquids and gases (qualitative)
+--- Molecular processes in fusion and boiling
+-- Fusion (melting)
+--- Specific latent heat of fusion
+--- Determining specific latent heat of fusion of ice (method of mixtures) [P]
+-- Vaporisation at boiling
+--- Specific latent heat of vaporisation
+--- Determining specific latent heat of vaporisation of water (method of mixtures) [P]
+--- Effect of pressure on boiling point and melting point
+= Describe physical processes in changes of state qualitatively
+= State that melting and boiling occur without temperature change
+= Define specific latent heat of vaporisation
+= Define specific latent heat of fusion
+= Explain why latent heat of vaporisation exceeds that of fusion
+= Calculate latent heat problems
+= Identify fusion and vaporisation on a temperature-time graph
+= Experiment: latent heat of fusion of ice
+= Experiment: latent heat of vaporisation of water
+= State the effect of pressure on boiling and melting points
+L|4.7|Vapour and humidity|8|40
+- Vapour and humidity
+-- Evaporation
+-- Evaporation compared with vaporisation (boiling)
+-- Vapour pressure and saturated vapour pressure
+-- Variation of vapour pressure with temperature
+-- Variation of vapour pressure with volume
+-- Dew point
+-- Absolute humidity
+-- Relative humidity
+-- Determining relative humidity with a polished calorimeter [P]
+= Differentiate evaporation and boiling
+= Explain behaviour of unsaturated and saturated water vapour
+= Graph saturated and unsaturated vapour pressure against temperature
+= Graph saturated and unsaturated vapour pressure against volume
+= Define dew point
+= Define absolute humidity
+= Define relative humidity
+= Express relative humidity with actual and saturated vapour pressures at room temperature
+= Express relative humidity with dew point and saturated vapour pressures
+= Explain humidity as the water vapour present in the atmosphere
+= Calculate relative humidity, absolute humidity and dew point
+= Relate boiling point to saturated vapour pressure
+= Experiment: find relative humidity
+L|4.8|Thermodynamics|4|41-42
+- Thermodynamics
+- Heat as a form of energy transfer
+- Internal energy
+- First law of thermodynamics: ΔQ = ΔU + ΔW
+- Special cases where the first law applies
+- Constant pressure processes
+- Constant volume processes
+- Isothermal processes
+- Adiabatic processes
+- Cyclic processes
+- Pressure-volume curves for these processes
+= Explain heat as energy in transfer
+= Relate temperature rise to increase in internal energy
+= Explain the first law of thermodynamics
+= Explain gas changes with the first law
+= Explain internal energy change in a constant pressure process
+= Explain work done in a constant pressure process
+= Apply the first law to constant pressure processes
+= Explain internal energy change in a constant volume process
+= Explain that no work is done at constant volume
+= Apply the first law to constant volume processes
+= Explain that internal energy does not change in an isothermal process
+= Apply the first law to isothermal processes
+= Explain that no heat is exchanged in an adiabatic process
+= Apply the first law to adiabatic processes
+= Activity: demonstrate constant pressure, constant volume, isothermal and adiabatic processes
+= Draw P-V curves for these processes
+= Draw P-V curves for a given cyclic process
+= Explain cyclic processes with P-V curves
+= Calculate with the first law
+L|4.9|Heat transfer|6|42
+- Transfer of heat
+-- Conduction
+--- Thermal conductivity
+--- Rate of conduction of heat
+--- Temperature variation in lagged and unlagged uniform rods
+--- Determining thermal conductivity of a metal
+--- Searle's method [P]
+-- Convection
+-- Radiation
+= Describe conduction, convection and radiation
+= Graph temperature distribution along lagged and unlagged rods
+= Introduce temperature gradient
+= Express the rate of conduction equation
+= Calculate thermal conduction problems
+= Define thermal conductivity
+= Explain convection and radiation qualitatively
+= Experiment: thermal conductivity by Searle's method
+
+U|5|Gravitational Field|20
+C|5|Use laws and principles of gravitation productively in daily life and scientific work
+L|5.1|Newton's law of gravitation and gravitational field|8|43-44
+! Print lists "Gravitational force field" twice; kept once.
+- Gravitational force field
+- Gravitational force between two masses
+- Newton's law of universal gravitation
+- Gravitational field intensity
+- Field intensity at a point away from a point mass
+- Field intensity at a point outside a spherical mass
+- Graph of the variation of field intensity
+- Gravitational potential
+- Potential at distance r from a point mass: V = −Gm/r (derivation not required)
+- Potential energy of a mass in a gravitational field
+- Graph of potential against distance
+= State that the attraction between masses is the gravitational force
+= State Newton's law of gravitation
+= Calculate the force between two masses
+= Explain the concept of a force field
+= State that all masses create gravitational fields
+= Understand a gravitational field as a force field
+= Explain the field as action at a distance
+= State that gravitational force is proportional to the mass of the object
+= Calculate the force on a mass in a gravitational field
+= Define gravitational field intensity
+= Find field intensity due to a point mass and outside a spherical mass
+= Graph field intensity against distance from a point mass
+= Define gravitational potential at a point
+= State that a mass in a gravitational field has potential energy
+= Calculate gravitational potential
+= Use the expression for potential energy of a mass
+= Graph potential against distance for a point mass and outside a sphere
+L|5.2|Earth's gravitational field and satellites|12|44-45
+- Earth's gravitational field
+- Field intensity near the Earth's surface
+- Acceleration due to gravity and gravitational field intensity
+- Earth satellites
+- Geostationary satellites
+- Escape velocity
+= Apply field relationships to the Earth's gravitational field
+= Explain variation of field intensity from the Earth's surface
+= Deduce field intensity at the Earth's surface
+= State that field intensity equals g numerically
+= Derive the gravitational potential energy expression mgh
+= Explain the condition for a satellite in a circular orbit
+= Find quantities of satellite motion under those conditions
+= Relate orbital speed, angular speed, period and frequency to orbit radius
+= Explain the condition for a geostationary satellite
+= Calculate satellite motion in circular orbits
+= Appreciate uses of satellites
+= Derive escape velocity
+= Give examples explained by escape velocity
+
+U|6|Electrostatic Field|60
+! The contents page says "Electrostatic field"; the unit header says "Electric Field".
+C|6|Use laws and principles of electrostatic fields effectively in scientific work and daily life
+L|6.1|Electrostatic force and field|15|46
+- Electrostatic force
+-- Force between two charges
+-- Coulomb's law
+-- Electric field intensity
+-- Electric field lines
+--- Around a point charge
+--- Around two point charges
+--- Between two charged parallel plates
+-- Field intensity due to a point charge
+-- Graph of the variation of field intensity
+= Calculate the force between two charges with Coulomb's law
+= State that all charges create electric fields
+= Define electric field intensity
+= Find the force on a charge with F = EQ
+= Illustrate fields with field lines
+= Draw field lines for various fields
+= Explain properties of field lines
+= Calculate field intensity with Coulomb's law
+= Find the resultant field of several point charges
+= Graph field intensity against distance from a point charge
+L|6.2|Electric flux and Gauss's theorem|15|47
+- Flux model
+-- Electric flux
+-- Gauss's theorem
+-- Field intensities from Gauss's theorem
+--- Around a point charge
+--- Near an infinite charged plate
+-- Around a charged conducting sphere
+--- Outside the sphere
+--- On the surface
+--- Inside the sphere
+-- At distance r from an infinitely long charged thin wire
+= State Gauss's theorem
+= Find field intensity of a point charge, spherical conductor, infinite plate and wire with Gauss's theorem
+= Apply Gauss's theorem to find field intensity
+= Graph field intensity against distance from the centre of a sphere
+= Calculate field intensity for charged objects
+L|6.3|Electric potential and potential energy|15|47-48
+- Electric potential
+- Definition of potential at a point
+- Potential due to a point charge: V = Q/(4πεr) (derivation not required)
+- Potential due to several point charges
+- Potential difference between two points
+- Work done moving a charge across a potential difference
+- Potential energy of a charge in an electric field
+- Potential energy of a system of two charges
+- Potential gradient
+- Potential gradient and electric field intensity
+- Equipotential surfaces
+- Equipotential surfaces in different fields
+-- Near a point charge
+-- Near like and unlike point charges
+= Define electric potential
+= Find potential due to one or several point charges
+= Graph potential against distance from the centre of a conducting sphere
+= Find potential energy of a charge in a field
+= Define potential difference
+= Define the electron volt
+= Relate potential gradient to field intensity
+= Calculate potential and potential energy problems
+= Draw equipotential surfaces
+L|6.4|Capacitors|15|48
+- Electric capacitance
+-- Definition of capacitance
+-- Parallel plate capacitor
+-- Derivation of C = kε₀A/d
+-- Capacitance of a spherical conductor (spherical capacitors excluded)
+-- Combination of capacitors
+--- Series combination
+--- Parallel combination
+-- Energy stored in a charged capacitor
+-- Derivation of the energy expression
+-- Distribution of charge on conductors of different shapes
+-- Point discharge (corona discharge)
+= Define capacitance of a parallel plate capacitor
+= Derive capacitance of a parallel plate capacitor and a conducting sphere
+= Obtain equivalent capacitance in series and parallel
+= Derive expressions for stored energy
+= Solve capacitor problems
+= Interpret charge distribution on conductors of different shapes with diagrams
+
+U|7|Magnetic Field|40
+C|7|Use the interrelationship of electricity and magnetism in scientific work and daily life
+L|7.1|Force on currents and moving charges|10|49
+! English prints 12 periods, making Unit 7 total 42 against a stated 40. Sinhala and Tamil print 10.
+- Magnetic force
+-- Force on a current carrying conductor in a magnetic field
+-- Expression for the magnitude of the force
+-- Magnetic flux density
+-- Fleming's left hand rule
+-- Force on a charge moving in a magnetic field
+--- Magnitude of the force
+--- Direction of the force
+-- Hall effect
+--- Qualitative explanation
+--- Derivation of the Hall voltage
+= State that moving charges and currents create magnetic fields
+= Demonstrate electromagnetic force with a current balance
+= Define magnetic flux density
+= Express the force using flux density, current and length
+= Use the force expression for a moving charge
+= Find force direction with Fleming's left hand rule
+= Solve magnetic force problems
+= Explain the Hall effect
+= Derive the Hall voltage
+= Solve Hall effect problems
+= Give applications of the Hall effect
+L|7.2|Magnetic fields produced by currents|15|49-50
+- Magnetic force field
+- Biot-Savart law
+- Maxwell's corkscrew rule
+- Flux density near an infinitely long straight current (derivation not required)
+- Flux density at the centre of a circular coil
+- Flux density on the axis of a long solenoid (derivation not required)
+- Force between two parallel infinitely long currents
+- Definition of the ampere
+= State the Biot-Savart law
+= Derive flux density at the centre of a flat circular coil
+= State flux density outside a long straight conductor
+= State flux density on the axis of a long solenoid
+= Derive the force between two parallel long currents
+= Solve problems on straight conductors, coils and solenoids
+= Define the ampere
+L|7.3|Torque on current loops|15|50
+- Torque on a current loop
+-- Rectangular coil in a uniform magnetic field
+-- Rectangular coil in a radial magnetic field
+-- Moving coil galvanometer
+-- Expression for deflection
+-- Factors affecting current sensitivity
+-- Direct current motor
+= Derive torque on a rectangular coil in a uniform field
+= Deduce torque on a rectangular coil in a radial field
+= Solve current loop torque problems
+= Explain the structure and working of a moving coil galvanometer
+= Derive galvanometer deflection
+= Describe current sensitivity
+= Describe a DC motor with one armature coil
+
+U|8|Current Electricity|70
+C|8|Use laws, principles and effects of current electricity productively and appropriately
+L|8.1|Current, resistance and Ohm's law|12|51-52
+T|10
+- Fundamental concepts
+-- Electric charge and current I = Q/t
+-- Conduction through a metallic conductor
+-- Current and drift velocity
+-- Current density
+-- Potential difference
+-- Resistance and resistivity R = ρl/A
+-- Variation of resistance with temperature
+--- Temperature coefficient of resistance
+-- Superconductivity
+--- Behaviour of superconductors
+--- Superconducting materials
+--- Properties of superconductors
+--- Uses of superconductors
+-- Combination of resistors
+--- Series combination
+--- Parallel combination
+-- Ohm's law
+--- Conditions for validity
+---- I-V curves
+----- Ohmic conductors
+----- Non-ohmic conductors
+--- Potential divider circuit
+= Define current as rate of flow of charge
+= Explain conduction in a metal
+= Derive current in terms of drift velocity
+= Deduce current density
+= Define resistance
+= State factors affecting resistance
+= Define resistivity
+= Explain resistance change with temperature in conductors and insulators
+= Appreciate properties and uses of superconductors
+= State Ohm's law
+= Explain ohmic and non-ohmic behaviour with I-V curves
+= Use a potential divider for variable voltage
+= Find equivalent resistance of simple networks
+= Solve Ohm's law problems
+L|8.2|Energy and power in DC circuits|6|52
+- Energy and power
+-- Energy dissipated by charge flow: W = QV = VIt
+-- Power: P = VI
+-- P = I²R = V²/R, W = I²Rt = V²t/R
+-- W = VIt and P = VI for any electrical appliance
+--- I²R and V²/R forms for heat-only appliances (Joule heating)
+= Activity: show that current dissipates energy in appliances
+= Give energy dissipation expressions
+= Give rate of energy dissipation expressions
+= Apply W = VIt and P = VI to any appliance
+= Explain passive resistors
+= Find heat dissipated in passive resistors with I²R and V²/R forms
+L|8.3|Electromotive force and internal resistance|12|53
+T|10
+- Electromotive force
+-- Potential difference between the plates of a simple cell
+-- Energy transformations in sources of emf
+-- Definition of emf
+-- Internal resistance
+-- Conservation of energy in a circuit with an emf source
+-- Terminal potential difference V = E − Ir
+-- Determining emf and internal resistance of a cell (graphical method) [P]
+-- Combination of sources of emf
+-- Series connection
+-- Parallel connection of identical sources
+-- Graph of power dissipation against resistance
+-- Condition for maximum power transfer (derivation not required)
+= Explain how emf arises in a simple cell
+= Describe energy transformations in types of emf sources
+= Define emf through energy transformation
+= Express rate of energy supply as EI
+= Express terminal voltage with internal resistance in a closed circuit
+= Understand the effect of internal resistance on terminal voltage
+= Express effective emf of cells in series
+= Express effective emf of identical cells in parallel
+= Explain maximum power transfer with a power-resistance graph
+= Experiment: emf and internal resistance of a cell
+L|8.4|Kirchhoff's laws|8|54
+T|6
+- Electric circuits
+- Kirchhoff's laws
+- First law (conservation of charge)
+- Second law (conservation of energy)
+= State Kirchhoff's laws
+= Explain the first law as conservation of charge
+= Describe the second law as conservation of energy
+= Solve networks with Kirchhoff's laws
+L|8.5|Electrical measuring instruments|12|54-55
+T|10
+- Uses of ammeter, voltmeter and multimeter
+- Wheatstone bridge
+- Balance condition between resistances
+- Metre bridge
+-- Points to consider when using a metre bridge
+-- Uses of the metre bridge [P]
+--- Finding the temperature coefficient of resistance [P]
+- Potentiometer
+-- Principle of the potentiometer
+-- Calibration of the potentiometer
+-- Points to consider when using a potentiometer
+--- Uses of the potentiometer [P]
+---- Comparing electromotive forces [P]
+---- Determining internal resistance of a cell [P]
+-- Advantages and disadvantages of the potentiometer
+= Measure current with an ammeter
+= Measure voltage with a voltmeter
+= Measure current, voltage and resistance with a multimeter
+= Explain the importance of ideal ammeters and voltmeters
+= Derive the balanced Wheatstone bridge relationship
+= Use the bridge relationship for equivalent resistance
+= Practical: temperature coefficient of resistance with a metre bridge
+= Explain points to consider with a metre bridge
+= Solve Wheatstone bridge problems
+= Explain points to consider with a potentiometer
+= Describe the potentiometer principle
+= Compare emfs with a potentiometer
+= Find internal resistance with a potentiometer
+= Compare advantages and disadvantages of the potentiometer
+= Solve potentiometer problems
+L|8.6|Electromagnetic induction and alternating current|20|55-57
+! Print nests transformer energy loss under "Product VI"; moved up a level here.
+- Electromagnetic induction
+-- Magnetic flux and flux linkage
+-- Laws of electromagnetic induction
+--- Faraday's law
+--- Lenz's law
+-- Demonstrating the laws of electromagnetic induction [P]
+-- EMF induced in a straight rod moving in a uniform field
+--- Expression for induced emf
+--- Fleming's right hand rule
+-- EMF induced in a rod rotating in a magnetic field
+-- EMF induced in a disc rotating in a magnetic field
+-- EMF induced in a rotating rectangular coil and its maximum value
+-- Alternating current generator
+-- Arrangement
+-- Graph of emf against time
+-- Introduction to alternating current and voltage
+-- RMS and peak values of current and voltage
+-- Average power in resistive circuits
+- Eddy currents and their uses
+- Back emf of an electric motor
+- Demonstration of back emf of a motor
+- Effect of back emf on armature current
+- Controlling the initial current (starter switch)
+- Transformers
+-- Structure
+-- Turns and voltages of primary and secondary coils (ideal)
+-- Step-down and step-up transformers
+-- Input and output power
+-- Product VI as input and output power
+-- Energy loss in a transformer
+--- Loss due to Joule heating
+--- Loss due to eddy currents
+--- Methods to minimise energy loss
+-- Uses of transformers
+-- Transmission of electric power
+= Activity: demonstrate the laws of electromagnetic induction
+= State Faraday's and Lenz's laws
+= Write the emf induced in a moving rod
+= Write the emf induced in a rotating rod
+= Write the emf induced in a rotating disc
+= Explain how coil emf varies with angle to the field
+= Derive the maximum emf of a rotating rectangular coil
+= Describe the structure of an AC generator
+= Graph generator emf against time
+= State the relationship between rms and peak values
+= State that average resistive power uses rms values
+= Explain back emf in a DC motor
+= Explain the purpose of a starter switch
+= Explain structure and working of a transformer
+= Relate turns to voltages
+= Calculate transformer problems
+= Explain power transmission qualitatively
+= Solve related numerical problems
+= Relate input and output power of an ideal transformer in terms of voltage and current
+= Introduce step-up and step-down transformers
+= Give uses of step-up and step-down transformers
+= Explain Joule heating loss in a transformer
+= Explain eddy current loss
+= Explain transformer use in power transmission
+
+U|9|Electronics|40
+C|9|Use electronic circuits to meet human needs efficiently
+L|9.1|Semiconductor diodes|10|58
+- Semiconductors
+-- Intrinsic semiconductors
+-- Extrinsic semiconductors
+-- n-type
+-- p-type
+-- Junction diode
+-- p-n junction
+-- Depletion layer
+-- Forward bias
+-- Reverse bias
+-- Characteristic curves of a diode
+-- I-V curve of an ideal diode
+-- I-V curve of a practical diode [P]
+- Diode as a rectifier
+-- Half wave rectification
+-- Full wave rectification
+- Smoothing
+- Demonstrating rectification with a CRO [P]
+- Diode as a switch
+- Types of diodes
+-- Zener diode
+--- Voltage regulation with a Zener diode
+-- Light emitting diode (LED)
+-- Photodiode
+= Identify pure silicon and germanium as intrinsic semiconductors
+= Describe extrinsic semiconductors
+= Explain the depletion region and barrier voltage of a p-n junction
+= Graph ideal and practical diode characteristics
+= Explain the diode in forward bias
+= Explain the diode in reverse bias
+= Design an experiment for a practical diode I-V curve
+= Explain half wave rectification with diagrams
+= Explain full wave bridge rectification
+= Explain smoothing of full wave output
+= Explain the diode as a switch
+= Solve diode problems
+= Activity: demonstrate rectification
+= Activity: demonstrate a diode as a switch
+= Explain Zener voltage regulation
+= Explain the LED qualitatively
+= Explain the photodiode qualitatively
+L|9.2|Transistors|12|59
+T|14
+- Transistor
+-- Bipolar transistor
+--- Structure and circuit symbols of npn and pnp
+---- npn transistor circuits
+---- Action of a transistor
+----- Circuit configuration
+------ Common base
+------ Common emitter
+------ Common collector
+--- Action of a transistor
+--- Investigating characteristics of the common emitter configuration [P]
+---- Input characteristics
+---- Transfer characteristics
+---- Output characteristics
+--- Biasing a transistor
+--- Common emitter amplifier
+---- Current amplification
+---- Voltage amplification
+--- Common emitter transistor switch
+- Unipolar transistor (JFET)
+- Structure of p-channel and n-channel JFET
+- Action of n-channel JFET
+- Characteristic curves
+= Explain the structure of npn and pnp transistors
+= Describe npn action in terms of electrons and holes
+= Describe common base, emitter and collector configurations with diagrams
+= Experiment: input, output and transfer characteristics in common emitter
+= Explain biasing of npn transistors
+= Describe the common emitter current amplifier
+= Describe the common emitter voltage amplifier
+= Solve transistor problems
+= Describe the transistor as a switch
+= Explain the structure of n-channel and p-channel JFETs
+= Explain n-channel JFET voltage amplification with characteristic curves
+L|9.3|Operational amplifiers|6|60
+- Operational amplifier
+- Op-amp as an integrated circuit
+- Identification of pins
+- Action of the operational amplifier
+- Open loop characteristics
+- Op-amp as a voltage amplifier
+- Closed loop operation
+- Golden rules I and II
+- Inverting amplifier
+- Non-inverting amplifier
+- Op-amp as a voltage comparator or switch
+= Identify op-amp pin numbers
+= Describe open loop characteristics
+= Express open loop voltage gain
+= State op-amp properties
+= Explain negative feedback and its effect on gain
+= Interpret inverting and non-inverting action with graphs and circuits
+= State golden rules I and II for linear operation
+= Derive voltage gain of inverting and non-inverting amplifiers
+= Explain the op-amp as a voltage comparator
+= Solve op-amp problems
+L|9.4|Logic gates and digital circuits|12|61
+- Digital electronics
+-- Boolean expressions and truth tables of logic gates
+--- AND
+--- OR
+--- NOT
+--- NAND
+--- NOR
+--- EXOR
+--- EXNOR
+-- Investigating truth tables of basic logic gates [P]
+-- Logic expressions for simple circuits (up to three inputs)
+-- Converting a logic expression to a gate circuit
+-- Logic expression from a truth table
+-- Designing simple logic circuits
+-- Electronic memory
+--- Single memory element with NOR gates
+--- Basic SR flip-flop (bistable)
+= Write Boolean expressions and truth tables for the seven gates
+= Develop logic expressions for circuits with two or three inputs
+= Convert logic expressions into circuits
+= Design logic circuits for given conditions
+= Explain a memory element using NOR gates
+= Explain the SR flip-flop with a truth table
+
+U|10|Mechanical Properties of Matter|40
+C|10|Apply mechanical properties of matter quantitatively in science and daily life
+L|10.1|Elasticity of solids|10|62
+- Elasticity of solids
+-- Tension and extension
+-- Load-extension graph
+-- Tensile stress
+-- Tensile strain
+-- Young modulus
+-- Stress-strain graph
+-- Hooke's law
+-- Determining the Young modulus of a metal wire [P]
+-- Energy stored in a stretched string
+= Experiment: tension against extension of a string or spring
+= State Hooke's law
+= Define stress, strain and Young modulus
+= Explain material behaviour with the stress-strain graph
+= Identify proportional limit, elastic limit and breaking point
+= Experiment: Young modulus of a metal wire from the tension-extension relationship
+= Give the energy stored in a stretched string or spring
+= Calculate elasticity problems
+= Report technical uses of elasticity
+L|10.2|Viscosity|15|63
+- Viscosity
+-- Viscous force
+--- Coefficient of viscosity: F = Aη(v₁ − v₂)/d
+-- Poiseuille's equation
+--- Conditions of validity
+--- Checking the equation by dimensions
+--- Determining viscosity with Poiseuille's formula [P]
+- Motion through viscous media
+-- Forces on a spherical object
+-- Terminal velocity
+-- Stokes' law
+--- Checking the formula by dimensions
+--- Terminal velocity expressions
+---- Object moving upwards
+---- Object moving downwards
+= Activity: show differences in flow of liquids
+= Introduce tangential stress and velocity gradient
+= Define coefficient of viscosity
+= Solve problems with the viscous force expression
+= State Poiseuille's equation
+= State conditions for Poiseuille's equation
+= Experiment: viscosity of water by capillary flow
+= Describe forces on a sphere moving vertically in a viscous medium
+= Explain terminal velocity with a v-t graph
+= State Stokes' law
+= Derive terminal velocity for upward and downward motion
+= Solve viscosity problems
+L|10.3|Surface tension|15|64
+- Surface tension
+-- Definition of surface tension
+-- Angle of contact
+-- Meniscus shape and angle of contact
+-- Free surface energy
+-- Work done increasing film area isothermally
+-- Surface energy and surface tension
+-- Pressure difference across a spherical meniscus
+-- Capillary rise
+-- Expression for capillary rise
+-- Determining surface tension [P]
+--- Microscope slide method [P]
+--- Capillary rise method [P]
+--- Jaeger's method [P]
+= Activity: show behaviour of a free liquid surface
+= Explain free surface behaviour with intermolecular forces
+= Define surface tension
+= Define surface energy
+= Relate surface energy and surface tension
+= Describe angle of contact with diagrams
+= Derive pressure difference across a spherical meniscus
+= Explain capillary rise by contact angle and pressure difference
+= Derive the capillary rise expression
+= Experiment: surface tension by microscope slide
+= Experiment: surface tension by capillary rise
+= Experiment: surface tension by Jaeger's method
+= Solve surface tension problems
+
+U|11|Matter and Radiation|30
+C|11|Inquire into modern theories in physics
+L|11.1|Black body radiation|4|65
+T|6
+- Quantum nature of radiation
+-- Black body radiation
+-- Stefan's law
+-- Stefan's law for non-black bodies
+-- Intensity distribution of black body radiation
+--- Wien's displacement law
+--- Failure of classical physics to explain the distribution
+--- Planck's hypothesis
+= Explain thermal radiation at various temperatures
+= Describe intensity against wavelength graphs at various temperatures
+= State Stefan's law
+= Relate temperature and intensity with Stefan's law
+= Use the modified Stefan's law
+= State Wien's displacement law
+= Use Wien's law
+= Describe the failure of classical physics for black body radiation
+= Explain Planck's hypothesis
+= Accept the quantum nature of radiation
+= Accept that Planck's theory explains black body radiation
+L|11.2|Photoelectric effect|6|66
+- Photoelectric effect
+-- Threshold frequency
+-- I-V graphs
+-- Stopping potential
+-- Stopping potential against frequency graph
+-- Graphs for different metals
+-- Failure of classical physics
+-- Einstein's hypotheses and photon explanation
+-- Work function
+-- Einstein's photoelectric equation
+-- Work function and threshold frequency
+-- Stopping potential and maximum kinetic energy
+= Describe the photoelectric effect experiment
+= Identify the threshold (cut-off) frequency
+= Explain stopping potential
+= Draw I-V graphs
+= Accept that classical physics cannot explain the results
+= State Einstein's hypotheses
+= Explain the effect with photon theory
+= Explain the terms of Einstein's equation
+= Relate threshold frequency to work function
+= Relate stopping potential to maximum kinetic energy
+= Solve photoelectric equation problems
+= Explain why maximum kinetic energy is independent of intensity
+= Explain why photocurrent is proportional to intensity
+L|11.3|Wave-particle duality|2|67
+- Wave nature of matter
+- de Broglie wavelength of matter waves
+- Evidence for the wave nature of matter
+- Principle of the electron microscope
+= Give evidence for the wave nature of matter
+= Accept that a particle with momentum has a de Broglie wavelength
+= Find the de Broglie wavelength of a moving particle
+= Explain the electron microscope principle
+L|11.4|X-rays|2|67
+- X-rays
+-- Production of X-rays
+-- Properties of X-rays
+-- Uses of X-rays
+= Explain the discovery of X-rays
+= Describe X-ray production
+= Explain X-ray properties
+= Explain uses of X-rays qualitatively (medical, industrial and others)
+L|11.5|Radioactivity|6|68
+T|8
+- Radioactivity
+-- Natural radioactive decay
+--- Emission of α particles
+--- Emission of β particles
+--- Emission of γ rays
+-- Radioactive disintegration law
+--- Graphical representation
+--- Decay constant
+--- Activity
+--- Half-life
+-- Uses of radioactivity
+--- Radioactive dating (C-14)
+--- Medicine, engineering and agriculture
+-- Health hazards of radiation and safety precautions
+--- Measuring the quantity of radiation
+---- Radiation dose (Gy)
+---- RBE / quality factor (Q)
+---- Effective dose (Sv)
+--- Health hazards
+---- Time of exposure
+---- Area of the body exposed
+---- Safety precautions
+= Explain natural radioactivity and its properties
+= Explain α, β and γ emission
+= Measure environmental radioactivity with a Geiger counter
+= Describe radioactive decay, the decay law and its graph
+= Explain decay constant, activity and half-life
+= Explain uses in medicine, engineering, agriculture and dating
+= Explain background radiation
+= Explain radiation dose (Gy)
+= Explain RBE / Q
+= Explain effective dose (Sv)
+= Explain time of exposure
+= Explain the effect of the body area exposed
+= Explain safety precautions
+= Explain background radiation, health hazards and precautions
+= Solve radioactivity problems
+L|11.6|Nuclear energy|6|69
+- Atomic nucleus
+- Stability of the nucleus
+- Unified atomic mass unit
+- Mass defect
+- Einstein's mass-energy equation
+- Binding energy
+- Binding energy per nucleon against atomic number graph
+- Energy released in chemical and nuclear reactions
+- Nuclear energy
+- Nuclear fission
+- Action of an atomic bomb
+- Action of a nuclear power station
+- Nuclear fusion
+- Conditions for fusion
+- Fusion inside the Sun
+- Attempts to use fusion for energy
+! The graph is printed as "binding energy of a nucleon against atomic number".
+= Identify atomic structure, nucleus, isotopes, nuclear notation and atomic mass unit
+= Explain nuclear stability
+= Explain mass defect
+= State the mass-energy equation
+= Explain binding energy
+= Describe the binding energy per nucleon graph
+= Compare energy from chemical and nuclear reactions
+= Explain fission and controlled and uncontrolled chain reactions
+= Explain fusion in stars and production of elements
+= Survey and report on safety in a radiation disaster using ICT
+= Explain the fusion process in the Sun and stars
+L|11.7|Fundamental particles and interactions|4|70
+! Print lists the interactions and four forces flat under elementary particles; regrouped here.
+- Introduction to particle physics
+- Experimental probing of the structure of matter
+- Need for high energy particles
+- Need for particle accelerators and detectors
+- Elementary particles
+-- Quarks
+-- Leptons
+- Fundamental interactions
+-- Gravitational force
+-- Electromagnetic force
+-- Strong force
+-- Weak force
+= Accept particle physics as the modern search for the smallest pieces of matter
+= Explain that high momentum particles are needed to probe matter
+= Explain cosmic rays as a natural source of high energy particles
+= Explain accelerators as producers of high energy particles
+= Explain that detectors analyse particle collisions
+= Explain that many elementary particles have been discovered
+= State that protons and neutrons are made of quarks
+= State that electrons are leptons
+= Identify source and strength of each fundamental interaction

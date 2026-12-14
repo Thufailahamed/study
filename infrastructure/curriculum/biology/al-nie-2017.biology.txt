@@ -1,0 +1,1830 @@
+U|1|Introduction to biology|5
+C|1.0|Conduct investigations from a biological perspective
+L|1.1.1|Nature, scope and importance of biology|2|8
+- Nature, scope and importance of biology
+- Issues and challenges related to biology
+-- Understanding biological diversity
+-- Understanding the human body and its functions
+-- Understanding plant life
+-- Sustainable use and management of natural resources and the environment
+-- Sustainable food production
+-- Understanding diseases and their causes
+-- Legal and ethical issues in biology
+= State the importance of learning biology
+= State the issues and challenges related to biology
+L|1.1.2|Nature and organisation of the living world|3|8-9
+- Diversity of organisms in size, shape, form and habitat
+- Characteristics of organisms
+-- Order and organisation
+-- Metabolism
+-- Growth and development
+-- Irritability and coordination
+-- Adaptation
+-- Reproduction
+-- Heredity and evolution
+- Hierarchical levels of organisation of living things
+-- Molecules
+-- Organelles
+-- Cells
+-- Tissues
+-- Organs
+-- Organ systems
+-- Organism
+-- Population
+-- Community
+-- Ecosystem
+-- Biosphere
+- Cell as the basic structural and functional unit of life
+= Discuss the diversity of organisms in size, shape, form and habitat with examples
+= Discuss how organisms differ from each other with examples
+= State the characteristics of organisms
+= Construct the hierarchy of levels of organisation with examples
+= Emphasise the cell as the basic structural and functional unit of life
+= Appreciate all kinds of organisms and their interactions
+
+U|2|Chemical and cellular basis of life|80
+C|2.1|Investigate the chemical basis of life
+L|2.1.1|Elemental composition of organisms|2|10
+- Elemental composition of living matter
+= List the most abundant elements in living matter
+L|2.1.2|Properties of water important for life|4|10
+- Importance of water for life
+- Importance of the physical and chemical properties of water for life
+= Present the importance of water for life, working in small groups
+= Appreciate the unique properties of water for the existence of life
+L|2.1.3|Main organic compounds of organisms|8|10-12
+- Structure and function of the four main types of organic compounds in organisms
+-- Carbohydrates
+--- Monosaccharides, disaccharides and polysaccharides
+--- Reducing and non-reducing sugars
+--- Functions of carbohydrates
+-- Lipids
+--- Triglycerides (fats), phospholipids and other lipids (steroids)
+--- Functions of lipids
+-- Proteins
+--- Primary, secondary, tertiary and quaternary structures of proteins
+--- Properties of proteins
+--- Functions of proteins
+-- Nucleic acids
+--- Nucleosides, nucleotides and polynucleotides
+--- DNA and RNA: double helical structure of DNA, structure of RNA, functions
+--- Nucleotides in other molecules (ADP, ATP, NAD+, NADP+, FAD) and their major roles
+- Simple laboratory tests for reducing and non-reducing sugars, starch, proteins and lipids [P]
+= Classify the organic compounds of living organisms into four main types
+= Describe the basic chemical nature of carbohydrates
+= Classify carbohydrates by number of monomers and reducing nature
+= Describe the formation of the glycosidic bond (chemical structures not needed)
+= Discuss the major functions of carbohydrates: energy source, storage, structure and transport
+= Classify lipids as fats, oils, phospholipids and steroids
+= Describe the chemical nature of lipids: elemental composition, molecular and hydrophobic nature
+= Discuss the types of lipids
+= Discuss the functions of lipids (storage, structure, hormones)
+= Describe the chemical nature of proteins: elemental composition, monomers and structure
+= Describe the four levels of protein structure
+= Describe denaturation as a property of proteins
+= State the functions of proteins: catalysts, structure, storage, transport, hormones, contraction and defence
+= Differentiate nucleoside, nucleotide and polynucleotide using models
+= Discuss the structure and functions of DNA and RNA
+= Differentiate DNA and RNA
+= Explain the role of DNA and RNA as hereditary material
+= State the functions of ADP, ATP, NAD+, FAD and NADP+
+= Test for reducing sugars, non-reducing sugars, starch, proteins and lipids in the laboratory
+= Appreciate that proteins, carbohydrates, lipids and nucleic acids form the chemical basis of life
+= Appreciate the properties of DNA that let it act as the hereditary material of all organisms
+C|2.2|Examine the cell as the basic functioning unit of life
+L|2.2.1|Microscopes and knowledge of cells|6|12-13
+- Microscopes as tools in biology
+- Properties of microscopes
+-- Magnification
+-- Resolution power
+- Types of microscopes
+-- Light microscope
+-- Electron microscope
+--- Scanning electron microscope (SEM)
+--- Transmission electron microscope (TEM)
+- Parts and functions of the light microscope, and using it to observe specimens [P]
+= Explore the importance of the microscope in biology
+= Define magnification and resolution
+= Compare the significant features of the electron and light microscopes
+= State the main features of transmission and scanning electron microscopes
+= Identify cellular and sub-cellular components using light and electron microscopes
+= Use the light microscope properly to observe specimens
+= Value the contribution of the microscope to biological studies
+L|2.2.2|Cell theory and sub-cellular structure|16|13-14
+- Historical background of the cell
+- Cell theory
+- Organisation of cells: prokaryotic and eukaryotic
+- Structure of a typical plant cell and animal cell
+- Plasma membrane
+- Cytoplasm
+- Structure and functions of organelles and sub-cellular components
+-- Nucleus
+-- Ribosomes
+-- Endoplasmic reticulum (rough and smooth)
+-- Golgi apparatus
+-- Lysosomes
+-- Peroxisomes and glyoxysomes
+-- Mitochondria
+-- Chloroplasts
+-- Cytoskeleton (microfilaments, microtubules and intermediate filaments)
+-- Vacuoles
+-- Flagella and cilia
+-- Centriole
+- Extracellular components
+-- Cell wall
+-- Cell junctions
+-- Extracellular matrix of animal cells
+- Using electron micrographs to understand the structure of cellular components [P]
+= Describe the contribution of scientists to cell theory
+= Explain cell theory
+= Explain the difference between eukaryotic and prokaryotic cells
+= Compare the structures of plant and animal cells
+= Describe the structure and function of the plasma membrane
+= Describe the nature of the cytoplasm
+= Describe the structure and function of organelles and sub-cellular components
+= Describe extracellular components
+= Identify organelles and sub-cellular components from electron micrographs
+= Differentiate eukaryotic and prokaryotic organisation using electron micrographs
+= Appreciate division of labour and compartmentalisation within a cell
+C|2.3|Investigate the importance of the cell cycle and cell division
+L|2.3.1|Cell cycle and cell division|9|14-15
+- Cell cycle
+- Chromosomes: chromatin, chromatids, kinetochore, sister chromatids
+- Mitosis
+-- Behaviour of chromosomes and other cell parts during mitosis
+-- Significance of mitosis
+- Meiosis
+-- Behaviour of chromosomes and other cell parts during meiosis: crossing over, independent assortment, separation of homologous chromosomes and of sister chromatids
+-- Significance of meiosis
+- Galls, tumours and cancers
+- Identifying stages of mitosis and meiosis on microscope slides [P]
+= State what the cell cycle is
+= State the phases and main events of the cell cycle
+= Describe the basic structure of eukaryotic chromosomes
+= Discuss the main events in each phase of mitosis and meiosis
+= Describe the stages of mitosis and meiosis in terms of chromosomal behaviour
+= Explain how meiosis contributes to variation among organisms
+= Describe the significance of the synaptonemal complex and kinetochore
+= Compare and contrast mitosis and meiosis
+= State the significance of mitosis and meiosis
+= Identify stages of mitosis and meiosis on prepared slides under the light microscope
+= Appreciate that rapid, uncontrolled mitotic division results in galls, tumours and cancers
+C|2.4|Investigate energy relationships in the metabolic processes of organisms
+L|2.4.1|Energy relationships in metabolism|2|15-16
+- Metabolism
+- Need of energy for living systems
+-- Anabolic and catabolic reactions
+-- Energy requirements in relation to body size, activity and environment
+- ATP: structure and importance
+- Role of electron carriers (NAD+, NADP+, FAD)
+= Describe metabolism as the sum of anabolic and catabolic reactions
+= Highlight the need of energy for living systems
+= List the cellular processes that involve energy
+= Relate energy requirements to body size, activity and environment
+= Describe catabolic and anabolic reactions with examples
+= Discuss the structure and importance of ATP as a universal energy currency
+= State the role of the electron carriers NAD+, NADP+ and FAD
+= Appreciate the role of ATP in universal energy transactions
+L|2.4.2|Enzymes in regulating metabolism|10|16-17
+- Enzymes
+-- General characteristics of enzymes
+- Mechanism of enzymatic reactions
+-- Induced fit mechanism
+- Cofactors
+-- Coenzymes
+-- Inorganic ions
+- Factors affecting enzymatic reactions: pH, temperature, substrate concentration, competitive and non-competitive inhibitors
+- Regulation of enzymatic activity in cells
+-- Allosteric activity and inhibition
+-- Feedback inhibition
+- Experiment on enzyme activity and the effect of temperature (starch and amylase) [P]
+= Construct a definition of enzymes
+= Explain the general characteristics of enzymes and state their role
+= Describe a mechanism of enzyme action using diagrams
+= Describe the importance of cofactors for enzyme activity
+= Explain how pH, temperature, substrate concentration and inhibitors affect enzyme activity
+= Appreciate the regulation mechanisms in cells
+= Conduct an experiment on how temperature affects enzyme activity, using starch and amylase
+= Appreciate the role of enzymes in metabolic reactions
+L|2.4.3|Photosynthesis as an energy-fixing mechanism|11|17-19
+- Photosynthesis
+-- Pigments and photosystems
+-- Light-dependent reactions
+--- Capturing energy from sunlight
+--- Synthesis of NADPH and ATP
+-- Calvin cycle
+--- Carboxylation: role of RuBP carboxylase
+--- Reduction of PGA and synthesis of carbohydrates
+--- Regeneration of RuBP
+-- Photorespiration in C3 plants
+-- C4 pathway of photosynthesis
+--- Significance of the C4 pathway
+--- Anatomical differences between C3 and C4 plant leaves
+- Blackman's principle on limiting factors of photosynthesis
+- Limiting factors of photosynthesis
+-- Carbon dioxide
+-- Light
+-- Temperature
+- Rate of photosynthesis from oxygen released, using the Audus apparatus at different CO₂ concentrations and light intensities [P]
+- Microscope observation of C3 and C4 leaf sections for adaptations to photosynthesis [P]
+= Construct a definition of photosynthesis
+= Describe the role of photosynthetic pigments
+= Describe the action and absorption spectra of each pigment
+= Describe the light-dependent reaction
+= Describe the role of the photosystems in the light-dependent reaction
+= Describe the Calvin cycle
+= Describe the C4 pathway
+= Discuss the negative impact of photorespiration in C3 plants
+= Explain that the C4 pathway evolved to minimise photorespiration
+= Differentiate the leaf structures of C3 and C4 plants
+= Give examples of C3 and C4 plants
+= Discuss carbon dioxide, light and temperature as limiting factors
+= Discuss the effect of limiting factors on the efficiency of photosynthesis
+= Discuss the global and biological importance of photosynthesis
+= Accept the effect of global warming on photosynthesis
+= Appreciate the universal role of photosynthesis
+= Design experiments on the rate of photosynthesis by measuring oxygen released
+= Discuss special adaptations of C3 and C4 leaves for photosynthesis
+L|2.4.4|Cellular respiration|12|19-20
+- Cellular respiration and its importance
+-- Aerobic and anaerobic processes
+-- Aerobic respiration: glucose oxidation
+--- Glycolysis
+--- Pyruvate oxidation and the citric acid (Krebs) cycle
+--- Electron transport chain
+-- Anaerobic respiration
+--- Ethanol fermentation and lactic acid fermentation
+- Use of lipids (fats and oils) and proteins in respiration
+- Respiratory quotient
+- Rate of respiration and respiratory quotient using germinating seeds [P]
+= Construct a definition of cellular respiration
+= State that cellular respiration supplies energy for all cellular activities
+= Describe the location, major events and end products of aerobic respiration
+= Discuss how proteins and fats are used in aerobic respiration
+= Describe the location and end products of ethanol and lactic acid fermentation
+= Differentiate aerobic and anaerobic respiration
+= State what the respiratory quotient is
+= List the significance of cellular respiration
+= Relate the substrate to the respiratory quotient
+= Determine the rate of respiration and respiratory quotient using germinating seeds
+= Appreciate the significance of respiration in providing continuous energy for living organisms
+
+U|3|Evolution and diversity of organisms|60
+C|3.1|Explore the evolution of life
+L|3.1.1|Origin of life and natural selection|7|20-21
+- Origin of life on earth
+-- Conditions for life on early earth
+- Geological eons and eras of evolution
+-- Eons
+--- Hadean
+--- Archaean
+--- Proterozoic
+--- Phanerozoic
+-- Eras
+--- Palaeozoic
+--- Mesozoic
+--- Cenozoic
+- Evolution of biological diversity
+-- Biochemical evolution
+-- Protocell
+-- Origin of photosynthetic organisms
+-- Origin of eukaryotes
+-- Diversification of eukaryotes
+- Theories of evolution
+-- Theory of Lamarck
+-- Darwin–Wallace theory of natural selection
+-- Neo-Darwinism
+= Describe the nature of the earth before life
+= State the main events in the evolution of biological diversity since biochemical evolution
+= Name the geological eons and eras of evolution
+= Describe the theory of Lamarck
+= Describe the Darwin–Wallace theory of natural selection
+= State the theory of Neo-Darwinism
+= Accept the importance of evolution for sustaining life in a changing environment
+C|3.2|Explore the diversity of organisms
+L|3.2.1|Hierarchy of taxa|11|21-22
+- Identification, classification and nomenclature of organisms
+-- Methods of natural and artificial classification
+-- Binomial nomenclature
+-- History of classification
+--- Three-kingdom classification
+--- Five-kingdom classification
+--- Domains
+-- Hierarchy of taxa from domains to species
+-- Biological definition of species
+-- Other definitions of a species
+-- Use of a dichotomous key
+- Present system of classification and its basis
+-- Domains
+--- Bacteria
+--- Archaea
+--- Eukarya
+- Kingdoms of domain Eukarya
+-- Protista
+-- Plantae
+-- Fungi
+-- Animalia
+= Distinguish natural and artificial classification methods
+= State the advantages of classifying organisms
+= Describe historical methods of classification
+= Identify the taxonomic levels used in classification
+= State the biological definition of species
+= Classify a given set of organisms using a dichotomous key
+= Name organisms according to binomial nomenclature
+= Classify organisms into three domains by their characteristics
+= Name the four kingdoms of domain Eukarya
+L|3.2.2|Diversity within domain Bacteria|5|22
+- Domain Bacteria
+-- Features of bacteria and cyanobacteria: size, distribution, flagella, cell wall, nutrition, photosynthetic pigments, reproduction
+- Observing and distinguishing bacteria and cyanobacteria under the light microscope [P]
+- Using electron micrographs to study the morphology of bacteria and cyanobacteria [P]
+= List the major features of bacteria and cyanobacteria
+= Distinguish bacteria and cyanobacteria by light microscope and electron micrographs
+= Appreciate the diversity of bacteria and cyanobacteria in ecosystems
+L|3.2.3|Diversity within kingdom Protista|6|22-23
+- Characteristics of kingdom Protista
+-- Euglena
+-- Paramecium
+-- Amoeba
+-- Ulva
+-- Gelidium
+-- Sargassum
+-- Diatoms
+- Observing morphological features of typical organisms of kingdom Protista [P]
+= State the key characteristics of kingdom Protista with the given examples
+= Describe habitat, cell form, locomotion, nutrition and unique features of Euglena, Paramecium and Amoeba
+= Describe habitat, cell form, wall material, pigments, stored food and appearance of Ulva, Gelidium, Sargassum and diatoms
+= Appreciate the diversity of Protista in ecosystems
+L|3.2.4|Diversity within kingdom Plantae|8|23
+- Kingdom Plantae
+-- Evolutionary relationships among major groups of plants
+-- Major groups and phyla of plants
+--- Non-vascular: Hepatophyta, Bryophyta, Anthocerophyta
+--- Vascular seedless: Lycophyta, Pterophyta
+--- Vascular seeded: Cycadophyta, Gnetophyta, Coniferophyta, Anthophyta (monocots and dicots)
+- Observing morphological features of typical organisms of these phyla and groups [P]
+= Show the evolutionary relationships among major plant groups in a diagram
+= Describe the morphology of Bryophyta, Lycophyta, Pterophyta, Cycadophyta, Gnetophyta, Coniferophyta and Anthophyta by observation
+= Classify flowering plants as monocots or dicots by their morphology
+= Appreciate the importance of members of kingdom Plantae in ecosystems
+L|3.2.5|Diversity within kingdom Fungi|6|24
+- Kingdom Fungi: cellular organisation, cell wall composition, nutrition, vegetative structures and reproduction
+- Features (cellular organisation, nutrition, vegetative structures, reproduction) of these phyla
+-- Chytridiomycota (Allomyces)
+-- Zygomycota (Mucor)
+-- Ascomycota (Aspergillus)
+-- Basidiomycota (Agaricus)
+- Observing key features of typical organisms of these phyla [P]
+= Elaborate the characteristic features of kingdom Fungi
+= Classify organisms of kingdom Fungi into phyla
+= Identify key features of typical organisms of the given fungal phyla
+= Recognise the diversity of fungi in ecosystems
+L|3.2.6|Diversity within kingdom Animalia|9|24-25
+- Kingdom Animalia: cellular organisation, nutrition, reproduction
+- Features of these phyla: habitat, nutrition, respiration, reproduction, excretion and unique features
+-- Cnidaria
+-- Platyhelminthes
+-- Nematoda
+-- Annelida
+-- Arthropoda
+-- Mollusca
+-- Echinodermata
+- Observing morphological features of typical organisms of each phylum [P]
+= Elaborate the general features of kingdom Animalia
+= Explain the evolutionary relationships among major phyla
+= Classify organisms of kingdom Animalia into phyla
+= Tabulate the features of the given animal phyla
+= Identify organisms of the major invertebrate phyla by their characteristics
+= Appreciate the diversity of invertebrates
+= Recognise the contribution of invertebrate phyla to the number of identified species
+= Recognise the diversity of kingdom Animalia in the ecosystem
+L|3.2.7|Phylum Chordata|8|25
+- Characteristic features of phylum Chordata
+- Features of the classes of Chordata: skeleton, skin, locomotion, respiration, reproduction, habitat, body temperature and unique features
+-- Chondrichthyes
+-- Osteichthyes
+-- Amphibia
+-- Reptilia
+-- Aves
+-- Mammalia
+- Observing features of typical organisms of these classes [P]
+= State the major features of phylum Chordata
+= Identify organisms of the major chordate classes by their characteristics
+= Tabulate the features of typical organisms of the given classes
+= Appreciate the diversity of the major classes of Chordata
+
+U|4|Plant form and function|80
+C|4.1|Explore the structure, growth and development of plants
+L|4.1.1|Plant tissues and their functions|8|26-27
+- Meristems: locations and role
+-- Apical meristems
+-- Lateral meristems
+-- Intercalary meristems
+- Shoot apex and root apex
+-- Structure
+-- Differentiation of primary tissues
+- Three basic tissue systems of plants
+-- Dermal tissues
+--- Epidermis
+--- Guard cells
+--- Trichomes
+--- Root hairs
+-- Ground tissues: parenchyma, collenchyma and sclerenchyma cells
+-- Vascular tissues
+--- Xylem
+--- Phloem
+- Identifying the special characters of each tissue's cell types with a light microscope [P]
+= List the features of meristematic cells
+= Name three types of meristem by location
+= Explain the role of each type of meristem
+= Identify the zones of cell division, elongation and differentiation in root and shoot tips
+= Name the protoderm, ground meristem and procambium arising from apical meristem
+= List and compare the structural differences of the root and shoot tips
+= State the three tissue systems arising from apical meristem (dermal, ground, vascular)
+= Name the structures of the three major tissue systems
+= State the structure and function of epidermis and guard cells
+= Describe the structure of parenchyma, sclerenchyma and collenchyma
+= State the functions of parenchyma, sclerenchyma and collenchyma
+= Describe the structure and functions of xylem
+= Describe the structure and functions of phloem
+= Identify the cell types of dermal, ground and vascular tissues under a microscope
+= Accept that plant tissues have differentiated to perform their functions efficiently
+L|4.1.2|Plant growth and development|10|27
+- Primary structure of monocot and dicot stems
+- Primary structure of monocot and dicot roots
+- Secondary growth in plants
+- Formation of wood: growth rings, heartwood and sapwood, hardwood and softwood
+- Transverse sections of primary stem and root of a monocot and a dicot [P]
+- Microscopic and macroscopic examination of secondary dicot wood [P]
+= State the basic differences between primary and secondary growth
+= Describe the histology of primary dicot and monocot roots
+= Describe the histological differences between primary dicot and monocot stems
+= Describe secondary growth of a dicot stem using line diagrams
+= State how secondary growth of a dicot root differs from that of a dicot stem
+= Explain the formation of wood and growth rings
+= Name the tissues in bark and wood
+= List the differences between sapwood and heartwood
+= State the differences between softwood and hardwood
+= Identify primary stems and roots of monocots and dicots, and dicot wood, from sections
+= Appreciate the importance of secondary growth for perennial plants
+C|4.2|Examine resource acquisition and transport in vascular plants
+L|4.2.1|Shoot architecture and light capture|1|28
+- Structural and functional adaptations of the leaf for efficient photosynthesis
+-- Shoot and leaf architecture that helps capture light
+-- Length of stems and branching patterns
+-- Leaf size and structure
+-- Arrangement of leaves on a stem (phyllotaxy)
+= State the adaptations of plants to maximise light capture
+= Observe a mesophytic dicot leaf cross-section for adaptations to photosynthesis
+L|4.2.2|Gaseous exchange in plants|4|28
+- Anatomy of typical dicot and monocot leaves
+- Leaves as the main surface for gaseous exchange
+-- Stomata
+-- Distribution of spongy mesophyll cells and intercellular spaces
+- Structure of stomata
+- Mechanisms of stomatal opening and closing
+- Factors affecting stomatal action
+- Observing stomata and lenticels through the microscope [P]
+= Describe the histology of a typical dicot leaf
+= State the structural differences between typical monocot and dicot leaves
+= Name stomata and lenticels as the main gas exchange structures
+= Identify leaf features for efficient gas exchange
+= Relate the structure of stomata to their function
+= Explain stomatal opening and closing by K⁺ influx
+= Explain factors affecting stomata: light, sub-stomatal CO₂, drought, temperature, wind, ABA
+= Identify stomata and lenticels through the microscope
+L|4.2.3|Uptake of water and minerals|10|29
+- Concepts and principles of water and mineral transport
+-- Water potential, solute potential and pressure potential in cell and soil solution
+- Pathways of water and minerals: apoplast, symplast, transmembrane route
+- Structure of the root hair cell
+- Transport of water and minerals
+-- Entry of water into root cells
+-- Transport of water within the root
+-- Entry of water into vascular tissue
+-- Movement of water to the aerial parts
+-- Cohesion–tension hypothesis and bulk flow
+-- Mechanisms of mineral absorption into the root
+- Solute potential of Tradescantia (Rhoeo) epidermal peels [P]
+- Water potential of Alocasia petioles or potato strips [P]
+= State the need for water and mineral transport in plants
+= Name diffusion, osmosis and imbibition as the basic methods of transport
+= Explain the concept of water potential
+= Present the water potential equation using solute and pressure potential
+= Explain water potential components of a cell in hypertonic, hypotonic and isotonic solutions
+= Explain how water absorption and mineral absorption into the root hair differ
+= Explain radial transport by the apoplast, symplast and transmembrane pathways
+= Use the cohesion–adhesion–tension theory to explain upward water movement
+= Discuss the principles of the water potential experiment
+= Determine the water potential of potato tubers and Alocasia petioles
+= Determine the water potential of Tradescantia (Rhoeo) epidermal peels
+L|4.2.4|Transport in phloem|5|30
+- Basic characteristics of phloem transport
+-- Materials transported through phloem
+-- Mechanisms of phloem transport
+-- Phloem loading, mass flow and phloem unloading
+--- Pressure flow hypothesis
+= State the materials transported through phloem
+= Describe the mechanism of phloem translocation
+= Relate the structure of phloem to its function
+= Appreciate the process of phloem translocation
+L|4.2.5|Water loss in plants|4|30
+- Transpiration
+-- Routes of transpiration
+-- Factors affecting the rate of transpiration
+- Root pressure and guttation
+- Rates of transpiration from leaves and shoots using a potometer [P]
+= Name the routes of transpiration
+= List and describe the factors affecting the rate of transpiration
+= Describe guttation
+= State how root pressure develops and causes guttation
+= Compare transpiration and guttation
+= Design and conduct experiments on transpiration rates under different conditions
+= Appreciate the significance of transpiration to plants
+C|4.3|Explore the diversity of nutrition in plants
+L|4.3.1|Modes of plant nutrition|5|31
+- Nutrition and its importance for plants
+-- Autotrophic nutrition
+--- Photoautotrophic
+-- Symbiosis: mutualism, parasitism, commensalism
+-- Carnivorous plants
+= Explain the importance of nutrition for organisms
+= List the modes of nutrition of plants
+= Describe photoautotrophy, mutualism, parasitism and commensalism with plant examples
+= Describe carnivorous nutrition with examples
+L|4.3.2|Nutritional requirements of plants|4|31
+- Form of absorption, functions and deficiency symptoms
+-- Essential elements in plants
+--- Macronutrients
+--- Micronutrients
+= Define essential elements, micro elements and macro elements
+= Name the macro and micro elements of plants
+= State uptake forms, sources, functions and deficiency symptoms of elements
+= Appreciate the importance of these elements for plant life
+C|4.4|Inquire into reproduction in plants
+L|4.4.1|Life cycles and adaptation to land|10|31-32
+- Sexual reproduction of terrestrial plants
+-- Alternation of generations: haploid and diploid, gametophytes and sporophytes
+-- Diversity of life cycles of terrestrial plants
+--- Pogonatum
+--- Nephrolepis
+--- Selaginella
+--- Cycas
+--- Angiosperms (flowering plants)
+- Reduction of the gametophyte and complexity of the sporophyte as adaptation to land (details of reproductive structures not required)
+= State the special features of sexual reproduction in terrestrial plants
+= Explain haploid generation, diploid generation, sporophyte and gametophyte
+= Explain alternation of generations
+= State the life cycles of Pogonatum, Nephrolepis, Selaginella, Cycas and Anthophyta
+= Accept that the gametophyte reduced and the sporophyte became dominant as land plants evolved
+L|4.4.2|Sexual reproduction in flowering plants|7|32
+- Sexual reproduction in flowering plants
+-- Structure and functions of the flower
+-- Pollination and fertilisation
+-- Significance of cross-pollination
+-- Development of endosperm, embryo, fruits and seeds
+-- Parthenocarpy and parthenogenesis
+-- Seed dormancy
+- Physiological changes at the start of seed germination
+= Explain the structure and functions of the main parts of the flower
+= Define pollination, self-pollination and cross-pollination
+= State the advantages of cross-pollination
+= Explain fertilisation
+= State the main features of embryo, seed and fruit development
+= State the differences between parthenogenesis and parthenocarpy with examples
+= State what seed dormancy is
+= State the importance of seed dormancy
+= State the physiological changes at the start of germination
+= Appreciate the diversification of plants for all life on land
+C|4.5|Explore plant responses to internal and external signals
+L|4.5.1|Plant responses to stimuli|6|33
+- Responses to light
+-- Photomorphogenesis
+-- Action spectrum
+-- Two classes of light receptors: blue-light photoreceptors and phytochromes
+-- Effect of light on seed germination, spacing detection, flowering, shoot elongation and phototropism (molecular mechanisms not expected)
+- Response to gravity
+-- Positive and negative gravitropism
+-- Statolith hypothesis
+- Response to mechanical stimuli
+-- Thigmotropism: reversible and irreversible responses
+-- Thigmonastic responses
+= Define photomorphogenesis as a response to light
+= State blue-light photoreceptors and phytochrome as the two main photoreceptors
+= State the effects of light on germination, spacing, flowering, elongation and phototropism
+= Explain positive and negative gravitropism using the statolith hypothesis
+= State the differences between thigmotropism and thigmonastic movements
+= Compare plant responses to various stimuli with examples
+= Appreciate the importance of plant movements for survival
+L|4.5.2|Plant growth substances|3|33-34
+- Compounds that contribute to plant growth and development
+-- Auxins
+-- Gibberellins
+-- Cytokinin
+-- Abscisic acid
+-- Ethylene
+-- Jasmonic acid
+- Agricultural uses of plant growth substances
+= State the general features of plant growth substances
+= Name the five major growth substances
+= State the roles of auxins, cytokinins, gibberellins, abscisic acid and ethylene
+= State the agricultural applications of these growth substances
+L|4.5.3|Plant responses to stress|3|34
+- Abiotic stress: drought, flooding, cold and salinity
+- Biotic stress: pests, pathogens and herbivores
+- Secondary metabolites against stress: cyanogenic glycosides, terpenoids, alkaloids, phenolics
+= State instances of biotic stress
+= State instances of abiotic stress
+= State the mechanisms against selected abiotic stresses
+= State the secondary metabolites responsible for plant defence
+= Appreciate the medicinal and economic value of secondary metabolites
+
+U|5|Animal form and function|195
+C|5.1|Explore the structure and growth of animals
+L|5.1.1|Animal tissues and their functions|10|35-36
+- Types of animal tissues: structure, functions and locations
+-- Epithelial tissues
+--- Simple (squamous, cuboidal, columnar, pseudostratified)
+--- Compound (stratified)
+-- Connective tissues
+--- Loose (areolar)
+--- Dense (fibrous)
+--- Adipose
+--- Blood
+--- Cartilage
+--- Bone
+-- Muscle tissue (smooth, skeletal, cardiac)
+-- Nervous tissue (neurons and neuroglia)
+- Microscopic observation and identification of animal tissues [P]
+= State the four major tissue types: epithelial, connective, muscle and nervous
+= List the structural features of epithelial tissues
+= State structure and functions of each and differentiate by cell layers and shape
+= List the major features of connective tissues
+= Classify connective tissues as loose, dense, adipose, blood, cartilage and bone
+= Explain the structure of each connective tissue and state its locations
+= Write the major structural and functional features of muscle tissues
+= Classify muscle tissue as smooth, skeletal and cardiac
+= Compare the structural and physiological features of the major muscle types
+= State the locations of each muscle tissue in the human body
+= State the basic features of nervous tissue
+= Name neurons and neuroglia as different cells of nervous tissue
+= State the major difference between neurons and neuroglia
+= Explain the structure of a motor neurone using a diagram
+= Write the major functions of neuroglia
+C|5.2|Explore nutrition in animals
+L|5.2.1|Heterotrophic nutrition in animals|5|37
+- Heterotrophic nutrition
+-- Holozoic nutrition
+-- Symbiosis
+- Main stages of holozoic nutrition
+-- Ingestion
+-- Digestion
+-- Absorption
+-- Assimilation
+-- Elimination (egestion)
+- Feeding mechanisms of animals
+-- Filter feeders
+-- Substrate feeders
+-- Fluid feeders
+-- Bulk feeders
+- Symbiosis
+-- Mutualism
+-- Parasitism
+-- Commensalism
+= Describe heterotrophic nutrition
+= State the stages of holozoic nutrition
+= State the feeding mechanisms of animals with examples
+= Describe symbiosis with examples
+= Appreciate the diversity of heterotrophic nutrition in animals
+L|5.2.2|Human digestive system|15|37-39
+- Structure and functions of the human digestive system
+-- Alimentary canal
+-- Associated glands
+--- Salivary glands, liver and pancreas
+--- Gross morphology and histology of liver and pancreas
+- Regulation of digestion
+- Balanced diet
+- Components of food and their functions: carbohydrates, proteins, lipids, vitamins, minerals, water, fibre
+- Essential amino acids and essential fatty acids
+- Sources and deficiency symptoms of vitamins and minerals
+- Basal metabolic rate and energy budget
+- Food for healthy life
+- Obesity
+- Malnutrition
+- Food allergies
+- Food-related disorders of the alimentary canal: gastritis, constipation
+- Explaining the human digestive system with diagrams and models [P]
+= Identify the major organs of the human digestive system
+= Relate the structure of each organ to its function
+= Describe the role of the associated glands in digestion
+= Explain the process of digestion
+= Describe absorption
+= List the processing in the large intestine
+= Describe causes of alimentary canal disorders and precautions against them
+= Describe the regulation of digestion in humans
+= State what a balanced diet is
+= List the components of food and their functions
+= State the significance of essential amino acids and fatty acids
+= Tabulate sources and deficiency symptoms of vitamins and minerals
+= Discuss causes and symptoms of malnutrition and obesity with examples
+= Describe basal metabolic rate and its variation with size
+= Describe the energy budget of animals with examples
+= State reasons for food-related disorders and how proper food habits avoid them
+= Avoid food-related disorders by practising proper food habits
+= Appreciate the role of dietary fibre and antioxidants in preventing alimentary disorders
+C|5.3|Investigate circulation and gas exchange of animals
+L|5.3.1|Organisation of circulatory systems|3|39-40
+- Need for a circulatory system in animals
+- Main circulatory systems in animals
+-- Open and closed circulatory systems
+-- Single and double circulation
+= State the need for a circulatory system
+= List the substances transported in the animal body
+= Name the heart, blood vessels and blood as the components of a circulatory system
+= Name the types of circulatory systems in the animal kingdom
+= Compare open and closed circulatory systems
+= Name the animal phyla with open and closed systems
+= Compare single and double circulation in vertebrates
+= State the importance of double circulation
+= Appreciate the importance of circulatory systems in complex multicellular organisms
+L|5.3.2|Human circulatory system|11|40-42
+- Structure and functions of the human circulatory system
+-- Blood circulatory system and lymphatic system
+-- Structure and function of the heart
+--- Cardiac cycle and stroke volume
+--- Electrocardiogram
+- Blood pressure
+-- Systolic and diastolic pressure
+-- Hypertension and hypotension
+- Coronary circulation and consequences of blocked coronary arteries
+- Describing the human circulatory system using specimens, models or diagrams [P]
+= Explain the plan of the human blood circulatory system with a flow chart
+= Sketch the organisation of the human lymphatic system
+= Name the major parts of the lymphatic system
+= Describe the structure and functions of the human heart with a diagram
+= Describe the three steps of the cardiac cycle: atrial systole, ventricular systole, complete diastole
+= State what stroke volume is
+= Explain what an ECG is
+= Identify and name the peaks of a healthy ECG
+= State that an ECG can reveal the functions of the heart
+= Describe blood pressure, diastolic pressure and systolic pressure
+= State what hypotension and hypertension are and name the factors affecting them
+= State the harmful effects of hypertension and hypotension
+= Describe coronary circulation
+= Describe the effects of coronary blockage and thickening leading to heart attacks and strokes
+= State the major functions of the lymphatic system
+= Identify the parts of the circulatory system using specimens, diagrams and models
+L|5.3.3|Role of blood|8|42-43
+- Respiratory pigments in humans and other animals
+- Transport of respiratory gases and other substances
+- Composition and functions of blood
+- Blood clotting
+- Blood grouping
+-- ABO grouping
+-- Rh factor
+= Name the respiratory pigments and state their roles
+= Describe the transport of respiratory gases and other substances in the body
+= State the composition and major functions of human blood
+= Describe blood clotting with a flow chart
+= Describe ABO grouping based on agglutinogen and agglutinin
+= Explain the significance of blood grouping in transfusion
+= State what the Rh factor is
+= Appreciate the importance of the Rh factor in pregnancy and blood transfusion
+L|5.3.4|Respiratory structures of animals|2|43
+- Respiratory structures of animals
+-- Characteristics of respiratory surfaces
+-- Body covering, external gills, internal gills, trachea, book lungs and lungs (identification only, no detailed structure)
+= State the need for respiratory structures in animals
+= Describe the characteristics of respiratory surfaces
+= State the respiratory structures of animals with examples
+= Describe how the complexity of respiratory structures has evolved
+= Appreciate the diversity of respiratory structures
+L|5.3.5|Human respiratory system|8|43-44
+- Gross structure of the human respiratory system
+- Mechanism of ventilation of the lungs
+- Gas exchange between blood and air (external respiration)
+- Gas exchange between blood and tissues (internal respiration)
+- Homeostatic control of breathing
+- Disorders of the human respiratory system
+-- Impacts of smoking
+-- Impacts of dust
+-- Occupational hazards of silica and asbestos particles
+-- Lung cancer
+-- Tuberculosis
+-- Asthma
+- Respiratory cycle, lung volumes and capacities
+- Human respiratory structure with models or diagrams, and effect of exercise on breathing and pulse rates [P]
+= Describe the gross structure of the human respiratory system
+= Relate the structure of each part to its function
+= Describe the mechanism of ventilation of the lungs
+= Explain gas exchange between blood and air, and blood and tissue
+= Describe the homeostatic control of breathing
+= Explain causes of major respiratory disorders and suggest preventive measures
+= Explain the respiratory cycle, lung capacity and lung volume
+= State changes in lung capacity and tidal volume during strenuous exercise
+= Measure the effects of exercise on respiratory rate and pulse rate
+C|5.4|Explore immunity
+L|5.4.1|Types of immunity|8|44-46
+- Immunity
+- Innate immunity
+-- External defences (barriers): skin, mucous membranes, secretions
+-- Internal defences: phagocytic cells, antimicrobial proteins, inflammatory response, natural killer cells
+- Adaptive immunity
+-- Humoral immune response
+-- Cell-mediated immune response
+- Antigens
+- Antibodies
+- Lymphocytes: T lymphocytes and B lymphocytes
+- Active and passive immunity
+- Allergies
+- Autoimmune diseases
+- Immunodeficiency diseases
+= Explain what immunity is
+= Name the two types of immunity
+= Define innate immunity
+= Discuss the external defences: skin, mucous membranes and secretions
+= Discuss phagocytes, antimicrobial proteins, inflammation and natural killer cells as internal defences
+= Define adaptive immunity
+= Name the two types of adaptive immune response
+= State what the humoral response is
+= State what the cell-mediated response is
+= Describe the role of T and B lymphocytes in providing immunity
+= Differentiate active and passive immunity with examples
+= Describe allergies
+= Differentiate autoimmune and immunodeficiency diseases
+= State possible causes of allergies, autoimmune and immunodeficiency diseases
+= State typical allergy symptoms
+= State rheumatoid arthritis, diabetes mellitus and multiple sclerosis as autoimmune diseases
+= Appreciate the importance of the immune system for survival
+C|5.5|Explore osmoregulation and excretion
+L|5.5.1|Metabolism and excretory products|4|46-47
+- Importance and need of osmoregulation and excretion
+- Excretory products
+- Relationship between metabolic substrates and excretory products
+- Nitrogenous excretory products
+- Relationship between nitrogenous end products and the living environment
+= State what osmoregulation is
+= State what excretion is
+= Relate the need for osmoregulation and excretion to animal survival
+= Describe the relationship between metabolic substrates and excretory products
+= Name the nitrogenous excretory products
+= Describe the relationship between nitrogenous products and living environment
+= Give examples of organisms producing each type of nitrogenous product
+L|5.5.2|Excretory structures of organisms|4|47
+- Excretory structures in animals (fine structure not required)
+-- Body surface
+-- Contractile vacuoles
+-- Flame cells
+-- Nephridia
+-- Malpighian tubules
+-- Green (antennal) glands
+-- Sweat glands
+-- Salt glands
+- Explaining the major excretory structures with diagrams and charts [P]
+= List the excretory structures of animals with examples
+= Identify and name excretory structures from diagrams or charts
+L|5.5.3|Human urinary system|9|47-49
+- Human urinary system
+-- Parts of the urinary system
+--- Kidney: location, blood supply, structure
+--- Ureters
+--- Urinary bladder
+--- Urethra
+-- Nephron as the structural and functional unit
+- Process of urine formation
+-- Ultrafiltration
+-- Selective reabsorption
+-- Secretion
+- Role of hormones in kidney function
+-- ADH
+-- Aldosterone
+- Other functions of the kidney as a homeostatic organ
+-- Osmoregulation
+-- Control of blood volume
+-- Blood pH regulation
+-- Secretion of erythropoietin and renin
+-- Maintenance of blood volume and blood pressure
+- Disorders of the urinary system
+-- Bladder and kidney stones
+-- Chronic kidney disease of unknown aetiology (CKDu)
+= List the parts of the human urinary system
+= State the main function of each part of the urinary system
+= Describe the location of the kidney and its blood supply
+= Describe the gross structure of the kidney
+= Explain the structure of a nephron with its blood capillaries
+= State the three steps of urine formation
+= Describe the process of urine formation
+= Construct a flow chart of the role of ADH and aldosterone in kidney function
+= State the role of the kidney as the main homeostatic organ
+= State bladder stones, kidney stones and CKDu as disorders of the urinary system
+= State the causes and prevention of bladder and kidney stones
+= Explain kidney failure, its causes and dialysis
+= Explain what CKDu is and discuss its hypothesised causes
+= Appreciate the importance of the wellbeing of the urinary system
+C|5.6|Investigate the structures and functions involved in coordination
+L|5.6.1|Systems involved in coordination|3|49
+- Need for coordination
+- Systems contributing to coordination
+-- Nervous system
+-- Endocrine system
+- Similarities and differences of nervous and endocrine coordination
+- Nervous organisation in Cnidaria, Platyhelminthes, Annelida, Arthropoda, Echinodermata and Chordata
+= Describe the need for coordination
+= Name the systems contributing to coordination
+= Compare the nervous and endocrine systems in coordination
+= Describe the types of nervous organisation among animal phyla
+L|5.6.2|Human nervous system|11|49-51
+- Organisation and main parts of the human nervous system
+- Central nervous system: brain, meninges, cerebral ventricles, cerebrospinal fluid
+- Major parts of the human brain
+-- Cerebrum
+--- Lobes of the cerebral hemisphere
+--- Functional areas of the cerebral cortex: sensory, association and motor areas
+-- Brainstem
+--- Medulla oblongata
+--- Pons Varolii
+--- Midbrain
+-- Cerebellum
+-- Thalamus
+-- Hypothalamus
+- Spinal cord
+- Peripheral nervous system
+-- Cranial nerves
+-- Spinal nerves
+- Autonomic nervous system
+-- Sympathetic and parasympathetic systems
+- Explaining the organisation of the human nervous system with diagrams and models [P]
+= Outline the organisation of the human nervous system
+= Describe the gross structure of the brain: embryonic origin, meninges, ventricles
+= State what cerebrospinal fluid is
+= Name and label the main parts of the brain
+= State the four lobes of the cerebral hemisphere
+= Name the three functional areas of the cerebrum and their importance
+= State the location and function of the hypothalamus and thalamus
+= Name the three parts of the brain stem
+= State the main functions of the brain stem
+= State the location and function of the cerebellum
+= Describe the structure, location and function of the spinal cord
+= Describe the peripheral nervous system
+= State the organisation of the autonomic nervous system
+= State sympathetic and parasympathetic differences in organisation, antagonistic effects and transmitters
+= Appreciate the contribution of the brain to healthy functioning and life
+L|5.6.3|Nerve impulses|7|51
+- Transmission of nerve impulses
+-- Resting potential
+-- Ion exchange
+-- Action potential
+- Synapses
+-- Neurotransmitters: acetylcholine, amino acids, biogenic amines, neuropeptides, gases
+- Reflex arc
+= State resting potential, action potential, polarisation, depolarisation, hyperpolarisation, repolarisation
+= Describe how the resting potential arises and an impulse travels along an axon
+= State what a synapse is
+= State the constituents of a synapse
+= Describe transmission of impulses across synapses
+= State what a reflex arc is
+= Outline a labelled reflex arc
+= Name the types of neurotransmitters
+L|5.6.4|Disorders of the nervous system|2|52
+- Common disorders of the nervous system
+-- Schizophrenia
+-- Depression
+-- Alzheimer's disease
+-- Parkinson's disease
+= State the reasons behind common disorders of the nervous system
+L|5.6.5|Human sensory structures|4|52-53
+- Human sensory receptors
+-- Basic characteristics of sensory receptors
+-- Types
+--- Chemoreceptors: taste and olfactory receptors
+--- Thermoreceptors: Krause end bulbs (cold), Ruffini corpuscles (warmth), free nerve endings
+--- Photoreceptors: rods and cones
+--- Mechanoreceptors: touch (Meissner corpuscles, Merkel discs, free nerve endings), pressure (Pacinian corpuscles), vibration (most touch receptors) and pain (special nerve endings)
+- Describing human sensory structures with diagrams, models and charts [P]
+= Describe what a sensory receptor is
+= State the basic characteristics of sensory receptors
+= List receptor types by stimulus: chemo, thermo, photo, mechano and pain receptors
+= State the location and major role of the receptor types
+= Appreciate the role of sensory structures in human survival
+L|5.6.6|Eye and ear|8|53
+- Basic structure and functions of the human eye
+- Basic structure and functions of the human ear
+- Describing the eye and ear with diagrams, models and charts [P]
+= Name the main components of the eye
+= Describe the structure and functioning of the eye
+= State what binocular and monocular vision are
+= State the advantages of binocular over monocular vision
+= Describe the structure and functions of the ear
+= Describe how hearing takes place through the ear
+= Appreciate the importance of the eye and ear for survival
+L|5.6.7|Human skin|3|54
+- Basic layers of the skin: epidermis and dermis
+- Hairs
+- Glands
+- Receptors
+- Functions of the skin
+= Name the major components and layers of the skin
+= Relate the structure and function of the skin
+= State the functions of the skin
+C|5.7|Explore endocrine regulation and homeostasis
+L|5.7.1|Human endocrine system|7|54
+- Human endocrine system
+- Endocrine glands, locations and functions: hypothalamus, pituitary, thyroid, parathyroid, thymus, adrenals, islets of Langerhans, pineal, gonads
+- Feedback mechanisms of the endocrine system
+-- Negative
+-- Positive
+- Diabetes (type 1 and 2)
+- Hyperthyroidism and hypothyroidism
+= State what an endocrine gland and a hormone are
+= State the locations and functions of the endocrine glands
+= State feedback mechanisms (positive: oxytocin in parturition and lactation; negative: blood glucose)
+= State causes and control of diabetes, hyperthyroidism and hypothyroidism
+= Appreciate the role of the endocrine system in coordination and homeostasis
+L|5.7.2|Homeostasis|6|55
+- Homeostasis
+-- Internal and external environment
+-- Feedback mechanism
+- Homeostasis in humans
+-- Regulation of body temperature
+-- Regulation of blood glucose
+-- Osmoregulation
+- Role of the liver in homeostasis
+= Describe homeostasis in terms of the internal and external environment
+= Construct a flow chart of a feedback mechanism that maintains homeostasis
+= Describe regulation of body temperature
+= Describe regulation of blood glucose
+= Describe blood osmoregulation
+= List the functions of the liver in homeostasis
+= Appreciate the importance of homeostasis for human life
+C|5.8|Inquire into reproduction in animals
+L|5.8.1|Types of reproduction in animals|5|55-56
+- Types of reproduction: asexual and sexual
+- Asexual reproduction
+-- Fission
+--- Binary fission
+--- Multiple fission
+-- Budding
+-- Fragmentation
+-- Spore formation (sporulation)
+- Sexual reproduction
+-- Gamete formation
+-- Bisexuality and unisexuality
+-- Fertilisation
+--- External and internal
+- Parthenogenesis
+= Describe reproduction and the types of asexual reproduction with examples
+= State sexual reproduction, bisexuality, unisexuality, parthenogenesis, gametogenesis and fertilisation
+= Compare sexual and asexual reproduction
+= Accept that reproduction ensures the survival of species
+L|5.8.2|Male reproductive system|10|56-57
+- Structure and function of the male reproductive system
+-- Scrotal sac
+-- Testis (with microscopic anatomy)
+--- Seminiferous tubules
+--- Leydig cells
+--- Sertoli cells
+-- Epididymis
+-- Vas deferens
+-- Ejaculatory duct
+-- Urethra and penis
+- Structure and function of sperm
+- Main steps of spermatogenesis
+- Accessory glands: seminal vesicles, prostate and Cowper's glands
+- Semen
+- Hormonal regulation of spermatogenesis and of the male reproductive system
+-- GnRH
+-- FSH
+-- LH
+-- Inhibin
+-- Testosterone
+- Identifying the main parts of the male reproductive system with models or diagrams [P]
+= State the main structures of the male reproductive system and their functions
+= Describe the microscopic structure of a seminiferous tubule from a section and its parts
+= Describe the major steps of spermatogenesis
+= State the structure and function of each part of a sperm
+= State the composition of semen
+= State the importance of the three accessory glands
+= Describe the hormonal regulation of spermatogenesis with a flow chart
+= Identify the main parts of the male system using models or diagrams
+L|5.8.3|Female reproductive system|10|57-58
+- Structure and function of the female reproductive system
+- Ovaries (including microscopic structure)
+- Germinal epithelium
+- Follicles
+-- Primary
+-- Graafian
+- Corpus luteum
+- Corpus albicans
+- Oogenesis, ovulation and their hormonal regulation
+- Structure and function of an ovum
+- Fallopian tubes (oviducts)
+- Uterus
+- Vagina
+- Menstrual cycle and its hormonal regulation (FSH, GnRH, LH, progesterone, oestrogen)
+- Menopause
+- Identifying the main parts of the female reproductive system with models or diagrams [P]
+= State the structures and functions of the female reproductive system with models or diagrams
+= Describe the steps of oogenesis and its hormonal regulation
+= Describe the structures of the human ovary
+= Describe the structure and functions of the parts of the ovum
+= Describe the menstrual cycle
+= Illustrate hormonal regulation and ovarian and endometrial changes in the cycle with graphs
+= State what menopause is
+= Identify the main parts of the female system using models or diagrams
+= Appreciate the complexity of the human reproductive systems
+L|5.8.4|Fertilisation to birth|5|58-59
+- Fertilisation
+- Cleavage
+- Implantation
+- Fetal membranes, placenta and umbilical cord
+- Pregnancy and its duration
+- Major fetal changes in each trimester
+- Mother's immune tolerance to the embryo
+- Parturition
+- Positive feedback in parturition
+- Lactation
+-- Hormonal and nervous regulation of lactation
+-- Composition of breast milk
+-- Significance of breast feeding
+= State what fertilisation is
+= State the developmental stages of a zygote
+= State what implantation is
+= State the types of fetal membranes and their functions
+= Describe the structures of the placenta and umbilical cord
+= State what pregnancy is and its duration
+= List the major fetal changes in each trimester
+= Relate the mother's immune tolerance to the embryo
+= Describe parturition and the role of positive feedback
+= State what lactation is
+= Describe the hormonal and nervous regulation of lactation
+= State the composition of human milk
+= State the significance of breast feeding
+= Appreciate the importance and complexity of fertilisation and pregnancy
+= Appreciate the importance of breast feeding
+L|5.8.5|Reproductive health|5|59-60
+- Early signs of pregnancy
+- Pregnancy tests
+- Birth control methods
+-- Female
+-- Male
+- Abortion
+- Sexually transmitted infections
+-- Gonorrhoea
+-- Syphilis
+-- Genital herpes
+-- HIV/AIDS
+- Infertility
+- Modern reproductive technology
+-- Hormone therapy
+-- Surgery
+- Assisted reproductive technologies
+-- In vitro fertilisation
+-- Intracytoplasmic sperm injection
+= State the early signs of pregnancy
+= State the basis of pregnancy tests (hCG in urine and blood)
+= State the importance of female and male birth control methods
+= List birth control methods and the effects of contraceptives on normal physiology
+= State what abortion is
+= State the harmful effects of illegal abortion
+= Tabulate the sexually transmitted infections with symptoms and pathogens
+= Discuss how to avoid sexually transmitted infections
+= State what infertility is
+= State hormone therapy and surgery as the two types of modern reproductive technology
+= Describe in vitro fertilisation and intracytoplasmic sperm injection
+= Appreciate the significance of these technologies in resolving infertility
+C|5.9|Inquire into supporting systems and movement in animals
+L|5.9.1|Skeletal systems and movement|6|60-61
+- Main types of animal skeletons and their organisation
+-- Hydrostatic skeleton
+--- Gastrovascular cavity
+--- Pseudocoelom
+--- Interstitial fluid
+--- Coelom
+-- Exoskeleton
+--- Chitinous exoskeleton
+--- Calcium carbonate exoskeleton
+--- Bony plates
+-- Endoskeleton
+--- Plates of calcium carbonate
+--- Bones
+--- Cartilage
+- Common functions of the skeleton: support, movement, protection
+- Functions of the human skeletal system
+-- Support
+-- Protection
+-- Movement
+-- Storage and release of calcium
+-- Storage and release of phosphates
+-- Production of blood cells
+= List the main types of animal skeleton
+= Describe the organisation of the hydrostatic skeleton
+= Name types of hydrostatic skeleton using phyla or classes as examples
+= State the organisation of different exoskeletons with examples
+= State the organisation of different endoskeletons with examples
+= State the common functions of the skeletal system
+= State the functions of the human skeletal system
+= Describe how animals move through water and air
+= Appreciate the skeletal system for survival in the environment
+L|5.9.2|Human axial skeleton|6|61-62
+- Organisation of the human skeletal system
+- Axial skeleton
+-- Skull
+-- Cranium
+-- Vertebral column
+--- Four curvatures and main regions
+--- Types and number of vertebrae
+--- Intervertebral discs
+-- Ribs
+-- Sternum
+- Describing the structure and functions of the skull and vertebral column [P]
+= Name the two main parts of the human skeleton
+= Describe the organisation of the human skeleton
+= Name the bones of the skull
+= List the main parts of the axial skeleton
+= Describe the significant parts and functions of the skull
+= Explain the curvatures of the vertebral column and their importance
+= Describe the structure of a typical vertebra
+= Name the types of vertebrae with their numbers
+= State the special features of each type of vertebra in relation to function
+= State the structure and importance of the ribs and sternum
+= State how the axial skeleton helps maintain upright posture
+L|5.9.3|Human appendicular skeleton|6|62-63
+- Appendicular skeleton
+-- General structure and functions
+-- Upper limb in relation to a wide range of movement
+-- Lower limb in relation to strength, erect posture, weight bearing and walking
+-- Arches of the foot
+-- Disorders and abnormalities
+--- Osteoarthritis
+--- Osteoporosis
+--- Slipped disc
+- Describing the appendicular skeleton with specimens, models or diagrams [P]
+= Describe the organisation of the appendicular skeleton
+= Name the main bones of the upper limb (carpals and metacarpals not named)
+= Describe how the upper limb is adapted for grasping, manipulating and lifting
+= Name the main bones of the lower limb (tarsals and metatarsals not named)
+= Describe how the lower limb is adapted for posture, weight bearing and walking
+= Describe the arches of the foot and their functions
+= Describe osteoporosis, osteoarthritis and slipped disc
+= List the components of the appendicular skeleton and their functions
+= Identify the importance of correct posture for the skeletal system
+= Identify the bones of the appendicular skeleton from specimens, models or diagrams
+L|5.9.4|Joints and muscle movement|4|63
+- Main types of joints
+-- Ball and socket
+-- Hinge
+-- Pivot
+- Features of muscle tissue
+- Structure of the sarcomere and basic mechanism of skeletal muscle movement
+- Basic concept of the sliding filament theory
+= Name the main types of joints and list their functions and importance
+= State the features of muscle tissue
+= Describe the sarcomere and the basic mechanism of skeletal muscle movement
+= Describe the basic concepts of the sliding filament theory
+= Appreciate the way muscles perform their functions
+
+U|6|Genetics|25
+C|6.1|Explore the basic principles of genetics for applications
+L|6.1.1|Mendel's experiments|9|64-65
+- Mendelian heredity (Mendelism)
+- Mendel's experiments
+-- Monohybrids
+-- Monohybrid test crosses
+-- Mendel's first law
+-- Dihybrids
+-- Dihybrid test crosses
+-- Mendel's second law
+-- Multiple factor crosses
+-- Success of Mendel's experiments
+= Explain the terms F1 and F2 generations, contrasting characters, gene, allele, genotype, phenotype, characters, dominant characters, pure breeding, pure lines, homozygous, heterozygous, monohybrid cross, dihybrid and test cross
+= Describe and analyse F2 phenotype ratios of the monohybrid cross
+= State Mendel's first law
+= Describe and analyse F2 phenotype ratios of the dihybrid cross
+= State Mendel's second law
+= Describe the reasons for the success of Mendel's experiments
+= State the reasons for choosing Pisum sativum
+= Predict ratios of genotypes and phenotypes of multiple factor crosses
+= Describe and analyse F2 phenotype ratios of the monohybrid test cross
+= Describe and analyse F2 phenotype ratios of the dihybrid test cross
+= Appreciate that inheritance patterns can be predicted with mathematical ratios
+L|6.1.2|Mendelian characters in humans|4|65
+- Common human Mendelian characteristics
+- Pedigree charts
+= State common human Mendelian characters: attached or detached earlobes, cheek dimples, widow's peak, straight or bent thumb, tongue rolling
+= Analyse and predict Mendelian inheritance in families using pedigree charts
+= Appreciate the use of pedigree charts in predicting inheritance
+L|6.1.3|Non-Mendelian inheritance|4|65-67
+- Non-Mendelian inheritance
+-- Incomplete dominance
+-- Codominance
+-- Polyallelism
+-- Gene interaction
+-- Epistasis (dominant and recessive)
+-- Pleiotropy
+-- Polygenic inheritance
+-- Gene linkage
+- Human sex determination
+- Human sex-linked characteristics
+- Concept of epigenetics
+= State the patterns of non-Mendelian inheritance, human sex determination and sex-linked inheritance
+= Describe and analyse F2 ratios of incomplete dominance using flower colour of Mirabilis
+= Describe and analyse F2 ratios of codominance using the AB blood group
+= Describe and analyse F2 ratios of polyallelism using the A, B, O blood groups
+= Describe and analyse F2 ratios of dominant epistasis (fowl plumage colour) and recessive epistasis (Lathyrus flower colour)
+= Describe and analyse F2 ratios of polygenic inheritance using human height, IQ or skin colour
+= Describe and analyse F2 ratios of gene linkage using eye colour and wing type of Drosophila
+= Explain human sex determination
+= State haemophilia and colour blindness as human sex-linked characters
+= Describe and analyse human sex-linked inheritance
+= Define pleiotropy as one gene having multiple effects (cystic fibrosis, sickle cell disease)
+= Outline epigenetics as inheritance not involving the nucleotide sequence (identical twins and schizophrenia)
+= Appreciate how non-Mendelian inheritance contributes to variation in populations
+L|6.1.4|Population genetics|4|67
+- Population genetics
+-- Hardy–Weinberg equilibrium
+= Explain Hardy–Weinberg equilibrium
+= State the conditions for Hardy–Weinberg equilibrium
+= Explain how changes in gene frequency lead to evolution
+L|6.1.5|Plant and animal breeding|4|68
+- Plant and animal breeding
+-- Artificial selection
+-- Inbreeding and outbreeding
+-- Hybrids
+-- Interspecific breeding
+- Genetic principles of breeding techniques
+-- Polyploidy
+-- Mutagenesis
+-- Genetic modification
+= Describe the importance of plant and animal breeding with examples
+= Describe some breeding techniques in plants and animals
+= Describe the genetic principles of breeding techniques
+= Compare advantages and disadvantages of natural and artificial breeding
+= Appreciate breeding techniques for obtaining improved varieties
+
+U|7|Molecular biology and recombinant DNA technology|40
+C|7.1|Investigate the molecular basis of genetic material
+L|7.1.1|Genetic material: structure and replication|6|69-70
+- Structure of DNA and RNA
+- Architecture of chromosomes
+-- Prokaryotic
+-- Eukaryotic
+- Basic characteristics of DNA replication
+-- Unwinding of the double helix
+-- Nucleotide polymerisation
+-- Role of RNA primers
+-- Leading and lagging strands
+-- Sealing the gaps
+-- Role of enzymes: DNA helicase, primase, DNA polymerases, DNA ligase
+- Prokaryotic DNA replication
+-- Topoisomerase
+-- Single strand binding protein
+- Overview of DNA repair
+-- Nucleotide excision repair: nuclease, DNA polymerase, DNA ligase
+= Recall the basic structure of DNA and RNA
+= Describe the properties of DNA
+= Describe the architecture of chromosomes
+= Distinguish prokaryotic and eukaryotic chromosomes
+= Explain the importance of DNA replication
+= Name the replication enzymes and state their importance
+= State that very few errors occur in DNA replication
+= Describe the basic characteristics of DNA replication
+= Distinguish eukaryotic and prokaryotic DNA replication
+= Describe DNA repair and state its significance
+= Explain the characteristics of DNA as the hereditary molecule of the cell
+L|7.1.2|Genes and how they work|9|70
+- Nature of genes: prokaryotic and eukaryotic
+- Chromosomal theory
+-- The genetic code and codons
+-- Exons, introns and other non-coding regions
+- Overview of gene expression
+-- Role of DNA, RNA and enzymes in protein synthesis
+-- One gene, one polypeptide hypothesis
+-- Mechanism of protein synthesis
+-- Polyribosomes
+- Fate of proteins (trafficking and degradation)
+= Describe prokaryotic and eukaryotic genomes and their differences
+= Relate genes to chromosomes
+= Describe the characteristics of the genetic code
+= Describe exons and introns
+= State the role of DNA, RNA and enzymes in protein synthesis
+= Name transcription and translation as the major steps
+= State the one gene, one polypeptide hypothesis
+= List the major steps of transcription and translation
+= Appreciate the value of chromosomal theory
+= Appreciate the importance of molecular biology in life
+= Appreciate trafficking and degradation of proteins in the cell
+L|7.1.3|Molecular basis of mutations|6|70-71
+- Mutation and mutagens
+- Types of mutations
+-- Gene mutations
+-- Chromosomal mutations
+- Human genetic disorders caused by mutations
+-- Down syndrome
+-- Turner syndrome
+-- Klinefelter syndrome
+-- Colour blindness
+-- Sickle cell anaemia
+- Genetic counselling for genetic disorders
+- Role of mutations in evolution
+= Define mutation
+= State mutagens as the causes of mutations
+= State the types of mutations with examples
+= Describe the chromosomal conditions of Down syndrome, Turner syndrome, colour blindness and sickle cell anaemia
+= State the significance of genetic counselling
+= Explain the significance of mutation in evolution
+= Appreciate the contribution of mutation to evolution
+C|7.2|Get updated on gene technology
+L|7.2.1|Tools and techniques of gene technology|8|71-72
+- DNA manipulation and in vitro experiments
+-- Principles of DNA isolation
+-- Enzymes acting on DNA (nucleases, ligases, polymerases)
+-- Agarose gel electrophoresis
+-- DNA probes and hybridisation
+- Recombinant DNA technology and gene cloning
+-- Vectors (bacterial plasmids, phage, yeast artificial chromosomes)
+-- DNA libraries
+-- Use of reverse transcriptase
+-- Use of marker genes
+- DNA delivery methods (transformation, transduction, Agrobacterium, gene guns)
+= Discuss the major steps of DNA isolation
+= Describe the role of enzymes used in gene technology
+= State the principle of agarose gel electrophoresis
+= Describe the principle of nucleic acid hybridisation
+= State the use of probes
+= State what recombinant DNA technology is
+= Name the types of vectors used
+= Discuss the use of bacterial plasmids, bacteriophage and yeast as vectors
+= Outline the major steps of gene (DNA fragment) cloning
+= Discuss the significance of marker genes and DNA libraries
+= State the function of reverse transcriptase
+= Describe gene transfer by transformation, transduction, Agrobacterium and gene guns
+= Appreciate the complexity of recombinant DNA technology
+L|7.2.2|DNA analysis|7|72
+- Techniques of DNA analysis (methods of restriction mapping and sequencing not expected)
+-- Restriction maps
+-- DNA sequencing
+-- DNA fingerprints
+-- PCR
+= State what restriction maps, DNA sequencing, DNA fingerprints and PCR are
+= Outline the significance of restriction maps, sequencing, fingerprinting and PCR
+= Appreciate PCR as an accelerated process of DNA analysis
+L|7.2.3|Applications of gene technology|4|72-73
+- Genetically modified organisms and their uses
+-- Agriculture
+-- Medicine
+-- Industry
+- Health, environmental and socio-economic concerns about GM organisms
+- Cartagena protocol and national biosafety framework
+= State what a genetically modified organism is
+= Give examples of GM organisms in medicine, agriculture and industry
+= Find out health, environmental and socio-economic concerns about GM organisms
+= Explain the Cartagena protocol and national biosafety framework
+= Appreciate international protocols and biosafety frameworks for human safety
+= Appreciate gene technology as a field of excitement and controversy
+= Appreciate the applications of gene technology in different fields
+
+U|8|Environmental biology|40
+C|8.1|Analyse relationships between organisms and their environment
+L|8.1.1|Components of an ecosystem|2|74
+- Introduction to environmental biology
+-- Importance
+-- Levels of organisation of the environment
+-- Abiotic and biotic components
+= State what environmental biology is
+= Describe the importance of learning environmental biology
+= Define the levels of organisation of the environment
+= List the major biotic and abiotic components
+= Appreciate the organisational levels of the environment
+L|8.1.2|Processes of an ecosystem|3|74
+- Structure and function of ecosystems
+-- Niche and habitat
+-- Biotic interactions: food webs and food chains
+-- Material and energy flow: energy pyramids
+= Describe niche and habitat
+= Identify relationships among abiotic and biotic components
+= Construct food chains and food webs for an ecosystem
+= Explain the loss of energy along a food chain
+= Draw a flow chart of material and energy flow
+= Describe the types of pyramids
+= Appreciate the interaction of biotic and abiotic systems
+C|8.2|Explore the biotic diversity of global and local environments
+L|8.2.1|Main biomes of the world|6|75
+- Biomes
+-- Main terrestrial biomes: tropical forest, savanna, desert, chaparral, temperate grassland, temperate broadleaf forest, northern coniferous forest, tundra
+--- Distribution
+--- Characteristics
+= Define biome
+= List the major terrestrial biomes
+= Show their distribution on a world map
+= Distinguish biomes by temperature, precipitation, plants, animals and human impact
+= Appreciate the diversity of biomes
+L|8.2.2|Ecosystems of Sri Lanka|12|75-76
+- Major ecosystems of Sri Lanka
+- Terrestrial
+-- Forests
+--- Lowland rain forests
+--- Dry monsoon forests
+--- Montane forests
+--- Thorn forests
+-- Grasslands
+--- Savanna
+--- Patana
+- Inland wetland ecosystems
+-- Rivers and streams
+-- Reservoirs
+-- Marshes and swamps
+-- Villus
+- Coastal ecosystems
+-- Lagoons and estuaries
+-- Mangroves
+-- Coral reefs
+-- Sea shore
+-- Sand dunes
+-- Seagrass beds
+-- Salt marshes
+= State the types of ecosystems in Sri Lanka
+= List the features of ecosystems in Sri Lanka
+= Show the major ecosystems on a map of Sri Lanka
+= State the dominant species of the ecosystems
+= Give a brief account of an ecosystem after a field visit
+= Appreciate the diversity of ecosystems in Sri Lanka
+C|8.3|Explore biodiversity as a component of the environment
+L|8.3.1|Biodiversity and threats from human action|7|76-77
+- Biodiversity
+-- Values of biodiversity: commercial and non-commercial goods, environmental, recreational, ethical, services
+-- Threats to biodiversity and species extinction
+--- Mechanisms of loss: habitat loss and fragmentation, overexploitation, pollution, invasive alien species, climate change
+--- Categories of threatened organisms: vulnerable, endangered, critically endangered, extinct in the wild (plant and animal example each)
+- Biodiversity hotspots
+- Categories with Sri Lankan examples
+-- Endemic species
+-- Indigenous species
+-- Exotic species
+-- Migratory species
+-- Relict species
+-- Flagship species
+-- Keystone species
+-- Invasive species
+= Define biodiversity, ecosystem diversity, species diversity and genetic diversity
+= Describe the values of biodiversity
+= State the five main ways biodiversity is lost, with Sri Lankan examples
+= Explain extinction as a natural process greatly accelerated by human activity
+= Define threatened species according to the Red Data Book
+= Define biodiversity hotspots
+= Explain the species categories with Sri Lankan examples
+= Appreciate Sri Lanka's biodiversity and the need to protect it
+C|8.4|Explore global environmental issues
+L|8.4.1|Global environmental problems|5|77
+- Causes and impacts of global environmental problems
+-- Global warming and climate change
+-- Depletion of the ozone layer
+-- Desertification
+-- Acid rain
+= List the major global environmental issues
+= State what warming, climate change, ozone depletion, desertification and acid rain are
+= Describe the factors contributing to these problems
+= Describe the impacts of these problems
+= Accept the need to minimise human impact on them
+C|8.5|Explore methods of biodiversity and environmental conservation
+L|8.5.1|Conservation at national and global levels|5|78
+- In situ and ex situ conservation, with examples
+- Outcomes of international agreements
+-- CITES
+-- Convention on Biological Diversity (CBD)
+-- Ramsar convention
+-- MARPOL convention
+-- Montreal protocol
+-- Kyoto protocol
+-- Basel convention
+- Key national legislation
+-- Fauna and Flora Protection Ordinance
+-- National Environment Act
+= Describe in situ and ex situ conservation with examples
+= Show understanding of global agreements, national legislation and their administration
+= Accept the importance of international agreements and national laws for conservation
+
+U|9|Microbiology|50
+C|9.1|Investigate the diversity and handling of microorganisms
+L|9.1.1|Diversity and nature of microorganisms|10|79
+- Nature of microorganisms
+-- Microscopic size and units of measurement
+-- Ubiquity
+-- High growth rate
+-- Morphological, nutritional and physiological diversity
+- Types of microorganisms
+-- Bacteria, archaea and cyanobacteria
+-- Unicellular Protista
+-- Fungi
+-- Other agents: mollicutes (mycoplasmas, phytoplasmas), viruses, viroids, prions
+- Viruses, viroids and prions as disease agents
+= State the nature of microorganisms
+= State the types of microorganisms
+= Describe the diversity of bacteria, cyanobacteria, unicellular protists, fungi and mollicutes
+= Describe the features of viruses
+= State the types of viruses
+= State the five steps of the lytic cycle of a bacteriophage
+= Describe viruses, viroids and prions as disease agents
+= Appreciate the diversity of the microbial world
+L|9.1.2|Basic microbiology techniques|6|80
+- Methods of sterilisation
+-- Physical: moist heat, dry heat, membrane filters, UV radiation
+-- Chemical: disinfectants
+- Preparing culture media (NA and PDA) and inoculating with toddy, yoghurt or root nodule [P]
+- Simple staining of bacteria from toddy or yoghurt [P]
+- Sterilising water, culture media, glassware, heat-labile substances and inoculating needles [P]
+- Using alcohol and other disinfectants to control microbes [P]
+= Develop skills in preparing media, sterilising and simple staining
+= Enjoy learning about microorganisms and their everyday applications
+C|9.2|Investigate microorganisms as human pathogens
+L|9.2.1|Infectious diseases|5|80-82
+- Microorganisms and diseases
+- Nature, distribution and functions of the normal human microbiota
+- Terms of infectious disease
+-- Pathogen
+-- Pathogenicity
+-- Host
+-- Parasite
+- Relationship between host and parasite or pathogen
+-- Characteristics of pathogens
+-- Virulence and virulence factors
+--- Invasiveness: role of enzymes (phospholipase, lecithinase, hyaluronidase)
+--- Toxigenicity: endotoxins (Salmonella typhi); exotoxins (cytotoxin of Corynebacterium diphtheriae, enterotoxin of Vibrio cholerae, neurotoxin of Clostridium tetani)
+-- Portals of entry: respiratory, genito-urinary and gastrointestinal tracts, skin wounds
+- Diseases by organ system (causal agents only)
+-- Skin: chickenpox, rubella, measles
+-- Eye: conjunctivitis (bacterial or viral)
+-- Nervous system: bacterial meningitis, tetanus, rabies
+-- Cardiovascular system: rheumatic fever
+-- Respiratory system: tuberculosis, pneumonia, influenza
+-- Digestive system: hepatitis, food poisoning, cholera, typhoid
+-- Urinary system: leptospirosis
+-- Reproductive system: gonorrhoea, genital herpes
+-- Immune system: AIDS
+= Describe the normal microbiota of the human body
+= Describe the terms of infectious disease
+= State the important characteristics of pathogens
+= Describe the importance of virulence factors
+= Relate virulence to invasiveness and toxigenicity
+= Differentiate endotoxins and exotoxins
+= State examples of organisms producing endotoxins and exotoxins
+= State the portals of entry of pathogens
+= Recognise the nature of pathogens that cause infectious disease
+= State the major infectious diseases of each organ system with causal agents
+= Describe prevention of infectious diseases of each organ system
+= Understand the role of microorganisms in disease
+L|9.2.2|Controlling microbial populations|3|82-83
+- Methods of controlling microbial diseases
+-- Disinfectants
+-- Antiseptics
+-- Immunisation
+--- Vaccines
+- Curative methods
+-- Chemotherapeutics
+-- Antibiotics
+= Describe the role of disinfectants and antiseptics
+= State the differences between disinfectants and antiseptics
+= State the role of antibiotics
+= State the types of vaccines
+= Appreciate hygienic practices in controlling infectious disease
+= Appreciate artificial immunisation in controlling infectious disease
+C|9.3|Investigate microorganisms in industry, agriculture, environment and soil
+L|9.3.1|Uses of microorganisms|6|83-84
+- Use of microorganisms in industry, agriculture and environment
+-- Metabolic principles of microbial product formation
+-- Advantages of microbial over chemical processes
+-- Industry: single cell protein, alcohol and beverages, vinegar, dairy products, organic acids, metal extraction, vitamins, vaccines, enzymes, antibiotics, human insulin and growth hormone, retting, biogas, biofuel, bakery products
+-- Environment: bioremediation, waste treatment
+-- Agriculture: biofertilisers (mycorrhiza, phosphate solubilisation, nitrogen fixation, plant growth substances), biopesticides, composting
+= Explain the advantages of microbes in commercial production
+= Describe the metabolic principles used in production
+= State the industrial applications of microorganisms
+= Distinguish industries based on microbes, microbial products and processes
+= State the applications in environmental management
+= State the applications in agriculture
+= Appreciate microbial processes over chemical processes in industry
+L|9.3.2|Soil microorganisms|6|84
+- Nature, distribution and roles of soil microbes
+-- Types of soil microbes
+-- Distribution by depth
+-- Roles of soil microbes
+- Microorganisms in mineral cycles: mineralisation, carbon cycle, nitrogen cycle
+- Soil microbes relevant to plant growth
+- Interactions of soil microorganisms with roots
+-- Rhizosphere
+-- Mycorrhizal association
+= Describe how soil chemistry and physics support microbial growth
+= Describe the nature, distribution and roles of soil microbes
+= Describe microorganisms as decomposers recycling minerals
+= Elaborate their role in the nitrogen and carbon cycles and mineralisation
+= Describe interactions relevant to plant growth
+= Describe their role in improving soil quality
+= Appreciate the decomposing role of microorganisms
+C|9.4|Use microbiology to maintain water quality and manage solid waste
+L|9.4.1|Water supply and waste water|6|84-85
+- Microbiology of domestic water and waste water
+-- Contamination of drinking water
+-- Water-borne diseases
+-- Microbes as indicators
+-- Water treatment process
+- Domestic and industrial waste water
+-- Adverse effects of discharging waste water into natural water
+-- Principles and steps of industrial waste water treatment
+= Describe the contamination routes of drinking water
+= State the importance of coliforms as indicators of faecal contamination
+= List water-borne diseases
+= State the steps of treatment in an urban water treatment plant
+= Explain the effects of discharging waste water into natural water
+= Appreciate waste water treatment in preventing pollution
+L|9.4.2|Recycling solid waste|2|85
+- Nature of solid wastes
+- Environmental and hygienic importance of recycling
+- Environmental problems of solid waste
+- Methods of minimising these problems
+= Describe the nature of solid wastes
+= Describe the environmental and hygienic importance of recycling
+= Describe techniques for managing solid waste
+= Appreciate the value of solid waste management
+C|9.5|Explore the impact of microbes on food deterioration
+L|9.5.1|Food spoilage and food-borne disease|6|85-86
+- Microorganisms and food
+- Food spoilage: nutrients and water help microbial growth
+- Physical, chemical and biological changes in spoilage
+- External factors: temperature, oxygen, humidity
+- Internal factors: pH, moisture, nutrients, biological structure of food
+- Bacterial food-borne diseases
+-- Food-borne infections: typhoid (Salmonella typhi), dysentery (Shigella), cholera (Vibrio cholerae)
+-- Food intoxication: Staphylococcus aureus, Clostridium botulinum
+- Fungal aflatoxin (Aspergillus flavus)
+= State why food is easily spoiled by microorganisms
+= Describe physical and chemical changes in spoilage
+= Explain the effect of external and internal factors on spoilage
+= State the food-borne pathogens of humans
+= Describe the effects of spoiled food on health
+= Appreciate the influence of microorganisms on food security
+
+U|10|Applied biology|25
+C|10.1|Use biological concepts to improve living standards
+L|10.1.1|Ornamental fish culture|5|87
+- Aquaculture
+-- Need for aquaculture
+-- Characteristics of species that can be cultured
+-- Ornamental fish culture
+--- Species used
+--- Maintaining an aquarium
+--- Common diseases
+--- Environmental impact
+= Identify the importance of aquaculture
+= State the characteristics of culturable species
+= List the species used in ornamental fish culture
+= Explain how to maintain an aquarium
+= List common diseases of ornamental fish
+= Describe the environmental impact of ornamental fish culture
+= Appreciate the diversity of ornamental fish and take interest in keeping an aquarium
+L|10.1.2|Horticultural practices|5|87
+- Horticultural practices
+-- Nursery management: definition and issues
+-- Protected agriculture: greenhouses and poly tunnels (bell pepper, carnation, strawberry)
+-- Tissue culture: principle and importance
+-- Floriculture: grafting and propagation, cut flowers (Anthurium, orchids), ornamental plants (rose, Begonia)
+= Explain and discuss issues in nursery management
+= Describe the methods and rationale of protected agriculture
+= State greenhouse and poly tunnel crops of Sri Lanka
+= Explain the principles and importance of tissue culture
+= Explain grafting and propagation in floriculture
+= State floricultural practices in Sri Lanka with examples
+= Appreciate horticultural practices in agriculture
+L|10.1.3|Vector-borne diseases|5|88
+- Dengue and filaria
+-- Methods of transmission
+--- Characteristics of vectors and causal agents
+--- Breeding sites
+-- Symptoms
+-- Control measures
+= Describe the transmission of filaria and dengue
+= State the symptoms of infection
+= Describe vector control measures and discuss the issues
+= Appreciate a clean environment in preventing vector-borne infection
+L|10.1.4|Food preservation and postharvest loss|5|88
+- Food preservation
+-- Importance
+-- Principles
+- Postharvest loss
+-- Causes
+-- Minimising loss during harvesting, transport, storage and domestic processing
+= Explain the importance of food preservation
+= State the basis of the three principles of preservation
+= State preservation methods with examples: drying, salting, sugar, pasteurisation, smoking, chemicals, radiation, temperature
+= State the causes of postharvest loss
+= Describe how to minimise postharvest loss
+= Appreciate the importance of preservation methods
+L|10.1.5|Emerging technologies in biology|5|89
+- Applications of modern technology in biology
+-- Nanobiology
+-- Stem cell therapy
+-- Human genome project and genomes of other organisms
+= State what nanotechnology is
+= State applications of nanotechnology in biology
+= State what stem cells are and list their sources
+= State medical applications of stem cells and discuss the issues
+= Elaborate the outcomes and applications of the human genome project
+= Appreciate stem cell therapy for untreatable disorders

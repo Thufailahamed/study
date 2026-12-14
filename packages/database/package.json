@@ -1,0 +1,1 @@
+{"name":"@study/database","private":true,"type":"module","exports":"./index.ts","dependencies":{"drizzle-orm":"^0.45"}}

@@ -1,0 +1,4859 @@
+{
+ "subject": {
+  "id": "CM1",
+  "title": "Combined Mathematics I (Pure)",
+  "examination": "G.C.E. Advanced Level",
+  "country": "LK"
+ },
+ "syllabus": {
+  "id": "al-nie-2017",
+  "publisher": "National Institute of Education",
+  "effectiveFrom": 2017,
+  "url": "https://nie.lk/pdffiles/tg/eALSyl%20ComMaths.pdf",
+  "sha256": "adeb309c8b5d4fbb08a8be06e2414520bb9fb9b101fc638f21dca55b63b7385b",
+  "locale": "en",
+  "transcribedOn": "2026-12-12",
+  "periods": 313
+ },
+ "units": [
+  {
+   "id": "CM1-U01",
+   "number": 1,
+   "title": "Real numbers",
+   "periods": 2,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C01",
+     "number": 1,
+     "statement": "Analyse the system of real numbers",
+     "levels": [
+      {
+       "id": "CM1-1.1",
+       "code": "1.1",
+       "title": "The set of real numbers",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 20,
+        "end": 20
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-1.1-t1",
+         "title": "Historical evolution of the number system",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-1.1-t2",
+         "title": "Notations for sets of numbers: ℤ, ℤ⁺, ℚ, ℚ′, ℝ, ℝ⁺",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-1.1-t3",
+         "title": "Geometrical representation of real numbers",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-1.1-t3.1",
+           "title": "Number line",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-1.1-o1",
+         "text": "Explain how the number systems evolved"
+        },
+        {
+         "id": "CM1-1.1-o2",
+         "text": "Introduce notation for sets of numbers"
+        },
+        {
+         "id": "CM1-1.1-o3",
+         "text": "Represent a real number geometrically"
+        }
+       ]
+      },
+      {
+       "id": "CM1-1.2",
+       "code": "1.2",
+       "title": "Surds and decimals",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 20,
+        "end": 20
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-1.2-t1",
+         "title": "Decimal representation of a real number",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-1.2-t1.1",
+           "title": "Decimals: infinite, recurring and non-recurring decimals",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-1.2-t2",
+         "title": "Simplification of expressions involving surds",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-1.2-o1",
+         "text": "Classify decimal numbers"
+        },
+        {
+         "id": "CM1-1.2-o2",
+         "text": "Rationalise the denominator of expressions with surds"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U02",
+   "number": 2,
+   "title": "Functions",
+   "periods": 4,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C02",
+     "number": 2,
+     "statement": "Analyse functions of a single variable",
+     "levels": [
+      {
+       "id": "CM1-2.1",
+       "code": "2.1",
+       "title": "Review of functions",
+       "periods": 2,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 20,
+        "end": 20
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-2.1-t1",
+         "title": "Intuitive idea of a function",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-2.1-t1.1",
+           "title": "Constants and variables",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.2",
+           "title": "Expressions relating two variables",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.3",
+           "title": "Functions of a single variable",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.4",
+           "title": "Functional notation",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.5",
+           "title": "Domain, codomain and range",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.6",
+           "title": "One-one functions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.7",
+           "title": "Onto functions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-2.1-t1.8",
+           "title": "Inverse functions",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-2.1-o1",
+         "text": "Explain the intuitive idea of a function"
+        },
+        {
+         "id": "CM1-2.1-o2",
+         "text": "Recognise constants and variables"
+        },
+        {
+         "id": "CM1-2.1-o3",
+         "text": "Describe the relationship between two variables"
+        },
+        {
+         "id": "CM1-2.1-o4",
+         "text": "Explain inverse functions"
+        },
+        {
+         "id": "CM1-2.1-o5",
+         "text": "Explain domain and codomain"
+        },
+        {
+         "id": "CM1-2.1-o6",
+         "text": "Explain one-one functions and onto functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-2.2",
+       "code": "2.2",
+       "title": "Types of functions",
+       "periods": 2,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 21,
+        "end": 21
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-2.2-t1",
+         "title": "Types of functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-2.2-t1.1",
+           "title": "Constant, linear, piecewise and modulus (absolute value) functions",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-2.2-t2",
+         "title": "Graph of a function",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-2.2-t3",
+         "title": "Composite functions",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-2.2-o1",
+         "text": "Recognise special functions"
+        },
+        {
+         "id": "CM1-2.2-o2",
+         "text": "Sketch the graph of a function"
+        },
+        {
+         "id": "CM1-2.2-o3",
+         "text": "Find composite functions"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U03",
+   "number": 3,
+   "title": "Quadratic functions and equations",
+   "periods": 25,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C03",
+     "number": 3,
+     "statement": "Analyse quadratic functions",
+     "levels": [
+      {
+       "id": "CM1-3.1",
+       "code": "3.1",
+       "title": "Properties of quadratic functions",
+       "periods": 10,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 21,
+        "end": 21
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-3.1-t1",
+         "title": "Quadratic functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-3.1-t1.1",
+           "title": "Definition: f(x) ≡ ax² + bx + c; a, b, c ∈ ℝ and a ≠ 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.1-t1.2",
+           "title": "Completing the square",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.1-t1.3",
+           "title": "Discriminant",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-3.1-t2",
+         "title": "Properties of a quadratic function",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-3.1-t2.1",
+           "title": "Greatest value, least value",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.1-t2.2",
+           "title": "Existence or non-existence of real zeros",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.1-t2.3",
+           "title": "Graphs of quadratic functions",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-3.1-o1",
+         "text": "Introduce quadratic functions"
+        },
+        {
+         "id": "CM1-3.1-o2",
+         "text": "Explain what a quadratic function is"
+        },
+        {
+         "id": "CM1-3.1-o3",
+         "text": "Sketch the properties of a quadratic function"
+        },
+        {
+         "id": "CM1-3.1-o4",
+         "text": "Sketch the graph of a quadratic function"
+        },
+        {
+         "id": "CM1-3.1-o5",
+         "text": "Describe the different types of graphs of the quadratic function"
+        },
+        {
+         "id": "CM1-3.1-o6",
+         "text": "Describe the zeros of quadratic functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-3.2",
+       "code": "3.2",
+       "title": "Roots of a quadratic equation",
+       "periods": 15,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 21,
+        "end": 22
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-3.2-t1",
+         "title": "Roots of a quadratic equation",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-3.2-t1.1",
+           "title": "Sum and product of the roots",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.2-t1.2",
+           "title": "Equations whose roots are symmetric expressions of the roots of a quadratic equation",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.2-t1.3",
+           "title": "Nature of roots using the discriminant",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.2-t1.4",
+           "title": "Condition for two quadratic equations to have a common root",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-3.2-t1.5",
+           "title": "Transformation of quadratic equations",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-3.2-o1",
+         "text": "Explain the roots of a quadratic equation"
+        },
+        {
+         "id": "CM1-3.2-o2",
+         "text": "Find the roots of a quadratic equation"
+        },
+        {
+         "id": "CM1-3.2-o3",
+         "text": "Express the sum and product of the roots in terms of the coefficients"
+        },
+        {
+         "id": "CM1-3.2-o4",
+         "text": "Describe the nature of the roots of a quadratic equation"
+        },
+        {
+         "id": "CM1-3.2-o5",
+         "text": "Find quadratic equations whose roots are symmetric expressions of α and β"
+        },
+        {
+         "id": "CM1-3.2-o6",
+         "text": "Solve problems involving quadratic functions and quadratic equations"
+        },
+        {
+         "id": "CM1-3.2-o7",
+         "text": "Transform roots to other forms"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U04",
+   "number": 4,
+   "title": "Polynomials",
+   "periods": 7,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C04",
+     "number": 4,
+     "statement": "Manipulate polynomial functions",
+     "levels": [
+      {
+       "id": "CM1-4.1",
+       "code": "4.1",
+       "title": "Polynomials of a single variable",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 22,
+        "end": 22
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-4.1-t1",
+         "title": "Polynomials of a single variable",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-4.1-t1.1",
+           "title": "Terms, coefficients, degree, leading term, leading coefficient",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-4.1-o1",
+         "text": "Define a polynomial of a single variable"
+        },
+        {
+         "id": "CM1-4.1-o2",
+         "text": "Distinguish among linear, quadratic and cubic functions"
+        },
+        {
+         "id": "CM1-4.1-o3",
+         "text": "State the conditions for two polynomials to be identical"
+        }
+       ]
+      },
+      {
+       "id": "CM1-4.2",
+       "code": "4.2",
+       "title": "Algebraic operations on polynomials",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 22,
+        "end": 22
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-4.2-t1",
+         "title": "Addition, subtraction, multiplication, division and long division",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-4.2-o1",
+         "text": "Explain the basic mathematical operations on polynomials"
+        },
+        {
+         "id": "CM1-4.2-o2",
+         "text": "Divide a polynomial by another polynomial"
+        }
+       ]
+      },
+      {
+       "id": "CM1-4.3",
+       "code": "4.3",
+       "title": "Remainder and factor theorems",
+       "periods": 5,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 22,
+        "end": 22
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-4.3-t1",
+         "title": "Division algorithm",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-4.3-t2",
+         "title": "Remainder theorem",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-4.3-t3",
+         "title": "Factor theorem and its converse",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-4.3-t4",
+         "title": "Solution of polynomial equations",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-4.3-o1",
+         "text": "State the division algorithm"
+        },
+        {
+         "id": "CM1-4.3-o2",
+         "text": "State and prove the remainder theorem"
+        },
+        {
+         "id": "CM1-4.3-o3",
+         "text": "State the factor theorem"
+        },
+        {
+         "id": "CM1-4.3-o4",
+         "text": "Express the converse of the factor theorem"
+        },
+        {
+         "id": "CM1-4.3-o5",
+         "text": "Solve problems involving the remainder theorem and factor theorem"
+        },
+        {
+         "id": "CM1-4.3-o6",
+         "text": "Define zeros of a polynomial"
+        },
+        {
+         "id": "CM1-4.3-o7",
+         "text": "Solve polynomial equations (order ≤ 4)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U05",
+   "number": 5,
+   "title": "Rational functions",
+   "periods": 6,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C05",
+     "number": 5,
+     "statement": "Resolve rational functions into partial fractions",
+     "levels": [
+      {
+       "id": "CM1-5.1",
+       "code": "5.1",
+       "title": "Partial fractions",
+       "periods": 6,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 23,
+        "end": 23
+       },
+       "notes": [
+        "The last outcome prints \"irational\" where \"rational\" appears to be meant."
+       ],
+       "topics": [
+        {
+         "id": "CM1-5.1-t1",
+         "title": "Rational functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-5.1-t1.1",
+           "title": "Proper and improper rational functions",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-5.1-t2",
+         "title": "Partial fractions of rational functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-5.1-t2.1",
+           "title": "With distinct linear factors in the denominator",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-5.1-t2.2",
+           "title": "With recurring linear factors in the denominator",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-5.1-t2.3",
+           "title": "With quadratic factors in the denominator (up to 4 unknowns)",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-5.1-o1",
+         "text": "Define rational functions"
+        },
+        {
+         "id": "CM1-5.1-o2",
+         "text": "Define proper and improper rational functions"
+        },
+        {
+         "id": "CM1-5.1-o3",
+         "text": "Find partial fractions of proper rational functions (up to 4 unknowns)"
+        },
+        {
+         "id": "CM1-5.1-o4",
+         "text": "Find partial fractions of improper rational functions (up to 4 unknowns)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U06",
+   "number": 6,
+   "title": "Index and logarithmic laws",
+   "periods": 1,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C06",
+     "number": 6,
+     "statement": "Manipulate index and logarithmic laws",
+     "levels": [
+      {
+       "id": "CM1-6.1",
+       "code": "6.1",
+       "title": "Using index and logarithmic laws",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 23,
+        "end": 23
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-6.1-t1",
+         "title": "The index laws",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-6.1-t2",
+         "title": "Logarithmic laws of base",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-6.1-t3",
+         "title": "Change of base",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-6.1-o1",
+         "text": "Use index laws"
+        },
+        {
+         "id": "CM1-6.1-o2",
+         "text": "Use logarithmic laws"
+        },
+        {
+         "id": "CM1-6.1-o3",
+         "text": "Use change of base to solve problems"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U07",
+   "number": 7,
+   "title": "Inequalities",
+   "periods": 14,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C07",
+     "number": 7,
+     "statement": "Solve inequalities involving real numbers",
+     "levels": [
+      {
+       "id": "CM1-7.1",
+       "code": "7.1",
+       "title": "Basic properties of inequalities",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 24,
+        "end": 24
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-7.1-t1",
+         "title": "Basic properties of inequalities, including the trichotomy law",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-7.1-t2",
+         "title": "Numerical inequalities",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-7.1-t2.1",
+           "title": "Representing inequalities on the real number line",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-7.1-t2.2",
+           "title": "Introducing intervals using inequalities",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-7.1-o1",
+         "text": "Define inequalities"
+        },
+        {
+         "id": "CM1-7.1-o2",
+         "text": "State the trichotomy law"
+        },
+        {
+         "id": "CM1-7.1-o3",
+         "text": "Represent inequalities on a real number line"
+        },
+        {
+         "id": "CM1-7.1-o4",
+         "text": "Denote inequalities in interval notation"
+        }
+       ]
+      },
+      {
+       "id": "CM1-7.2",
+       "code": "7.2",
+       "title": "Analysing inequalities",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 24,
+        "end": 24
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-7.2-t1",
+         "title": "Inequalities involving simple algebraic functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-7.2-t1.1",
+           "title": "Manipulation of linear, quadratic and rational inequalities",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-7.2-t1.2",
+           "title": "Finding the solutions of these inequalities",
+           "practical": false,
+           "children": [
+            {
+             "id": "CM1-7.2-t1.2.1",
+             "title": "Algebraically",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM1-7.2-t1.2.2",
+             "title": "Graphically",
+             "practical": false,
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-7.2-o1",
+         "text": "State and prove fundamental results on inequalities"
+        },
+        {
+         "id": "CM1-7.2-o2",
+         "text": "Solve inequalities involving algebraic expressions"
+        },
+        {
+         "id": "CM1-7.2-o3",
+         "text": "Solve inequalities including rational functions, algebraically and graphically"
+        }
+       ]
+      },
+      {
+       "id": "CM1-7.3",
+       "code": "7.3",
+       "title": "Modulus inequalities",
+       "periods": 6,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 24,
+        "end": 24
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-7.3-t1",
+         "title": "Inequalities involving moduli (absolute value)",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-7.3-t1.1",
+           "title": "Manipulation of simple inequalities involving the modulus sign",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-7.3-t1.2",
+           "title": "Solutions of these inequalities",
+           "practical": false,
+           "children": [
+            {
+             "id": "CM1-7.3-t1.2.1",
+             "title": "Algebraically",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM1-7.3-t1.2.2",
+             "title": "Graphically",
+             "practical": false,
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-7.3-o1",
+         "text": "State the modulus (absolute value) of a real number"
+        },
+        {
+         "id": "CM1-7.3-o2",
+         "text": "Sketch graphs involving modulus functions"
+        },
+        {
+         "id": "CM1-7.3-o3",
+         "text": "Solve inequalities involving modulus (linear functions only)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U08",
+   "number": 8,
+   "title": "Angular measurement",
+   "periods": 2,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C08",
+     "number": 8,
+     "statement": "Use relations involving angular measures",
+     "levels": [
+      {
+       "id": "CM1-8.1",
+       "code": "8.1",
+       "title": "Radians and degrees",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 25,
+        "end": 25
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-8.1-t1",
+         "title": "Angular measure",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-8.1-t2",
+         "title": "The angle and its sign convention",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-8.1-t3",
+         "title": "Degree and radian measures",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-8.1-o1",
+         "text": "Introduce degrees and radians as units of angle"
+        },
+        {
+         "id": "CM1-8.1-o2",
+         "text": "Convert degrees into radians and vice versa"
+        }
+       ]
+      },
+      {
+       "id": "CM1-8.2",
+       "code": "8.2",
+       "title": "Arc length and sector area",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 25,
+        "end": 25
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-8.2-t1",
+         "title": "Length of a circular arc, S = rθ",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-8.2-t2",
+         "title": "Area of a circular sector, A = ½r²θ",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-8.2-o1",
+         "text": "Find the length of an arc and the area of a circular sector"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U09",
+   "number": 9,
+   "title": "Circular functions",
+   "periods": 16,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C09",
+     "number": 9,
+     "statement": "Interpret trigonometric functions",
+     "levels": [
+      {
+       "id": "CM1-9.1",
+       "code": "9.1",
+       "title": "Basic trigonometric functions",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 25,
+        "end": 25
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-9.1-t1",
+         "title": "Basic trigonometric functions",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-9.1-t1.1",
+           "title": "Definitions of the six basic trigonometric functions, domain and range",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-9.1-o1",
+         "text": "Explain trigonometric ratios"
+        },
+        {
+         "id": "CM1-9.1-o2",
+         "text": "Define the basic trigonometric (circular) functions"
+        },
+        {
+         "id": "CM1-9.1-o3",
+         "text": "Introduce the domains and ranges of circular functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-9.2",
+       "code": "9.2",
+       "title": "Values at common angles",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 25,
+        "end": 25
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-9.2-t1",
+         "title": "Values of the circular functions of the angles 0, π/6, π/4, π/3 and π/2",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-9.2-o1",
+         "text": "Find the values of trigonometric functions at given angles"
+        },
+        {
+         "id": "CM1-9.2-o2",
+         "text": "State the sign of each basic trigonometric function in each quadrant"
+        }
+       ]
+      },
+      {
+       "id": "CM1-9.3",
+       "code": "9.3",
+       "title": "Related angles",
+       "periods": 3,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 26,
+        "end": 26
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-9.3-t1",
+         "title": "Trigonometric relations of the angles −θ, π/2 ± θ, π ± θ, 3π/2 ± θ, 2π ± θ etc.",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-9.3-o1",
+         "text": "Describe the periodic properties of circular functions"
+        },
+        {
+         "id": "CM1-9.3-o2",
+         "text": "Describe the trigonometric relations of −θ, π/2 ± θ, π ± θ, 3π/2 + θ, 2π ± θ in terms of θ"
+        },
+        {
+         "id": "CM1-9.3-o3",
+         "text": "Find the values of circular functions at given angles"
+        }
+       ]
+      },
+      {
+       "id": "CM1-9.4",
+       "code": "9.4",
+       "title": "Graphs of trigonometric functions",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 26,
+        "end": 26
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-9.4-t1",
+         "title": "Graphs of the basic trigonometric functions and their periodic properties",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-9.4-o1",
+         "text": "Represent the circular functions graphically"
+        },
+        {
+         "id": "CM1-9.4-o2",
+         "text": "Draw graphs of combined circular functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-9.5",
+       "code": "9.5",
+       "title": "General solutions",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 26,
+        "end": 26
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-9.5-t1",
+         "title": "General solutions of the form sin θ = sin α, cos θ = cos α and tan θ = tan α",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-9.5-o1",
+         "text": "Solve trigonometric equations"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U10",
+   "number": 10,
+   "title": "Trigonometric identities",
+   "periods": 14,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C10",
+     "number": 10,
+     "statement": "Manipulate trigonometric identities",
+     "levels": [
+      {
+       "id": "CM1-10.1",
+       "code": "10.1",
+       "title": "Pythagorean identities",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 27,
+        "end": 27
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-10.1-t1",
+         "title": "Pythagorean identities",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-10.1-t1.1",
+           "title": "Trigonometric identities",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-10.1-o1",
+         "text": "Explain what an identity is"
+        },
+        {
+         "id": "CM1-10.1-o2",
+         "text": "Explain the difference between identities and equations"
+        },
+        {
+         "id": "CM1-10.1-o3",
+         "text": "Obtain the Pythagorean identities"
+        },
+        {
+         "id": "CM1-10.1-o4",
+         "text": "Solve problems involving Pythagorean identities"
+        }
+       ]
+      },
+      {
+       "id": "CM1-10.2",
+       "code": "10.2",
+       "title": "Sum and difference formulae",
+       "periods": 2,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 27,
+        "end": 27
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-10.2-t1",
+         "title": "Sum and difference formulae",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-10.2-t1.1",
+           "title": "Applications involving sum and difference formulae",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-10.2-o1",
+         "text": "Construct addition formulae"
+        },
+        {
+         "id": "CM1-10.2-o2",
+         "text": "Use addition formulae"
+        }
+       ]
+      },
+      {
+       "id": "CM1-10.3",
+       "code": "10.3",
+       "title": "Product–sum and sum–product formulae",
+       "periods": 5,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 27,
+        "end": 27
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-10.3-t1",
+         "title": "Product–sum and sum–product formulae",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-10.3-t1.1",
+           "title": "Applications involving product–sum and sum–product formulae",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-10.3-o1",
+         "text": "Manipulate product–sum and sum–product formulae"
+        },
+        {
+         "id": "CM1-10.3-o2",
+         "text": "Solve problems involving sum–product and product–sum formulae"
+        }
+       ]
+      },
+      {
+       "id": "CM1-10.4",
+       "code": "10.4",
+       "title": "Double, triple and half angles",
+       "periods": 3,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 27,
+        "end": 27
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-10.4-t1",
+         "title": "Double angle, triple angle and half angle formulae",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-10.4-t2",
+         "title": "Solutions of equations of the form a cos θ + b sin θ = c, where a, b, c ∈ ℝ",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-10.4-o1",
+         "text": "Derive formulae for double, triple and half angles"
+        },
+        {
+         "id": "CM1-10.4-o2",
+         "text": "Solve problems using double, triple and half angles"
+        },
+        {
+         "id": "CM1-10.4-o3",
+         "text": "Solve equations of the form a cos θ + b sin θ = c (only finding solutions is expected)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U11",
+   "number": 11,
+   "title": "Sine and cosine rules",
+   "periods": 7,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C11",
+     "number": 11,
+     "statement": "Apply the sine rule and cosine rule to solve trigonometric problems",
+     "levels": [
+      {
+       "id": "CM1-11.1",
+       "code": "11.1",
+       "title": "Stating the sine and cosine rules",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 28,
+        "end": 28
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-11.1-t1",
+         "title": "Sine rule and cosine rule",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-11.1-o1",
+         "text": "Introduce the usual notation for a triangle"
+        },
+        {
+         "id": "CM1-11.1-o2",
+         "text": "State the sine rule for any triangle"
+        },
+        {
+         "id": "CM1-11.1-o3",
+         "text": "State the cosine rule for any triangle"
+        }
+       ]
+      },
+      {
+       "id": "CM1-11.2",
+       "code": "11.2",
+       "title": "Proving and applying the rules",
+       "periods": 6,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 28,
+        "end": 28
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-11.2-t1",
+         "title": "Problems involving the sine rule and cosine rule",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-11.2-o1",
+         "text": "Prove the sine rule"
+        },
+        {
+         "id": "CM1-11.2-o2",
+         "text": "Prove the cosine rule"
+        },
+        {
+         "id": "CM1-11.2-o3",
+         "text": "Solve problems involving the sine rule and cosine rule"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U12",
+   "number": 12,
+   "title": "Inverse trigonometric functions",
+   "periods": 8,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C12",
+     "number": 12,
+     "statement": "Solve problems involving inverse trigonometric functions",
+     "levels": [
+      {
+       "id": "CM1-12.1",
+       "code": "12.1",
+       "title": "Describing inverse trigonometric functions",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 28,
+        "end": 28
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-12.1-t1",
+         "title": "Inverse trigonometric functions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-12.1-t2",
+         "title": "Principal values",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-12.1-o1",
+         "text": "Define inverse trigonometric functions"
+        },
+        {
+         "id": "CM1-12.1-o2",
+         "text": "State the domain and range of inverse trigonometric functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-12.2",
+       "code": "12.2",
+       "title": "Graphs of inverse functions",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 28,
+        "end": 28
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-12.2-t1",
+         "title": "Sketching graphs of the inverse trigonometric functions sin⁻¹, cos⁻¹, tan⁻¹",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-12.2-o1",
+         "text": "Draw the graph of an inverse trigonometric function"
+        }
+       ]
+      },
+      {
+       "id": "CM1-12.3",
+       "code": "12.3",
+       "title": "Problems with inverse functions",
+       "periods": 4,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 28,
+        "end": 28
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-12.3-t1",
+         "title": "Problems involving inverse trigonometric functions",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-12.3-o1",
+         "text": "Solve simple problems involving inverse trigonometric functions"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U13",
+   "number": 13,
+   "title": "Limits",
+   "periods": 18,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C13",
+     "number": 13,
+     "statement": "Determine the limit of a function",
+     "levels": [
+      {
+       "id": "CM1-13.1",
+       "code": "13.1",
+       "title": "Limit of a function",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 29,
+        "end": 29
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.1-t1",
+         "title": "Intuitive idea of lim(x→a) f(x) = l, where a, l ∈ ℝ",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.1-o1",
+         "text": "Explain the meaning of a limit"
+        },
+        {
+         "id": "CM1-13.1-o2",
+         "text": "Distinguish the cases where the limit of a function does not exist"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.2",
+       "code": "13.2",
+       "title": "Theorems on limits",
+       "periods": 3,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 29,
+        "end": 29
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.2-t1",
+         "title": "Basic theorems on limits and their applications",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.2-o1",
+         "text": "Express the theorems on limits"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.3",
+       "code": "13.3",
+       "title": "The limit of (xⁿ − aⁿ)/(x − a)",
+       "periods": 3,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 29,
+        "end": 29
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.3-t1",
+         "title": "Proof of lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹, where n is a rational number, and its applications",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.3-o1",
+         "text": "Prove that lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹, where n is a rational number"
+        },
+        {
+         "id": "CM1-13.3-o2",
+         "text": "Solve problems involving this result"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.4",
+       "code": "13.4",
+       "title": "The limit of sin x / x",
+       "periods": 3,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 29,
+        "end": 29
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.4-t1",
+         "title": "Sandwich theorem (without proof)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-13.4-t2",
+         "title": "Proof of lim(x→0) (sin x)/x = 1 and its applications",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.4-o1",
+         "text": "State the sandwich theorem"
+        },
+        {
+         "id": "CM1-13.4-o2",
+         "text": "Prove that lim(x→0) (sin x)/x = 1"
+        },
+        {
+         "id": "CM1-13.4-o3",
+         "text": "Solve problems using this result"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.5",
+       "code": "13.5",
+       "title": "One-sided limits",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 30,
+        "end": 30
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.5-t1",
+         "title": "Intuitive idea of a one-sided limit",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-13.5-t2",
+         "title": "Right-hand limit and left-hand limit: lim(x→a⁺) f(x), lim(x→a⁻) f(x)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.5-o1",
+         "text": "Interpret one-sided limits"
+        },
+        {
+         "id": "CM1-13.5-o2",
+         "text": "Find one-sided limits of a given function at a given real number"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.6",
+       "code": "13.6",
+       "title": "Limits at infinity",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 30,
+        "end": 30
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.6-t1",
+         "title": "Limit of a rational function as x → ±∞",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-13.6-t1.1",
+           "title": "Horizontal asymptotes",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.6-o1",
+         "text": "Interpret limits at infinity"
+        },
+        {
+         "id": "CM1-13.6-o2",
+         "text": "Explain horizontal asymptotes"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.7",
+       "code": "13.7",
+       "title": "Infinite limits",
+       "periods": 1,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 30,
+        "end": 30
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.7-t1",
+         "title": "Infinite limits",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-13.7-t1.1",
+           "title": "Vertical asymptotes using one-sided limits",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.7-o1",
+         "text": "Explain vertical asymptotes"
+        }
+       ]
+      },
+      {
+       "id": "CM1-13.8",
+       "code": "13.8",
+       "title": "Continuity at a point",
+       "periods": 2,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 30,
+        "end": 30
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-13.8-t1",
+         "title": "Intuitive idea of continuity",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-13.8-o1",
+         "text": "Explain continuity at a point using examples"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U14",
+   "number": 14,
+   "title": "Differentiation",
+   "periods": 30,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C14",
+     "number": 14,
+     "statement": "Differentiate functions using suitable methods",
+     "levels": [
+      {
+       "id": "CM1-14.1",
+       "code": "14.1",
+       "title": "The idea of a derivative",
+       "periods": 6,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 31,
+        "end": 31
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.1-t1",
+         "title": "Derivative as the slope of the tangent line",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-14.1-t2",
+         "title": "Derivative as a limit",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-14.1-t3",
+         "title": "Derivative as a rate of change",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.1-o1",
+         "text": "Explain slope and tangent at a point"
+        },
+        {
+         "id": "CM1-14.1-o2",
+         "text": "Define the derivative as a limit"
+        },
+        {
+         "id": "CM1-14.1-o3",
+         "text": "Explain rate of change"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.2",
+       "code": "14.2",
+       "title": "Derivatives from first principles",
+       "periods": 5,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 31,
+        "end": 31
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.2-t1",
+         "title": "Derivatives from first principles",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-14.2-t1.1",
+           "title": "xⁿ, where n is a rational number",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.2-t1.2",
+           "title": "Basic trigonometric functions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.2-t1.3",
+           "title": "Functions formed by elementary algebraic operations on the above",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.2-o1",
+         "text": "Find derivatives from first principles"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.3",
+       "code": "14.3",
+       "title": "Theorems on differentiation",
+       "periods": 3,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 31,
+        "end": 31
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.3-t1",
+         "title": "Theorems on differentiation",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-14.3-t1.1",
+           "title": "Constant multiple rule",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.3-t1.2",
+           "title": "Sum rule",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.3-t1.3",
+           "title": "Product rule",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.3-t1.4",
+           "title": "Quotient rule",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.3-t1.5",
+           "title": "Chain rule",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.3-o1",
+         "text": "State the basic rules of differentiation"
+        },
+        {
+         "id": "CM1-14.3-o2",
+         "text": "Solve problems using the basic rules of differentiation"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.4",
+       "code": "14.4",
+       "title": "Derivatives of inverse trigonometric functions",
+       "periods": 3,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 31,
+        "end": 31
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.4-t1",
+         "title": "Derivatives of inverse trigonometric functions",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.4-o1",
+         "text": "Find the derivatives of inverse trigonometric functions"
+        },
+        {
+         "id": "CM1-14.4-o2",
+         "text": "Solve problems using the derivatives of inverse trigonometric functions"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.5",
+       "code": "14.5",
+       "title": "Natural exponential function",
+       "periods": 2,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 32,
+        "end": 32
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.5-t1",
+         "title": "Properties of the natural exponential function",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-14.5-t1.1",
+           "title": "d/dx (eˣ) = eˣ",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.5-t1.2",
+           "title": "Graph of eˣ",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.5-o1",
+         "text": "Define the exponential function eˣ"
+        },
+        {
+         "id": "CM1-14.5-o2",
+         "text": "Express the domain and range of the exponential function"
+        },
+        {
+         "id": "CM1-14.5-o3",
+         "text": "State that e is an irrational number"
+        },
+        {
+         "id": "CM1-14.5-o4",
+         "text": "Describe the properties of eˣ"
+        },
+        {
+         "id": "CM1-14.5-o5",
+         "text": "Write estimates of the value of e"
+        },
+        {
+         "id": "CM1-14.5-o6",
+         "text": "Write the derivative of the exponential function and use it to solve problems"
+        },
+        {
+         "id": "CM1-14.5-o7",
+         "text": "Sketch the graph of y = eˣ"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.6",
+       "code": "14.6",
+       "title": "Natural logarithmic function",
+       "periods": 3,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 32,
+        "end": 32
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.6-t1",
+         "title": "Properties of the natural logarithmic function",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-14.6-t1.1",
+           "title": "Definition of ln x or logₑx (x > 0) as the inverse function of eˣ, its domain and range",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.6-t1.2",
+           "title": "d/dx (ln x) = 1/x, for x > 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-14.6-t1.3",
+           "title": "Graph of ln x",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-14.6-t2",
+         "title": "Definition of aˣ and its derivative",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.6-o1",
+         "text": "Define the natural logarithmic function"
+        },
+        {
+         "id": "CM1-14.6-o2",
+         "text": "Express the domain and range of the logarithmic function"
+        },
+        {
+         "id": "CM1-14.6-o3",
+         "text": "Express the properties of ln x"
+        },
+        {
+         "id": "CM1-14.6-o4",
+         "text": "Describe the graph of y = ln x"
+        },
+        {
+         "id": "CM1-14.6-o5",
+         "text": "Define the function aˣ for a > 0"
+        },
+        {
+         "id": "CM1-14.6-o6",
+         "text": "Express the domain and range of y = aˣ"
+        },
+        {
+         "id": "CM1-14.6-o7",
+         "text": "Solve problems involving the logarithmic function"
+        },
+        {
+         "id": "CM1-14.6-o8",
+         "text": "Deduce the derivative of ln x"
+        },
+        {
+         "id": "CM1-14.6-o9",
+         "text": "Deduce the derivative of aˣ"
+        },
+        {
+         "id": "CM1-14.6-o10",
+         "text": "Solve problems using the derivatives of ln x and aˣ"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.7",
+       "code": "14.7",
+       "title": "Implicit and parametric functions",
+       "periods": 6,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 33,
+        "end": 33
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.7-t1",
+         "title": "Intuitive idea of implicit functions and parametric functions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-14.7-t2",
+         "title": "Differentiation of implicit functions and parametric equations, including parametric forms of the parabola y² = 4ax, ellipse x²/a² + y²/b² = 1, hyperbola x²/a² − y²/b² = 1 and xy = c²",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.7-o1",
+         "text": "Define implicit functions"
+        },
+        {
+         "id": "CM1-14.7-o2",
+         "text": "Find the derivatives of implicit functions"
+        },
+        {
+         "id": "CM1-14.7-o3",
+         "text": "Differentiate parametric functions"
+        },
+        {
+         "id": "CM1-14.7-o4",
+         "text": "Write the equations of the tangent and normal to a curve at a given point"
+        }
+       ]
+      },
+      {
+       "id": "CM1-14.8",
+       "code": "14.8",
+       "title": "Higher order derivatives",
+       "periods": 2,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 33,
+        "end": 33
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-14.8-t1",
+         "title": "Successive differentiation",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-14.8-t2",
+         "title": "Derivatives of higher order",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-14.8-o1",
+         "text": "Find derivatives of higher order"
+        },
+        {
+         "id": "CM1-14.8-o2",
+         "text": "Differentiate functions of various types"
+        },
+        {
+         "id": "CM1-14.8-o3",
+         "text": "Find relationships among derivatives of various orders"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U15",
+   "number": 15,
+   "title": "Applications of derivatives",
+   "periods": 15,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C15",
+     "number": 15,
+     "statement": "Analyse the behaviour of a function using derivatives",
+     "levels": [
+      {
+       "id": "CM1-15.1",
+       "code": "15.1",
+       "title": "Turning points",
+       "periods": 5,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 34,
+        "end": 34
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-15.1-t1",
+         "title": "Stationary points",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-15.1-t2",
+         "title": "Increasing and decreasing functions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-15.1-t3",
+         "title": "Local maximum points and local minimum points",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-15.1-t4",
+         "title": "Point of inflection",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-15.1-t5",
+         "title": "First derivative test and second derivative test",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-15.1-o1",
+         "text": "Define stationary points of a given function"
+        },
+        {
+         "id": "CM1-15.1-o2",
+         "text": "Describe local (relative) maximum and local minimum"
+        },
+        {
+         "id": "CM1-15.1-o3",
+         "text": "Use the first derivative test to find maximum and minimum points"
+        },
+        {
+         "id": "CM1-15.1-o4",
+         "text": "State that some stationary points are neither a local maximum nor a local minimum"
+        },
+        {
+         "id": "CM1-15.1-o5",
+         "text": "Introduce points of inflection"
+        },
+        {
+         "id": "CM1-15.1-o6",
+         "text": "Use the second derivative to test whether a turning point is a local maximum or minimum"
+        }
+       ]
+      },
+      {
+       "id": "CM1-15.2",
+       "code": "15.2",
+       "title": "Concavity",
+       "periods": 2,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 34,
+        "end": 34
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-15.2-t1",
+         "title": "Concavity and points of inflection",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-15.2-o1",
+         "text": "Use the second derivative test to find concavity"
+        }
+       ]
+      },
+      {
+       "id": "CM1-15.3",
+       "code": "15.3",
+       "title": "Curve sketching",
+       "periods": 4,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 34,
+        "end": 34
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-15.3-t1",
+         "title": "Sketching curves only (including horizontal and vertical asymptotes)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-15.3-o1",
+         "text": "Sketch the graph of a function"
+        }
+       ]
+      },
+      {
+       "id": "CM1-15.4",
+       "code": "15.4",
+       "title": "Optimisation problems",
+       "periods": 4,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 34,
+        "end": 34
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-15.4-t1",
+         "title": "Optimisation problems",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-15.4-o1",
+         "text": "Use derivatives to solve real-life problems"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U16",
+   "number": 16,
+   "title": "Integration",
+   "periods": 28,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C16",
+     "number": 16,
+     "statement": "Find indefinite and definite integrals of functions",
+     "levels": [
+      {
+       "id": "CM1-16.1",
+       "code": "16.1",
+       "title": "Indefinite integrals from anti-derivatives",
+       "periods": 3,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 35,
+        "end": 35
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.1-t1",
+         "title": "Integration as the reverse process of differentiation (anti-derivatives of a function)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.1-o1",
+         "text": "Find indefinite integrals using the results of derivatives"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.2",
+       "code": "16.2",
+       "title": "Theorems on integration",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 35,
+        "end": 35
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.2-t1",
+         "title": "Theorems on integration",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.2-o1",
+         "text": "Use theorems on integration"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.3",
+       "code": "16.3",
+       "title": "Fundamental theorem of calculus",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 35,
+        "end": 35
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.3-t1",
+         "title": "Fundamental theorem of calculus",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-16.3-t2",
+         "title": "Intuitive idea of the definite integral",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-16.3-t3",
+         "title": "Definite integral and its properties",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-16.3-t4",
+         "title": "Evaluation of definite integrals",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.3-o1",
+         "text": "Use the fundamental theorem of calculus to solve problems"
+        },
+        {
+         "id": "CM1-16.3-o2",
+         "text": "Use the properties of the definite integral"
+        },
+        {
+         "id": "CM1-16.3-o3",
+         "text": "Solve problems involving definite integrals"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.4",
+       "code": "16.4",
+       "title": "Integrating rational functions",
+       "periods": 5,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 35,
+        "end": 35
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.4-t1",
+         "title": "Indefinite integrals of functions of the form f′(x)/f(x), where f′(x) is the derivative of f(x)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.4-o1",
+         "text": "Use the formula to find integrals"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.5",
+       "code": "16.5",
+       "title": "Using partial fractions and identities",
+       "periods": 3,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 35,
+        "end": 35
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.5-t1",
+         "title": "Use of partial fractions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-16.5-t2",
+         "title": "Use of trigonometric identities",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.5-o1",
+         "text": "Use partial fractions for integration"
+        },
+        {
+         "id": "CM1-16.5-o2",
+         "text": "Use trigonometric identities for integration"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.6",
+       "code": "16.6",
+       "title": "Integration by substitution",
+       "periods": 4,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 36,
+        "end": 36
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.6-t1",
+         "title": "Integration by substitution",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.6-o1",
+         "text": "Use suitable substitutions to find integrals"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.7",
+       "code": "16.7",
+       "title": "Integration by parts",
+       "periods": 3,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 36,
+        "end": 36
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.7-t1",
+         "title": "Integration by parts",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.7-o1",
+         "text": "Use integration by parts to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.8",
+       "code": "16.8",
+       "title": "Area bounded by curves",
+       "periods": 4,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 36,
+        "end": 36
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.8-t1",
+         "title": "Uses of integration",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-16.8-t1.1",
+           "title": "Area under a curve",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-16.8-t1.2",
+           "title": "Area between two curves",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.8-o1",
+         "text": "Use definite integrals to find the area under a curve and between two curves"
+        }
+       ]
+      },
+      {
+       "id": "CM1-16.9",
+       "code": "16.9",
+       "title": "Volume of revolution",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 36,
+        "end": 36
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-16.9-t1",
+         "title": "Use of the formula ∫ₐᵇ π(f(x))² dx to find the volume of revolution",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-16.9-o1",
+         "text": "Use the integration formula to find the volume of revolution"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U17",
+   "number": 17,
+   "title": "Cartesian coordinates",
+   "periods": 3,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C17",
+     "number": 17,
+     "statement": "Use the rectangular Cartesian system and geometrical results",
+     "levels": [
+      {
+       "id": "CM1-17.1",
+       "code": "17.1",
+       "title": "Distance between two points",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 37,
+        "end": 37
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-17.1-t1",
+         "title": "Rectangular Cartesian coordinates",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-17.1-t1.1",
+           "title": "Rectangular Cartesian system",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-17.1-t1.2",
+           "title": "Distance between two points",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-17.1-o1",
+         "text": "Explain the Cartesian coordinate system"
+        },
+        {
+         "id": "CM1-17.1-o2",
+         "text": "Define the abscissa and the ordinate"
+        },
+        {
+         "id": "CM1-17.1-o3",
+         "text": "Introduce the four quadrants of the Cartesian plane"
+        },
+        {
+         "id": "CM1-17.1-o4",
+         "text": "Find the length of a line segment joining two points"
+        }
+       ]
+      },
+      {
+       "id": "CM1-17.2",
+       "code": "17.2",
+       "title": "Dividing a line segment",
+       "periods": 2,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 37,
+        "end": 37
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-17.2-t1",
+         "title": "Coordinates of the point that divides a line segment joining two points in a given ratio",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-17.2-t1.1",
+           "title": "Internally",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-17.2-t1.2",
+           "title": "Externally",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-17.2-o1",
+         "text": "Find the coordinates of the point dividing a line segment internally in a given ratio"
+        },
+        {
+         "id": "CM1-17.2-o2",
+         "text": "Find the coordinates of the point dividing a line segment externally in a given ratio"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U18",
+   "number": 18,
+   "title": "Straight lines",
+   "periods": 17,
+   "notes": [
+    "The levels add up to 17 periods; the term table prints 16."
+   ],
+   "competencies": [
+    {
+     "id": "CM1-C18",
+     "number": 18,
+     "statement": "Interpret the straight line in terms of Cartesian coordinates",
+     "levels": [
+      {
+       "id": "CM1-18.1",
+       "code": "18.1",
+       "title": "Equation of a straight line",
+       "periods": 5,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 38,
+        "end": 38
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-18.1-t1",
+         "title": "Straight line",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-18.1-t1.1",
+           "title": "Inclination (angle), gradient (slope)",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-18.1-t1.2",
+           "title": "Intercepts on the x and y axes",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-18.1-t1.3",
+           "title": "Various forms of the equation of a straight line",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-18.1-o1",
+         "text": "Interpret the gradient of a line and the x and y intercepts"
+        },
+        {
+         "id": "CM1-18.1-o2",
+         "text": "Derive various forms of the equation of a straight line"
+        }
+       ]
+      },
+      {
+       "id": "CM1-18.2",
+       "code": "18.2",
+       "title": "Lines through an intersection",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 38,
+        "end": 38
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-18.2-t1",
+         "title": "Point of intersection of two non-parallel straight lines",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-18.2-t2",
+         "title": "Equation of the straight line passing through the point of intersection of two non-parallel lines",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-18.2-o1",
+         "text": "Find the coordinates of the point of intersection of two non-parallel lines"
+        },
+        {
+         "id": "CM1-18.2-o2",
+         "text": "Find the equation of the line through the intersection of two given lines"
+        }
+       ]
+      },
+      {
+       "id": "CM1-18.3",
+       "code": "18.3",
+       "title": "Relative position of two points",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 38,
+        "end": 38
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-18.3-t1",
+         "title": "Condition that two given points are on the same or opposite sides of a given straight line",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-18.3-o1",
+         "text": "Find the condition for two points to be on the same side or opposite sides of a line"
+        }
+       ]
+      },
+      {
+       "id": "CM1-18.4",
+       "code": "18.4",
+       "title": "Angle between two lines",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 38,
+        "end": 38
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-18.4-t1",
+         "title": "Angle between two straight lines",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-18.4-t2",
+         "title": "Relationship between the gradients of pairs of",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-18.4-t2.1",
+           "title": "Parallel lines",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-18.4-t2.2",
+           "title": "Perpendicular lines",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-18.4-o1",
+         "text": "Find the angle between two lines using their gradients"
+        },
+        {
+         "id": "CM1-18.4-o2",
+         "text": "Find the condition for two lines to be parallel or perpendicular"
+        }
+       ]
+      },
+      {
+       "id": "CM1-18.5",
+       "code": "18.5",
+       "title": "Perpendicular distance and bisectors",
+       "periods": 6,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 38,
+        "end": 38
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-18.5-t1",
+         "title": "Parametric equation of a straight line",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-18.5-t2",
+         "title": "Perpendicular distance from a point to a straight line",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-18.5-t3",
+         "title": "Equations of the bisectors of the angles between two intersecting lines",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-18.5-o1",
+         "text": "Derive the parametric equation of a straight line"
+        },
+        {
+         "id": "CM1-18.5-o2",
+         "text": "Find the perpendicular distance from a point to a line using the parametric equation"
+        },
+        {
+         "id": "CM1-18.5-o3",
+         "text": "Find the equations of the angle bisectors of two non-parallel lines"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U19",
+   "number": 19,
+   "title": "Mathematical induction",
+   "periods": 5,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C19",
+     "number": 19,
+     "statement": "Apply the principle of mathematical induction as a proof for results about positive integers",
+     "levels": [
+      {
+       "id": "CM1-19.1",
+       "code": "19.1",
+       "title": "Principle of mathematical induction",
+       "periods": 5,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 39,
+        "end": 39
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-19.1-t1",
+         "title": "Method of mathematical induction",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-19.1-t1.1",
+           "title": "Principle of mathematical induction",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-19.1-t1.2",
+           "title": "Applications involving divisibility, summation and inequalities",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-19.1-o1",
+         "text": "State the principle of mathematical induction"
+        },
+        {
+         "id": "CM1-19.1-o2",
+         "text": "Prove various results using the principle of mathematical induction"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U20",
+   "number": 20,
+   "title": "Finite series",
+   "periods": 8,
+   "notes": [
+    "The term table groups units 20 and 21 as 18 periods; their levels add up to 19."
+   ],
+   "competencies": [
+    {
+     "id": "CM1-C20",
+     "number": 20,
+     "statement": "Find sums of finite series",
+     "levels": [
+      {
+       "id": "CM1-20.1",
+       "code": "20.1",
+       "title": "Finite series and their properties",
+       "periods": 3,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 39,
+        "end": 39
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-20.1-t1",
+         "title": "Sigma notation",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-20.1-t2",
+         "title": "Σ(Uᵣ + Vᵣ) = ΣUᵣ + ΣVᵣ, summed from r = 1 to n",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-20.1-t3",
+         "title": "ΣkUᵣ = kΣUᵣ, where k is a constant",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-20.1-o1",
+         "text": "Describe a finite sum"
+        },
+        {
+         "id": "CM1-20.1-o2",
+         "text": "Use the properties of Σ notation"
+        }
+       ]
+      },
+      {
+       "id": "CM1-20.2",
+       "code": "20.2",
+       "title": "Sums of elementary series",
+       "periods": 5,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 40,
+        "end": 40
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-20.2-t1",
+         "title": "Arithmetic series and geometric series",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-20.2-t2",
+         "title": "Σr, Σr², Σr³ and their applications",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-20.2-o1",
+         "text": "Find the general term and the sum of an AP and a GP"
+        },
+        {
+         "id": "CM1-20.2-o2",
+         "text": "Prove and use the formulae for Σr, Σr², Σr³ to sum series"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U21",
+   "number": 21,
+   "title": "Infinite series",
+   "periods": 11,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C21",
+     "number": 21,
+     "statement": "Investigate infinite series",
+     "levels": [
+      {
+       "id": "CM1-21.1",
+       "code": "21.1",
+       "title": "Summing series by various methods",
+       "periods": 8,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 40,
+        "end": 40
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-21.1-t1",
+         "title": "Summation of series",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-21.1-t1.1",
+           "title": "Method of differences",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-21.1-t1.2",
+           "title": "Method of partial fractions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-21.1-t1.3",
+           "title": "Principle of mathematical induction",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-21.1-o1",
+         "text": "Use various methods to find the sum of a series"
+        }
+       ]
+      },
+      {
+       "id": "CM1-21.2",
+       "code": "21.2",
+       "title": "Convergence and divergence",
+       "periods": 3,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 40,
+        "end": 40
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-21.2-t1",
+         "title": "Sequences",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-21.2-t2",
+         "title": "Partial sums",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-21.2-t3",
+         "title": "Concept of convergence and divergence",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-21.2-t4",
+         "title": "Sum to infinity",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-21.2-o1",
+         "text": "Interpret sequences"
+        },
+        {
+         "id": "CM1-21.2-o2",
+         "text": "Find the partial sum of an infinite series"
+        },
+        {
+         "id": "CM1-21.2-o3",
+         "text": "Explain convergence and divergence using partial sums"
+        },
+        {
+         "id": "CM1-21.2-o4",
+         "text": "Find the sum of a convergent series"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U22",
+   "number": 22,
+   "title": "Binomial expansion",
+   "periods": 9,
+   "notes": [
+    "The levels add up to 9 periods. The term table lists 22.1 to 22.3 with 12 periods, but the detailed syllabus has no 22.3."
+   ],
+   "competencies": [
+    {
+     "id": "CM1-C22",
+     "number": 22,
+     "statement": "Explore the binomial expansion for positive integral indices",
+     "levels": [
+      {
+       "id": "CM1-22.1",
+       "code": "22.1",
+       "title": "Properties of the binomial expansion",
+       "periods": 3,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 41,
+        "end": 41
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-22.1-t1",
+         "title": "Binomial theorem for positive integral indices",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-22.1-t1.1",
+           "title": "Binomial coefficients, general term",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-22.1-t1.2",
+           "title": "Proof of the theorem using mathematical induction",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-22.1-o1",
+         "text": "State the binomial theorem for positive integral indices"
+        },
+        {
+         "id": "CM1-22.1-o2",
+         "text": "Write the general term and binomial coefficient"
+        },
+        {
+         "id": "CM1-22.1-o3",
+         "text": "Prove the theorem using mathematical induction"
+        }
+       ]
+      },
+      {
+       "id": "CM1-22.2",
+       "code": "22.2",
+       "title": "Applying the binomial theorem",
+       "periods": 6,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 41,
+        "end": 41
+       },
+       "notes": [
+        "Highest term and highest coefficient are not expected."
+       ],
+       "topics": [
+        {
+         "id": "CM1-22.2-t1",
+         "title": "Relationships among the binomial coefficients",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-22.2-t2",
+         "title": "Specific terms",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-22.2-o1",
+         "text": "Write the relationships among the binomial coefficients"
+        },
+        {
+         "id": "CM1-22.2-o2",
+         "text": "Find specific terms of binomial expansions"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U23",
+   "number": 23,
+   "title": "Complex numbers",
+   "periods": 20,
+   "notes": [
+    "The levels add up to 20 periods. The term table lists only 23.1 to 23.6, with 18 periods."
+   ],
+   "competencies": [
+    {
+     "id": "CM1-C23",
+     "number": 23,
+     "statement": "Interpret the system of complex numbers",
+     "levels": [
+      {
+       "id": "CM1-23.1",
+       "code": "23.1",
+       "title": "The complex number system",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 41,
+        "end": 41
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-23.1-t1",
+         "title": "Imaginary unit",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.1-t2",
+         "title": "Introduction of ℂ, the set of complex numbers",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.1-t3",
+         "title": "Real part and imaginary part of a complex number",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.1-t4",
+         "title": "Purely imaginary numbers",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.1-t5",
+         "title": "Equality of two complex numbers",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.1-o1",
+         "text": "State the imaginary unit"
+        },
+        {
+         "id": "CM1-23.1-o2",
+         "text": "Define a complex number"
+        },
+        {
+         "id": "CM1-23.1-o3",
+         "text": "State the real part and imaginary part of a complex number"
+        },
+        {
+         "id": "CM1-23.1-o4",
+         "text": "Use the equality of two complex numbers"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.2",
+       "code": "23.2",
+       "title": "Algebraic operations",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 42,
+        "end": 42
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-23.2-t1",
+         "title": "Algebraic operations on complex numbers: z₁ + z₂, z₁ − z₂, z₁·z₂, z₁/z₂ (z₂ ≠ 0)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.2-o1",
+         "text": "Define algebraic operations on complex numbers"
+        },
+        {
+         "id": "CM1-23.2-o2",
+         "text": "Use operations between two complex numbers and verify that the results are complex numbers"
+        },
+        {
+         "id": "CM1-23.2-o3",
+         "text": "Carry out basic operations on complex numbers"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.3",
+       "code": "23.3",
+       "title": "Complex conjugate",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 42,
+        "end": 42
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-23.3-t1",
+         "title": "Definition of z̄",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.3-t2",
+         "title": "Proofs of the following results",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-23.3-t2.1",
+           "title": "The conjugate of z₁ + z₂ is z̄₁ + z̄₂",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.3-t2.2",
+           "title": "The conjugate of z₁ − z₂ is z̄₁ − z̄₂",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.3-t2.3",
+           "title": "The conjugate of z₁·z₂ is z̄₁·z̄₂",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.3-t2.4",
+           "title": "The conjugate of z₁/z₂ is z̄₁/z̄₂",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.3-o1",
+         "text": "Define z̄"
+        },
+        {
+         "id": "CM1-23.3-o2",
+         "text": "State basic properties of the complex conjugate"
+        },
+        {
+         "id": "CM1-23.3-o3",
+         "text": "Prove the basic properties of the complex conjugate"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.4",
+       "code": "23.4",
+       "title": "Modulus of a complex number",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 42,
+        "end": 42
+       },
+       "notes": [
+        "The first outcome prints \"modulus λ + μ ≠ 0\", which appears to be a slip for |z|.",
+        "The print shows 2Re(z₁·z₂) with no bar on z₂; the correct form with z̄₂ is given here."
+       ],
+       "topics": [
+        {
+         "id": "CM1-23.4-t1",
+         "title": "Definition of |z|, the modulus of a complex number z",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.4-t2",
+         "title": "Proofs of the following results",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-23.4-t2.1",
+           "title": "|z₁·z₂| = |z₁|·|z₂|",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.4-t2.2",
+           "title": "|z₁/z₂| = |z₁|/|z₂| if z₂ ≠ 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.4-t2.3",
+           "title": "z·z̄ = |z|²",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.4-t2.4",
+           "title": "|z₁ + z₂|² = |z₁|² + 2Re(z₁·z̄₂) + |z₂|²",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-23.4-t3",
+         "title": "Applications of these results",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.4-o1",
+         "text": "Define the modulus of a complex number z"
+        },
+        {
+         "id": "CM1-23.4-o2",
+         "text": "Prove the basic properties of the modulus"
+        },
+        {
+         "id": "CM1-23.4-o3",
+         "text": "Apply the basic properties of the modulus"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.5",
+       "code": "23.5",
+       "title": "The Argand diagram",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 43,
+        "end": 44
+       },
+       "notes": [
+        "One outcome prints \"r = 0\" where r > 0 appears to be intended."
+       ],
+       "topics": [
+        {
+         "id": "CM1-23.5-t1",
+         "title": "The Argand diagram",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t2",
+         "title": "Representing z = x + iy by the point (x, y)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t3",
+         "title": "Geometrical representations of z₁ + z₂, z₁ − z₂, z̄, λz, where λ ∈ ℝ",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t4",
+         "title": "Polar form of a non-zero complex number",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t5",
+         "title": "Definition of arg(z)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t6",
+         "title": "Definition of Arg z: the principal value θ of the argument, with −π < θ ≤ π",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t7",
+         "title": "Geometrical representation of",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-23.5-t7.1",
+           "title": "z₁·z₂ and z₁/z₂, z₂ ≠ 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.5-t7.2",
+           "title": "r(cos α + i sin α), where α ∈ ℝ, r > 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.5-t7.3",
+           "title": "(λz₁ + μz₂)/(λ + μ), where λ, μ ∈ ℝ and λ + μ ≠ 0",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-23.5-t8",
+         "title": "Proof of the triangle inequality |z₁ + z₂| ≤ |z₁| + |z₂|",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.5-t9",
+         "title": "Deduction of the reverse triangle inequality ||z₁| − |z₂|| ≤ |z₁ − z₂|",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.5-o1",
+         "text": "Represent a complex number on the Argand diagram"
+        },
+        {
+         "id": "CM1-23.5-o2",
+         "text": "Construct points representing z₁ + z₂, z̄ and λz, where λ ∈ ℝ"
+        },
+        {
+         "id": "CM1-23.5-o3",
+         "text": "Express a non-zero complex number in polar form z = r(cos θ + i sin θ), r > 0, θ ∈ ℝ"
+        },
+        {
+         "id": "CM1-23.5-o4",
+         "text": "Define the argument of a complex number"
+        },
+        {
+         "id": "CM1-23.5-o5",
+         "text": "Define the principal argument of a non-zero complex number"
+        },
+        {
+         "id": "CM1-23.5-o6",
+         "text": "Construct points representing z₁z₂ and z₁/z₂ in the Argand diagram"
+        },
+        {
+         "id": "CM1-23.5-o7",
+         "text": "Construct points representing r(cos α + i sin α)"
+        },
+        {
+         "id": "CM1-23.5-o8",
+         "text": "Construct points representing (λz₁ + μz₂)/(λ + μ), where λ, μ ∈ ℝ and λ + μ ≠ 0"
+        },
+        {
+         "id": "CM1-23.5-o9",
+         "text": "Prove the triangle inequality"
+        },
+        {
+         "id": "CM1-23.5-o10",
+         "text": "Deduce the reverse triangle inequality"
+        },
+        {
+         "id": "CM1-23.5-o11",
+         "text": "Use these inequalities to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.6",
+       "code": "23.6",
+       "title": "De Moivre's theorem",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 44,
+        "end": 44
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-23.6-t1",
+         "title": "State and prove De Moivre's theorem for a positive integral index",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-23.6-t2",
+         "title": "Elementary applications of De Moivre's theorem",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.6-o1",
+         "text": "State and prove De Moivre's theorem"
+        },
+        {
+         "id": "CM1-23.6-o2",
+         "text": "Solve problems involving elementary applications of De Moivre's theorem"
+        }
+       ]
+      },
+      {
+       "id": "CM1-23.7",
+       "code": "23.7",
+       "title": "Locus of a variable complex number",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 44,
+        "end": 44
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-23.7-t1",
+         "title": "Locus of",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-23.7-t1.1",
+           "title": "|z − z₀| = k and |z − z₀| ≤ k",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.7-t1.2",
+           "title": "Arg(z − z₀) = α and Arg(z − z₀) ≤ α, where −π ≤ α ≤ π and z₀ is fixed",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-23.7-t1.3",
+           "title": "|z − z₁| = |z − z₂|, where z₁ and z₂ are given distinct complex numbers",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-23.7-o1",
+         "text": "Sketch the locus of variable complex numbers in the Argand diagram"
+        },
+        {
+         "id": "CM1-23.7-o2",
+         "text": "Obtain the Cartesian equation of a locus"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U24",
+   "number": 24,
+   "title": "Permutations and combinations",
+   "periods": 14,
+   "notes": [
+    "The levels add up to 14 periods; the term table prints 15 and lists 24.5, which the detailed syllabus does not have."
+   ],
+   "competencies": [
+    {
+     "id": "CM1-C24",
+     "number": 24,
+     "statement": "Use permutations and combinations as models for sorting and arranging",
+     "levels": [
+      {
+       "id": "CM1-24.1",
+       "code": "24.1",
+       "title": "Factorial",
+       "periods": 1,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 45,
+        "end": 45
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-24.1-t1",
+         "title": "Definition of n!, the factorial of n, for n ∈ ℤ⁺ or n = 0",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-24.1-t1.1",
+           "title": "General form",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-24.1-t1.2",
+           "title": "Recursive relation",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-24.1-o1",
+         "text": "Define factorial"
+        },
+        {
+         "id": "CM1-24.1-o2",
+         "text": "State the recursive relation for factorials"
+        }
+       ]
+      },
+      {
+       "id": "CM1-24.2",
+       "code": "24.2",
+       "title": "Fundamental principle of counting",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 45,
+        "end": 45
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-24.2-t1",
+         "title": "Techniques based on the principles of counting",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-24.2-o1",
+         "text": "Explain the fundamental principle of counting"
+        }
+       ]
+      },
+      {
+       "id": "CM1-24.3",
+       "code": "24.3",
+       "title": "Permutations",
+       "periods": 6,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 45,
+        "end": 45
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-24.3-t1",
+         "title": "Permutations",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-24.3-t1.1",
+           "title": "Definition",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-24.3-t1.2",
+           "title": "The notation ⁿPᵣ and the formulae, where 0 ≤ r ≤ n",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-24.3-o1",
+         "text": "Define ⁿPᵣ and obtain the formulae for ⁿPᵣ"
+        },
+        {
+         "id": "CM1-24.3-o2",
+         "text": "Find the number of permutations of n different objects taken r at a time"
+        },
+        {
+         "id": "CM1-24.3-o3",
+         "text": "Find the number of permutations of different objects taken all at a time"
+        },
+        {
+         "id": "CM1-24.3-o4",
+         "text": "Find permutations of n objects that are not all different"
+        },
+        {
+         "id": "CM1-24.3-o5",
+         "text": "Find the number of permutations of n objects, not all different, taken r at a time"
+        }
+       ]
+      },
+      {
+       "id": "CM1-24.4",
+       "code": "24.4",
+       "title": "Combinations",
+       "periods": 5,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 46,
+        "end": 46
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-24.4-t1",
+         "title": "Combinations",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-24.4-t1.1",
+           "title": "Definition",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-24.4-t1.2",
+           "title": "Definition of ⁿCᵣ and its formula",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-24.4-t1.3",
+           "title": "Distinction between permutation and combination",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-24.4-o1",
+         "text": "Define combination"
+        },
+        {
+         "id": "CM1-24.4-o2",
+         "text": "Find the number of combinations of different objects taken r at a time (0 ≤ r ≤ n)"
+        },
+        {
+         "id": "CM1-24.4-o3",
+         "text": "Define ⁿCᵣ and find a formula for it"
+        },
+        {
+         "id": "CM1-24.4-o4",
+         "text": "Find the number of combinations of n objects, not all different, taken r at a time (0 ≤ r ≤ n)"
+        },
+        {
+         "id": "CM1-24.4-o5",
+         "text": "Explain the distinction between permutations and combinations"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U25",
+   "number": 25,
+   "title": "Matrices",
+   "periods": 14,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C25",
+     "number": 25,
+     "statement": "Manipulate matrices",
+     "levels": [
+      {
+       "id": "CM1-25.1",
+       "code": "25.1",
+       "title": "Basic properties of matrices",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 46,
+        "end": 46
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-25.1-t1",
+         "title": "Definition and notation",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.1-t1.1",
+           "title": "Elements, rows, columns",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t1.2",
+           "title": "Size of a matrix",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t1.3",
+           "title": "Row matrix, column matrix, square matrix, null matrix",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-25.1-t2",
+         "title": "Equality of two matrices",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-25.1-t3",
+         "title": "Meaning of λA, where λ is a scalar",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.1-t3.1",
+           "title": "Properties of the scalar product",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t3.2",
+           "title": "Definition of addition",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t3.3",
+           "title": "Compatibility for addition",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t3.4",
+           "title": "Properties of addition",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-25.1-t4",
+         "title": "Multiplication of matrices",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.1-t4.1",
+           "title": "Compatibility",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t4.2",
+           "title": "Definition of multiplication",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.1-t4.3",
+           "title": "Properties of multiplication",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-25.1-o1",
+         "text": "Define a matrix"
+        },
+        {
+         "id": "CM1-25.1-o2",
+         "text": "Define row matrices and column matrices"
+        },
+        {
+         "id": "CM1-25.1-o3",
+         "text": "Define the equality of matrices"
+        },
+        {
+         "id": "CM1-25.1-o4",
+         "text": "Define the multiplication of a matrix by a scalar"
+        },
+        {
+         "id": "CM1-25.1-o5",
+         "text": "State the compatibility condition for addition"
+        },
+        {
+         "id": "CM1-25.1-o6",
+         "text": "Use the addition of matrices to solve problems"
+        },
+        {
+         "id": "CM1-25.1-o7",
+         "text": "Define subtraction using addition and scalar multiplication"
+        },
+        {
+         "id": "CM1-25.1-o8",
+         "text": "State the compatibility condition for multiplication"
+        },
+        {
+         "id": "CM1-25.1-o9",
+         "text": "Define multiplication"
+        },
+        {
+         "id": "CM1-25.1-o10",
+         "text": "Use the properties of multiplication to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM1-25.2",
+       "code": "25.2",
+       "title": "Special square matrices",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 47,
+        "end": 47
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-25.2-t1",
+         "title": "Square matrices",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.2-t1.1",
+           "title": "Order of a square matrix",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.2-t1.2",
+           "title": "Identity, diagonal, symmetric and skew-symmetric matrices",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.2-t1.3",
+           "title": "Triangular matrices (upper, lower)",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-25.2-o1",
+         "text": "Identify the order of a square matrix"
+        },
+        {
+         "id": "CM1-25.2-o2",
+         "text": "Define special types of matrices"
+        }
+       ]
+      },
+      {
+       "id": "CM1-25.3",
+       "code": "25.3",
+       "title": "Transpose and inverse",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 47,
+        "end": 47
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-25.3-t1",
+         "title": "Transpose of a matrix",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.3-t1.1",
+           "title": "Definition and notation",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM1-25.3-t2",
+         "title": "Determinant of 2 × 2 matrices",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-25.3-t3",
+         "title": "Inverse of a matrix",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.3-t3.1",
+           "title": "Only for 2 × 2 matrices",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-25.3-o1",
+         "text": "Find the transpose of a matrix"
+        },
+        {
+         "id": "CM1-25.3-o2",
+         "text": "Find the determinant of 2 × 2 matrices"
+        },
+        {
+         "id": "CM1-25.3-o3",
+         "text": "Find the inverse of a 2 × 2 matrix"
+        }
+       ]
+      },
+      {
+       "id": "CM1-25.4",
+       "code": "25.4",
+       "title": "Solving simultaneous equations",
+       "periods": 6,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 47,
+        "end": 47
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-25.4-t1",
+         "title": "Solution of a pair of linear equations in two variables",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-25.4-t1.1",
+           "title": "Existence of a unique solution, infinitely many solutions or no solution, graphically and using the determinant",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-25.4-t1.2",
+           "title": "Solving simultaneous equations using matrices",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-25.4-o1",
+         "text": "Examine the solutions of a pair of linear equations"
+        },
+        {
+         "id": "CM1-25.4-o2",
+         "text": "Solve simultaneous equations using matrices"
+        },
+        {
+         "id": "CM1-25.4-o3",
+         "text": "Illustrate the solutions graphically"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U26",
+   "number": 26,
+   "title": "Equation of a circle",
+   "periods": 3,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C26",
+     "number": 26,
+     "statement": "Interpret the Cartesian equation of a circle",
+     "levels": [
+      {
+       "id": "CM1-26.1",
+       "code": "26.1",
+       "title": "Cartesian equation of a circle",
+       "periods": 3,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 48,
+        "end": 48
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-26.1-t1",
+         "title": "Description of a circle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-26.1-t2",
+         "title": "General equation of a circle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-26.1-t3",
+         "title": "Equation of a circle with two given points as the ends of a diameter",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-26.1-o1",
+         "text": "Define a circle as the locus of a point at a constant distance from a fixed point"
+        },
+        {
+         "id": "CM1-26.1-o2",
+         "text": "Find the equation of a circle with centre at the origin and a given radius"
+        },
+        {
+         "id": "CM1-26.1-o3",
+         "text": "Find the equation of a circle with a given centre and radius"
+        },
+        {
+         "id": "CM1-26.1-o4",
+         "text": "Interpret the general equation of a circle"
+        },
+        {
+         "id": "CM1-26.1-o5",
+         "text": "Find the equation of a circle given the end points of a diameter"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM1-U27",
+   "number": 27,
+   "title": "Properties of circles",
+   "periods": 12,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM1-C27",
+     "number": 27,
+     "statement": "Explore geometric properties of circles",
+     "levels": [
+      {
+       "id": "CM1-27.1",
+       "code": "27.1",
+       "title": "A line and a circle",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 48,
+        "end": 48
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-27.1-t1",
+         "title": "Conditions for a straight line to intersect, touch or not intersect a circle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-27.1-t2",
+         "title": "Equation of the tangent to a circle at a point on the circle",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-27.1-o1",
+         "text": "Discuss the position of a straight line with respect to a circle"
+        },
+        {
+         "id": "CM1-27.1-o2",
+         "text": "Obtain the equation of the tangent at a point on a circle"
+        }
+       ]
+      },
+      {
+       "id": "CM1-27.2",
+       "code": "27.2",
+       "title": "Tangents from an external point",
+       "periods": 3,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 48,
+        "end": 48
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-27.2-t1",
+         "title": "Equation of tangents to a circle from an external point",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-27.2-t2",
+         "title": "Length of tangents drawn from an external point",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM1-27.2-t3",
+         "title": "Equation of the chord of contact",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-27.2-o1",
+         "text": "Obtain the equation of the tangent drawn from an external point"
+        },
+        {
+         "id": "CM1-27.2-o2",
+         "text": "Obtain the length of the tangent from an external point"
+        },
+        {
+         "id": "CM1-27.2-o3",
+         "text": "Obtain the equation of the chord of contact"
+        }
+       ]
+      },
+      {
+       "id": "CM1-27.3",
+       "code": "27.3",
+       "title": "Circles through a line–circle intersection",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 49,
+        "end": 49
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-27.3-t1",
+         "title": "Equation of a circle through the points of intersection of a straight line and a circle",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-27.3-o1",
+         "text": "Interpret the equation S + λU = 0"
+        }
+       ]
+      },
+      {
+       "id": "CM1-27.4",
+       "code": "27.4",
+       "title": "Position of two circles",
+       "periods": 3,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 49,
+        "end": 49
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-27.4-t1",
+         "title": "Position of two circles",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM1-27.4-t1.1",
+           "title": "Intersection of two circles",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-27.4-t1.2",
+           "title": "Non-intersection of two circles",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-27.4-t1.3",
+           "title": "Two circles touching externally",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-27.4-t1.4",
+           "title": "Two circles touching internally",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM1-27.4-t1.5",
+           "title": "One circle lying within the other",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-27.4-o1",
+         "text": "Describe the condition for two circles to intersect or not intersect"
+        },
+        {
+         "id": "CM1-27.4-o2",
+         "text": "Describe the condition for two circles to touch externally or internally"
+        },
+        {
+         "id": "CM1-27.4-o3",
+         "text": "Describe the condition for one circle to lie within the other"
+        }
+       ]
+      },
+      {
+       "id": "CM1-27.5",
+       "code": "27.5",
+       "title": "Orthogonal circles",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 49,
+        "end": 49
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM1-27.5-t1",
+         "title": "Condition for two circles to intersect orthogonally",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM1-27.5-o1",
+         "text": "Find the condition for two circles to intersect orthogonally"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

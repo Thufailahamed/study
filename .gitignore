@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.open-next/
+.wrangler/
+.turbo/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env*
+.dev.vars*
+!.dev.vars.example
+.DS_Store
+apps/web/public/ocr/
+apps/web/.local-papers/
+
+# build output
+dist/
+
+# not part of the app
+nikkah-video/
+/*.mp4

@@ -1,0 +1,12 @@
+PHYSICS · DEMONSTRATION REVISION NOTE
+
+Displacement describes a change in position with direction.
+Average velocity = displacement ÷ elapsed time.
+Average speed = total distance ÷ elapsed time.
+
+Example
+A learner walks 10 m east and then 4 m west over 7 seconds.
+The total distance is 14 m and the displacement is 6 m east.
+The average speed is 2 m/s. The average velocity is about 0.86 m/s east.
+
+Original material for the local demonstration curriculum.

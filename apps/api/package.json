@@ -1,0 +1,26 @@
+{
+  "name": "@study/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --ip 127.0.0.1 --port 8787",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "wrangler d1 migrations apply DB --local",
+    "db:seed": "wrangler d1 execute DB --local --file ../../infrastructure/demo.sql"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "@hono/zod-openapi": "^1",
+    "zod": "^4",
+    "drizzle-orm": "^0.45",
+    "@study/database": "workspace:*",
+    "@study/auth": "workspace:*",
+    "@study/learning": "workspace:*",
+    "@study/ai": "workspace:*"
+  },
+  "devDependencies": {
+    "wrangler": "^4.148.0",
+    "@cloudflare/workers-types": "^4"
+  }
+}

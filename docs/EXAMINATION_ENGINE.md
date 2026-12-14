@@ -1,0 +1,9 @@
+# Examination engine
+
+A learner starts an attempt with an idempotency key. D1 atomically records a server deadline and snapshots each question, option, answer and explanation. Assessment-only questions are excluded from practice. The answer endpoint checks the learner, question, option range, attempt state and server deadline at write time. Submission is retry-safe and scores only stored answers. Opening an expired attempt finalizes it before results are shown. The browser refreshes the attempt when its estimated timer ends.
+
+The demo contains a four-question original checkpoint. The local catalogue also includes 2026 A/L Physics in English. Its 50 Paper I questions and 10 Paper II question numbers come from the supplied scan. Each question opens separately with the original wording, options, and figures as page crops. Questions 9 and 10 in Paper II each offer two alternatives. The [assessment manifest](../infrastructure/exam-archive/al-physics-en-2026.assessment.json) records the source hash and original PDF page for every crop.
+
+Paper I allows 120 minutes. Its results use the matching 2026 marking-sheet scan, with either listed option accepted for Question 39 and any selected option accepted for Questions 32 and 46. An unanswered question earns no mark in Luma. Paper II allows 10 minutes of read-only reading time followed by 180 minutes of writing. The server allows a maximum of four saved Part B questions and one variant per numbered response. Written responses and sketches remain available for self-review after submission. Untimed practice works one question at a time. [Paper I marking-sheet scan](https://www.alapiedu.com/Category/marking_hub/uploads/1788259157_output.pdf)
+
+Release schedules, accessibility adjustments, question randomization, offline autosave, rubrics, subjective marking and moderation are future work.

@@ -1,0 +1,137 @@
+{
+  "sourcePages": 26,
+  "markingPages": 35,
+  "markingSha256": "5eefa9c1e5fe340d700391c533081051f5e74e79b9079ef65a3b985b5a345d8b",
+  "papers": [
+    {
+      "id": "al-chemistry-en-2026-i",
+      "title": "2026 A/L Chemistry (English) · Paper I",
+      "minutes": 120,
+      "paper": {
+        "publisher": "Department of Examinations, Sri Lanka",
+        "code": "AL/2026/02/E-I",
+        "instructions": "Answer all 50 questions and select one option for each. Questions 31–40 use combinations of statements and questions 41–50 use assertion and explanation. Calculators are prohibited. The statement columns for Questions 41–50 read left to right. Paper constants are on PDF page 1 and the periodic table is on PDF page 10.",
+        "written": false,
+        "readingMinutes": 0,
+        "markingSource": "https://www.devsritha.com/documents/pastpapers/gceal/2026/GCE%20AL%20CHEM%20EM%202026%20MS.pdf#page=2",
+        "markingNote": "The available scan is marked “Amendments to be included.” Scores and self-review follow this copy.",
+        "pdfSource": {
+          "sha256": "16c48d6e16c11a43c70a327fd4362bc2256627de2e49097af4a269aa3a4b5eea",
+          "citation": "https://bookbeekid.com/wp-content/uploads/2026/09/2026-G.C.E-Advanced-Level-Examination-Chemistry-English-Medium.pdf",
+          "periodicTablePage": 10
+        },
+        "choiceGroups": [
+          {
+            "through": 40,
+            "labels": [
+              "Only (a) and (b)",
+              "Only (b) and (c)",
+              "Only (c) and (d)",
+              "Only (d) and (a)",
+              "Any other combination or number of correct statements"
+            ],
+            "from": 31
+          },
+          {
+            "through": 50,
+            "labels": [
+              "Both true. The second explains the first.",
+              "Both true. The second does not explain the first.",
+              "First true, second false",
+              "First false, second true",
+              "Both false"
+            ],
+            "from": 41
+          }
+        ],
+        "items": [
+          {"number": 1, "diagrams": [], "regions": [{"page": 1, "box": [0.047, 0.447, 0.945, 0.526]}], "accepted": [3], "choiceRegions": [{"page": 1, "box": [0.17, 0.493, 0.301, 0.508]}, {"page": 1, "box": [0.495, 0.493, 0.632, 0.508]}, {"page": 1, "box": [0.782, 0.493, 0.916, 0.508]}, {"page": 1, "box": [0.169, 0.509, 0.304, 0.525]}, {"page": 1, "box": [0.495, 0.509, 0.632, 0.525]}]},
+          {"number": 2, "diagrams": [], "regions": [{"page": 1, "box": [0.047, 0.533, 0.945, 0.738]}], "accepted": [2], "choiceRegions": [{"page": 1, "box": [0.173, 0.606, 0.747, 0.632]}, {"page": 1, "box": [0.173, 0.631, 0.747, 0.656]}, {"page": 1, "box": [0.173, 0.658, 0.747, 0.684]}, {"page": 1, "box": [0.173, 0.686, 0.747, 0.71]}, {"page": 1, "box": [0.173, 0.712, 0.747, 0.737]}]},
+          {"number": 3, "diagrams": [], "regions": [{"page": 1, "box": [0.047, 0.741, 0.945, 0.84]}], "accepted": [4], "choiceRegions": [{"page": 1, "box": [0.171, 0.76, 0.501, 0.775]}, {"page": 1, "box": [0.173, 0.776, 0.511, 0.79]}, {"page": 1, "box": [0.173, 0.79, 0.481, 0.807]}, {"page": 1, "box": [0.176, 0.807, 0.889, 0.821]}, {"page": 1, "box": [0.175, 0.822, 0.54, 0.839]}]},
+          {"number": 4, "diagrams": [], "regions": [{"page": 1, "box": [0.047, 0.845, 0.945, 0.945]}], "accepted": [1], "choiceRegions": [{"page": 1, "box": [0.173, 0.864, 0.924, 0.88]}, {"page": 1, "box": [0.173, 0.88, 0.924, 0.895]}, {"page": 1, "box": [0.176, 0.895, 0.81, 0.913]}, {"page": 1, "box": [0.173, 0.913, 0.658, 0.928]}, {"page": 1, "box": [0.173, 0.927, 0.923, 0.943]}]},
+          {"number": 5, "diagrams": [], "regions": [{"page": 2, "box": [0.047, 0.067, 0.945, 0.323]}], "accepted": [4], "choiceRegions": [{"page": 2, "box": [0.143, 0.302, 0.234, 0.322]}, {"page": 2, "box": [0.297, 0.302, 0.385, 0.322]}, {"page": 2, "box": [0.443, 0.302, 0.528, 0.322]}, {"page": 2, "box": [0.595, 0.302, 0.684, 0.322]}, {"page": 2, "box": [0.739, 0.302, 0.82, 0.322]}]},
+          {"number": 6, "diagrams": [], "regions": [{"page": 2, "box": [0.047, 0.324, 0.945, 0.427]}], "accepted": [1], "choiceRegions": [{"page": 2, "box": [0.141, 0.344, 0.875, 0.36]}, {"page": 2, "box": [0.141, 0.36, 0.72, 0.377]}, {"page": 2, "box": [0.141, 0.376, 0.743, 0.394]}, {"page": 2, "box": [0.142, 0.391, 0.893, 0.409]}, {"page": 2, "box": [0.141, 0.405, 0.846, 0.426]}]},
+          {"number": 7, "diagrams": [], "regions": [{"page": 2, "box": [0.047, 0.429, 0.945, 0.55]}], "accepted": [1], "choiceRegions": [{"page": 2, "box": [0.143, 0.53, 0.172, 0.549]}, {"page": 2, "box": [0.299, 0.53, 0.332, 0.549]}, {"page": 2, "box": [0.446, 0.53, 0.484, 0.549]}, {"page": 2, "box": [0.597, 0.53, 0.646, 0.549]}, {"page": 2, "box": [0.739, 0.53, 0.773, 0.549]}]},
+          {"number": 8, "diagrams": [], "regions": [{"page": 2, "box": [0.047, 0.553, 0.945, 0.777]}], "accepted": [0], "choiceRegions": [{"page": 2, "box": [0.145, 0.572, 0.895, 0.613]}, {"page": 2, "box": [0.145, 0.611, 0.895, 0.648]}, {"page": 2, "box": [0.145, 0.648, 0.895, 0.688]}, {"page": 2, "box": [0.145, 0.687, 0.895, 0.742]}, {"page": 2, "box": [0.145, 0.738, 0.895, 0.776]}]},
+          {"number": 9, "diagrams": [], "regions": [{"page": 2, "box": [0.047, 0.779, 0.945, 0.89]}], "accepted": [2], "choiceRegions": [{"page": 2, "box": [0.143, 0.798, 0.435, 0.815]}, {"page": 2, "box": [0.143, 0.814, 0.435, 0.831]}, {"page": 2, "box": [0.143, 0.83, 0.435, 0.847]}, {"page": 2, "box": [0.143, 0.846, 0.435, 0.863]}, {"page": 2, "box": [0.143, 0.862, 0.435, 0.88]}]},
+          {"number": 10, "diagrams": [], "regions": [{"page": 3, "box": [0.047, 0.069, 0.945, 0.452]}], "accepted": [4], "choiceRegions": [{"page": 3, "box": [0.173, 0.351, 0.915, 0.371]}, {"page": 3, "box": [0.173, 0.371, 0.915, 0.394]}, {"page": 3, "box": [0.173, 0.391, 0.915, 0.413]}, {"page": 3, "box": [0.173, 0.413, 0.915, 0.433]}, {"page": 3, "box": [0.173, 0.433, 0.915, 0.451]}]},
+          {"number": 11, "diagrams": [], "regions": [{"page": 3, "box": [0.047, 0.457, 0.945, 0.545]}], "accepted": [2], "choiceRegions": [{"page": 3, "box": [0.173, 0.524, 0.248, 0.544]}, {"page": 3, "box": [0.328, 0.524, 0.397, 0.544]}, {"page": 3, "box": [0.472, 0.524, 0.562, 0.544]}, {"page": 3, "box": [0.625, 0.524, 0.704, 0.544]}, {"page": 3, "box": [0.768, 0.524, 0.846, 0.544]}]},
+          {"number": 12, "diagrams": [], "regions": [{"page": 3, "box": [0.047, 0.547, 0.945, 0.67]}], "accepted": [3], "choiceRegions": [{"page": 3, "box": [0.172, 0.566, 0.923, 0.597]}, {"page": 3, "box": [0.172, 0.597, 0.924, 0.617]}, {"page": 3, "box": [0.17, 0.616, 0.411, 0.634]}, {"page": 3, "box": [0.172, 0.629, 0.624, 0.642]}, {"page": 3, "box": [0.173, 0.642, 0.68, 0.669]}]},
+          {"number": 13, "diagrams": [], "regions": [{"page": 3, "box": [0.047, 0.668, 0.945, 0.95]}], "accepted": [2], "choiceRegions": [{"page": 3, "box": [0.149, 0.709, 0.393, 0.829]}, {"page": 3, "box": [0.402, 0.709, 0.648, 0.829]}, {"page": 3, "box": [0.658, 0.709, 0.903, 0.829]}, {"page": 3, "box": [0.149, 0.829, 0.393, 0.948]}, {"page": 3, "box": [0.402, 0.829, 0.649, 0.948]}]},
+          {"number": 14, "diagrams": [], "regions": [{"page": 4, "box": [0.047, 0.064, 0.945, 0.473]}], "accepted": [1], "choiceRegions": [{"page": 4, "box": [0.1, 0.223, 0.37, 0.347]}, {"page": 4, "box": [0.358, 0.223, 0.626, 0.347]}, {"page": 4, "box": [0.618, 0.223, 0.885, 0.347]}, {"page": 4, "box": [0.101, 0.348, 0.37, 0.472]}, {"page": 4, "box": [0.358, 0.348, 0.63, 0.472]}]},
+          {"number": 15, "diagrams": [], "regions": [{"page": 4, "box": [0.047, 0.481, 0.945, 0.776]}], "accepted": [3], "choiceRegions": [{"page": 4, "box": [0.145, 0.576, 0.489, 0.643]}, {"page": 4, "box": [0.546, 0.576, 0.9, 0.643]}, {"page": 4, "box": [0.144, 0.644, 0.515, 0.71]}, {"page": 4, "box": [0.54, 0.644, 0.89, 0.71]}, {"page": 4, "box": [0.144, 0.712, 0.518, 0.775]}]},
+          {"number": 16, "diagrams": [], "regions": [{"page": 4, "box": [0.047, 0.778, 0.945, 0.945]}], "accepted": [2], "choiceRegions": [{"page": 4, "box": [0.173, 0.853, 0.382, 0.87]}, {"page": 4, "box": [0.173, 0.872, 0.382, 0.887]}, {"page": 4, "box": [0.173, 0.886, 0.382, 0.905]}, {"page": 4, "box": [0.173, 0.905, 0.416, 0.921]}, {"page": 4, "box": [0.173, 0.922, 0.416, 0.94]}]},
+          {"number": 17, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.07, 0.945, 0.152]}], "accepted": [2], "choiceRegions": [{"page": 5, "box": [0.162, 0.134, 0.189, 0.151]}, {"page": 5, "box": [0.321, 0.134, 0.346, 0.151]}, {"page": 5, "box": [0.465, 0.134, 0.505, 0.151]}, {"page": 5, "box": [0.619, 0.134, 0.657, 0.151]}, {"page": 5, "box": [0.763, 0.134, 0.797, 0.151]}]},
+          {"number": 18, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.158, 0.945, 0.29]}], "accepted": [0], "choiceRegions": [{"page": 5, "box": [0.165, 0.271, 0.23, 0.289]}, {"page": 5, "box": [0.321, 0.271, 0.406, 0.289]}, {"page": 5, "box": [0.467, 0.271, 0.545, 0.289]}, {"page": 5, "box": [0.622, 0.271, 0.71, 0.289]}, {"page": 5, "box": [0.763, 0.271, 0.82, 0.289]}]},
+          {"number": 19, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.294, 0.945, 0.355]}], "accepted": [3], "choiceRegions": [{"page": 5, "box": [0.164, 0.332, 0.229, 0.354]}, {"page": 5, "box": [0.321, 0.332, 0.399, 0.354]}, {"page": 5, "box": [0.438, 0.332, 0.552, 0.354]}, {"page": 5, "box": [0.617, 0.332, 0.692, 0.354]}, {"page": 5, "box": [0.766, 0.332, 0.847, 0.354]}]},
+          {"number": 20, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.356, 0.945, 0.635]}], "accepted": [1], "choiceRegions": [{"page": 5, "box": [0.167, 0.47, 0.362, 0.548]}, {"page": 5, "box": [0.431, 0.47, 0.606, 0.548]}, {"page": 5, "box": [0.689, 0.47, 0.87, 0.548]}, {"page": 5, "box": [0.172, 0.557, 0.338, 0.634]}, {"page": 5, "box": [0.43, 0.557, 0.62, 0.634]}]},
+          {"number": 21, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.644, 0.945, 0.744]}], "accepted": [3], "choiceRegions": [{"page": 5, "box": [0.169, 0.725, 0.217, 0.743]}, {"page": 5, "box": [0.325, 0.725, 0.373, 0.743]}, {"page": 5, "box": [0.474, 0.725, 0.522, 0.743]}, {"page": 5, "box": [0.622, 0.725, 0.675, 0.743]}, {"page": 5, "box": [0.766, 0.725, 0.815, 0.743]}]},
+          {"number": 22, "diagrams": [], "regions": [{"page": 5, "box": [0.047, 0.747, 0.945, 0.948]}], "accepted": [1], "choiceRegions": [{"page": 5, "box": [0.169, 0.833, 0.915, 0.852]}, {"page": 5, "box": [0.169, 0.857, 0.915, 0.879]}, {"page": 5, "box": [0.169, 0.882, 0.915, 0.902]}, {"page": 5, "box": [0.169, 0.905, 0.915, 0.924]}, {"page": 5, "box": [0.169, 0.928, 0.915, 0.947]}]},
+          {"number": 23, "diagrams": [], "regions": [{"page": 6, "box": [0.047, 0.069, 0.945, 0.204]}], "accepted": [2], "choiceRegions": [{"page": 6, "box": [0.143, 0.185, 0.258, 0.203]}, {"page": 6, "box": [0.299, 0.185, 0.408, 0.203]}, {"page": 6, "box": [0.452, 0.185, 0.553, 0.203]}, {"page": 6, "box": [0.606, 0.185, 0.699, 0.203]}, {"page": 6, "box": [0.752, 0.185, 0.843, 0.203]}]},
+          {"number": 24, "diagrams": [], "regions": [{"page": 6, "box": [0.047, 0.207, 0.945, 0.447]}], "accepted": [0], "choiceRegions": [{"page": 6, "box": [0.145, 0.34, 0.919, 0.364]}, {"page": 6, "box": [0.145, 0.366, 0.919, 0.384]}, {"page": 6, "box": [0.145, 0.384, 0.919, 0.406]}, {"page": 6, "box": [0.145, 0.402, 0.919, 0.425]}, {"page": 6, "box": [0.145, 0.421, 0.919, 0.446]}]},
+          {"number": 25, "diagrams": [], "regions": [{"page": 6, "box": [0.047, 0.45, 0.945, 0.683]}], "accepted": [2], "choiceRegions": [{"page": 6, "box": [0.146, 0.468, 0.897, 0.519]}, {"page": 6, "box": [0.146, 0.518, 0.897, 0.565]}, {"page": 6, "box": [0.146, 0.566, 0.897, 0.599]}, {"page": 6, "box": [0.146, 0.599, 0.897, 0.649]}, {"page": 6, "box": [0.146, 0.648, 0.897, 0.682]}]},
+          {"number": 26, "diagrams": [], "regions": [{"page": 6, "box": [0.047, 0.687, 0.945, 0.872]}], "accepted": [1], "choiceRegions": [{"page": 6, "box": [0.168, 0.785, 0.424, 0.802]}, {"page": 6, "box": [0.168, 0.803, 0.39, 0.819]}, {"page": 6, "box": [0.168, 0.819, 0.39, 0.835]}, {"page": 6, "box": [0.168, 0.837, 0.39, 0.853]}, {"page": 6, "box": [0.168, 0.854, 0.39, 0.871]}]},
+          {"number": 27, "diagrams": [], "regions": [{"page": 6, "box": [0.047, 0.874, 0.945, 0.945]}], "accepted": [3], "choiceRegions": [{"page": 6, "box": [0.147, 0.913, 0.18, 0.932]}, {"page": 6, "box": [0.305, 0.913, 0.338, 0.932]}, {"page": 6, "box": [0.451, 0.913, 0.484, 0.932]}, {"page": 6, "box": [0.602, 0.913, 0.635, 0.932]}, {"page": 6, "box": [0.745, 0.913, 0.775, 0.932]}]},
+          {"number": 28, "diagrams": [], "regions": [{"page": 7, "box": [0.047, 0.064, 0.945, 0.312]}], "accepted": [4], "choiceRegions": [{"page": 7, "box": [0.149, 0.227, 0.838, 0.247]}, {"page": 7, "box": [0.149, 0.245, 0.358, 0.262]}, {"page": 7, "box": [0.154, 0.262, 0.357, 0.276]}, {"page": 7, "box": [0.152, 0.276, 0.669, 0.292]}, {"page": 7, "box": [0.151, 0.292, 0.436, 0.311]}]},
+          {"number": 29, "diagrams": [], "regions": [{"page": 7, "box": [0.047, 0.315, 0.945, 0.385]}], "accepted": [4], "choiceRegions": [{"page": 7, "box": [0.151, 0.364, 0.192, 0.384]}, {"page": 7, "box": [0.309, 0.364, 0.35, 0.384]}, {"page": 7, "box": [0.457, 0.364, 0.512, 0.384]}, {"page": 7, "box": [0.608, 0.364, 0.661, 0.384]}, {"page": 7, "box": [0.75, 0.364, 0.802, 0.384]}]},
+          {"number": 30, "diagrams": [], "regions": [{"page": 7, "box": [0.047, 0.388, 0.945, 0.475]}], "accepted": [1], "choiceRegions": [{"page": 7, "box": [0.155, 0.454, 0.205, 0.474]}, {"page": 7, "box": [0.31, 0.454, 0.363, 0.474]}, {"page": 7, "box": [0.458, 0.454, 0.509, 0.474]}, {"page": 7, "box": [0.61, 0.454, 0.663, 0.474]}, {"page": 7, "box": [0.751, 0.454, 0.803, 0.474]}]},
+          {"number": 31, "diagrams": [], "regions": [{"page": 7, "box": [0.047, 0.7, 0.945, 0.792]}], "accepted": [3]},
+          {"number": 32, "diagrams": [], "regions": [{"page": 7, "box": [0.047, 0.799, 0.945, 0.938]}], "accepted": [3]},
+          {"number": 33, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.066, 0.945, 0.171]}], "accepted": [2]},
+          {"number": 34, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.176, 0.945, 0.274]}], "accepted": [0]},
+          {"number": 35, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.28, 0.945, 0.489]}], "accepted": [4]},
+          {"number": 36, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.491, 0.945, 0.591]}], "accepted": [4]},
+          {"number": 37, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.593, 0.945, 0.708]}], "accepted": [4]},
+          {"number": 38, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.712, 0.945, 0.858]}], "accepted": [4]},
+          {"number": 39, "diagrams": [], "regions": [{"page": 8, "box": [0.047, 0.862, 0.945, 0.947]}], "accepted": [1]},
+          {"number": 40, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.067, 0.945, 0.176]}], "accepted": [4]},
+          {"number": 41, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.384, 0.945, 0.438]}], "accepted": [0, 2, 3, 4]},
+          {"number": 42, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.431, 0.945, 0.504]}], "accepted": [2]},
+          {"number": 43, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.497, 0.945, 0.54]}], "accepted": [1]},
+          {"number": 44, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.533, 0.945, 0.566]}], "accepted": [0]},
+          {"number": 45, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.56, 0.945, 0.62]}], "accepted": [1]},
+          {"number": 46, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.613, 0.945, 0.673]}], "accepted": [3]},
+          {"number": 47, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.666, 0.945, 0.725]}], "accepted": [0]},
+          {"number": 48, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.719, 0.945, 0.797]}], "accepted": [4]},
+          {"number": 49, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.79, 0.945, 0.834]}], "accepted": [0]},
+          {"number": 50, "diagrams": [], "regions": [{"page": 9, "box": [0.047, 0.827, 0.945, 0.871]}], "accepted": [0]}
+        ]
+      }
+    },
+    {
+      "id": "al-chemistry-en-2026-ii",
+      "title": "2026 A/L Chemistry (English) · Paper II",
+      "minutes": 180,
+      "paper": {
+        "publisher": "Department of Examinations, Sri Lanka",
+        "code": "AL/2026/02/E-II",
+        "instructions": "Answer all four questions in Part A, two of the three questions in Part B and two of the three questions in Part C. Calculators are prohibited. R = 8.314 J mol⁻¹ K⁻¹ and Nₐ = 6.022 × 10²³ mol⁻¹. Use the additional reading time to plan your answers.",
+        "written": true,
+        "readingMinutes": 10,
+        "markingSource": "https://www.devsritha.com/documents/pastpapers/gceal/2026/GCE%20AL%20CHEM%20EM%202026%20MS.pdf#page=3",
+        "markingNote": "The available scan is marked “Amendments to be included.” Scores and self-review follow this copy.",
+        "pdfSource": {
+          "sha256": "16c48d6e16c11a43c70a327fd4362bc2256627de2e49097af4a269aa3a4b5eea",
+          "citation": "https://bookbeekid.com/wp-content/uploads/2026/09/2026-G.C.E-Advanced-Level-Examination-Chemistry-English-Medium.pdf",
+          "periodicTablePage": 26
+        },
+        "essayLimits": {
+          "B": 2,
+          "C": 2
+        },
+        "items": [
+          {"number": 1, "section": "A", "diagrams": [], "regions": [{"page": 12, "box": [0.044, 0.111, 0.89, 0.934]}, {"page": 13, "box": [0.044, 0.062, 0.865, 0.415]}], "solutionPage": 4, "answerParts": [["a", ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]], ["b", ["i", "ii"]], ["c", ["i", "ii"]], ["d", ["I", "II", "III"]]]},
+          {"number": 2, "section": "A", "diagrams": [], "regions": [{"page": 13, "box": [0.044, 0.422, 0.865, 0.93]}, {"page": 14, "box": [0.044, 0.062, 0.89, 0.932]}], "solutionPage": 5, "answerParts": [["a", ["i", "ii", "iii"]], ["b", ["i", "ii", "iii"]], ["c", ["i", "ii"]], ["d", ["i", "ii"]]]},
+          {"number": 3, "section": "A", "diagrams": [], "regions": [{"page": 15, "box": [0.044, 0.064, 0.89, 0.93]}, {"page": 16, "box": [0.044, 0.06, 0.89, 0.928]}, {"page": 17, "box": [0.044, 0.073, 0.865, 0.252]}], "solutionPage": 7, "answerParts": [["i", []], ["ii", []], ["iii", []], ["iv", []], ["v", []], ["vi", []], ["vii", []], ["viii", []]]},
+          {"number": 4, "section": "A", "diagrams": [], "regions": [{"page": 17, "box": [0.044, 0.26, 0.865, 0.858]}, {"page": 18, "box": [0.044, 0.062, 0.89, 0.891]}], "solutionPage": 10, "answerParts": [["a", ["i", "ii", "iii"]], ["b", ["i", "ii", "iii", "iv"]], ["c", ["i", "ii"]]]},
+          {"number": 5, "section": "B", "diagrams": [], "regions": [{"page": 19, "box": [0.047, 0.309, 0.945, 0.929]}, {"page": 20, "box": [0.047, 0.059, 0.945, 0.17]}], "solutionPage": 12, "answerParts": [["a", ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]], ["b", ["i", "ii", "iii"]]]},
+          {"number": 6, "section": "B", "diagrams": [], "regions": [{"page": 20, "box": [0.047, 0.172, 0.945, 0.854]}], "solutionPage": 16, "answerParts": [["a", ["i", "ii", "iii", "iv"]], ["b", ["i", "ii"]], ["c", ["i", "ii"]]]},
+          {"number": 7, "section": "B", "diagrams": [], "regions": [{"page": 21, "box": [0.047, 0.061, 0.945, 0.906]}], "solutionPage": 20, "answerParts": [["a", ["i", "ii", "iii", "iv", "v"]], ["b", ["i", "ii", "iii"]], ["c", ["i", "ii", "iii"]]]},
+          {"number": 8, "section": "C", "diagrams": [], "regions": [{"page": 22, "box": [0.047, 0.123, 0.945, 0.818]}], "solutionPage": 24, "answerParts": [["a", []], ["b", ["i", "ii", "iii"]], ["c", ["i", "ii"]], ["d", ["i", "ii"]]]},
+          {"number": 9, "section": "C", "diagrams": [], "regions": [{"page": 23, "box": [0.047, 0.066, 0.945, 0.927]}], "solutionPage": 27, "answerParts": [["a", []], ["b", ["i", "ii", "iii", "iv"]]]},
+          {"number": 10, "section": "C", "diagrams": [], "regions": [{"page": 24, "box": [0.047, 0.057, 0.945, 0.915]}, {"page": 25, "box": [0.047, 0.067, 0.945, 0.255]}], "solutionPage": 32, "answerParts": [["a", ["i", "ii", "iii", "iv", "v", "vi"]], ["b", ["i", "ii", "iii"]], ["c", ["i", "ii", "iii", "iv"]]]}
+        ]
+      }
+    }
+  ]
+}

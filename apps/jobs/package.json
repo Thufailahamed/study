@@ -1,0 +1,1 @@
+{"name":"@study/jobs","private":true,"type":"module","scripts":{"build":"wrangler deploy --dry-run --outdir dist","typecheck":"tsc --noEmit"},"devDependencies":{"wrangler":"^4.148.0","@cloudflare/workers-types":"^4"}}

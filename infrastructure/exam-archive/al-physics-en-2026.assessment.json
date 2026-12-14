@@ -1,0 +1,2578 @@
+{
+  "sourceSha256": "15577e4804977839643b0f0b82ec6ef0f1e0877fedd8653c51254d4ddf0ddea3",
+  "sourcePages": 26,
+  "papers": [
+    {
+      "id": "al-physics-en-2026-i",
+      "title": "2026 A/L Physics (English) · Paper I",
+      "minutes": 120,
+      "paper": {
+        "publisher": "Department of Examinations, Sri Lanka",
+        "code": "AL/2026/01/E-I",
+        "instructions": "Answer all 50 questions. Choose one option for each question. Use g = 10 m s⁻² where required. Calculators are prohibited.",
+        "written": false,
+        "readingMinutes": 0,
+        "markingSource": "https://www.alapiedu.com/Category/marking_hub/uploads/1788259157_output.pdf",
+        "items": [
+          {
+            "number": 1,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-01-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Check the dimensions of each pair using Mass ($M$), Length ($L$), and Time ($T$):\n\n1. **Stress and pressure:**\n$$\\text{Stress} = \\frac{\\text{Force}}{\\text{Area}} = \\frac{[MLT^{-2}]}{[L^2]} = [ML^{-1}T^{-2}]$$\n$$\\text{Pressure} = \\frac{\\text{Force}}{\\text{Area}} = [ML^{-1}T^{-2}] \\quad \\text{(Same)}$$\n2. **Momentum and impulse:**\n$$\\text{Momentum} = mv = [MLT^{-1}]$$\n$$\\text{Impulse} = F\\Delta t = [MLT^{-2}][T] = [MLT^{-1}] \\quad \\text{(Same)}$$\n3. **Force and surface tension:**\n$$\\text{Force} = ma = [MLT^{-2}]$$\n$$\\text{Surface tension} = \\frac{\\text{Force}}{\\text{Length}} = \\frac{[MLT^{-2}]}{[L]} = [MT^{-2}] \\quad \\text{(Different!)}$$\n4. **Speed and velocity:** Both are distance/displacement per unit time $\\rightarrow [LT^{-1}]$ (Same).\n5. **Work and energy:** Both have dimensions of $\\text{Force} \\times \\text{distance} \\rightarrow [ML^2T^{-2}]$ (Same).\n\nTherefore, **Option 3 (Force and surface tension)** do not have similar dimensions.",
+            "transcription": {
+              "paragraphs": [
+                "Which of the following pairs does not have similar dimensions?"
+              ],
+              "choices": [
+                {
+                  "text": "Stress and pressure"
+                },
+                {
+                  "text": "Momentum and impulse"
+                },
+                {
+                  "text": "Force and surface tension"
+                },
+                {
+                  "text": "Speed and velocity"
+                },
+                {
+                  "text": "Work and energy"
+                }
+              ]
+            }
+          },
+          {
+            "number": 2,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-02-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Find the main scale division (MSD):** $1\\text{ cm}$ on the main scale is divided into $10$ equal parts, so:\n$$1\\text{ MSD} = \\frac{1\\text{ cm}}{10} = 0.1\\text{ cm}$$\n2. **Find the least count (LC):** Between every numbered mark ($0, 1, 2, \\dots, 10$) on the Vernier scale there is a half-division, giving **$20$ Vernier scale divisions (VSD)** in total. These $20\\text{ VSD}$ span $19\\text{ MSD}$ ($1.9\\text{ cm}$):\n$$1\\text{ VSD} = \\frac{1.9\\text{ cm}}{20} = 0.095\\text{ cm}$$\n$$\\text{Least count} = 1\\text{ MSD} - 1\\text{ VSD} = 0.1\\text{ cm} - 0.095\\text{ cm} = 0.005\\text{ cm}$$\n3. **Read the main scale (MSR):** The $0$ mark of the Vernier lies just past $1.2\\text{ cm}$, so $\\text{MSR} = 1.2\\text{ cm}$.\n4. **Read the Vernier scale (VSR):** The mark labelled **$6$** aligns with a main scale mark. Since each numbered step has $2$ divisions, mark $6$ is the $6 \\times 2 = 12\\text{th}$ Vernier division:\n$$\\text{VSR} = 12 \\times 0.005\\text{ cm} = 0.060\\text{ cm}$$\n5. **Total length (zero error $= 0$):**\n$$\\text{Length} = \\text{MSR} + \\text{VSR} = 1.2\\text{ cm} + 0.060\\text{ cm} = 1.260\\text{ cm}$$\n\nTherefore, **Option 4 ($1.260\\text{ cm}$ and $0.005\\text{ cm}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "The diagram shows a reading of a certain length taken using a Vernier caliper. What are the measured length and the least count of the instrument, respectively? The Vernier caliper has no zero error."
+              ],
+              "choices": [
+                {
+                  "text": "1.206 cm and 0.001 cm"
+                },
+                {
+                  "text": "1.206 cm and 0.005 cm"
+                },
+                {
+                  "text": "1.260 cm and 0.001 cm"
+                },
+                {
+                  "text": "1.260 cm and 0.005 cm"
+                },
+                {
+                  "text": "1.260 cm and 0.010 cm"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-02-01-figure-1.webp",
+                  "page": 1,
+                  "alt": "Vernier caliper. The vernier zero is between 1.2 and 1.3 cm on the main scale. The sixth vernier division aligns with a main-scale tick."
+                }
+              ]
+            }
+          },
+          {
+            "number": 3,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-03-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "1. **Find the common acceleration of both blocks:** Treat both blocks together as one system of total mass $M = 6\\text{ kg} + 4\\text{ kg} = 10\\text{ kg}$. Since the surface is frictionless, the net external horizontal force is $5\\text{ N}$:\n$$a = \\frac{F_{\\text{net}}}{M} = \\frac{5\\text{ N}}{10\\text{ kg}} = 0.5\\text{ m s}^{-2}$$\n2. **Find the force on the lighter ($4\\text{ kg}$) block:** The only horizontal force pushing the $4\\text{ kg}$ block forward is the contact force $R$ from the $6\\text{ kg}$ block. Applying $F = ma$ to the $4\\text{ kg}$ block alone:\n$$R = m \\cdot a = 4\\text{ kg} \\times 0.5\\text{ m s}^{-2} = 2\\text{ N}$$\n\nTherefore, **Option 2 ($2\\text{ N}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "As shown in the figure, two blocks of mass 4 kg and 6 kg are placed in contact with each other on a frictionless horizontal surface. If a horizontal force of 5 N is applied on the heavier mass so that the system moves together, what is the magnitude of the force acting on the lighter mass?"
+              ],
+              "choices": [
+                {
+                  "text": "1 N"
+                },
+                {
+                  "text": "2 N"
+                },
+                {
+                  "text": "3 N"
+                },
+                {
+                  "text": "4 N"
+                },
+                {
+                  "text": "5 N"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-03-01-figure-1.webp",
+                  "page": 1,
+                  "alt": "On a horizontal surface, a 6 kg block touches a 4 kg block to its right. A 5 N arrow points right into the 6 kg block."
+                }
+              ]
+            }
+          },
+          {
+            "number": 4,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-04-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "The speed of sound in an ideal gas is given by:\n$$v = \\sqrt{\\frac{\\gamma P}{\\rho}} = \\sqrt{\\frac{\\gamma R T}{M}}$$\n\n- **Effect of temperature:** Since $v \\propto \\sqrt{T}$, the speed of sound *increases* with temperature $\\rightarrow$ (1) is false.\n- **Effect of pressure:** At constant temperature, increasing $P$ increases $\\rho$ in the same ratio ($\\frac{P}{\\rho} = \\frac{RT}{M} = \\text{constant}$), so $v$ is *independent* of pressure $\\rightarrow$ (2) and (3) are false.\n- **Effect of humidity:** Water vapour ($\\text{H}_2\\text{O}$, $M = 18\\text{ g mol}^{-1}$) is lighter than dry air (mainly $\\text{N}_2$ and $\\text{O}_2$, average $M \\approx 29\\text{ g mol}^{-1}$). Higher humidity lowers the average molar mass $M$ (and density $\\rho$). Since $v \\propto \\frac{1}{\\sqrt{M}}$, the speed of sound **increases** with increasing humidity.\n\nTherefore, **Option 5** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Speed of sound in air"
+              ],
+              "choices": [
+                {
+                  "text": "Is independent of temperature."
+                },
+                {
+                  "text": "Increases with increasing pressure."
+                },
+                {
+                  "text": "Decreases with increasing pressure."
+                },
+                {
+                  "text": "Decreases with increasing humidity."
+                },
+                {
+                  "text": "Increases with increasing humidity."
+                }
+              ]
+            }
+          },
+          {
+            "number": 5,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-05-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "In simple harmonic motion (SHM), total mechanical energy is conserved and equals the maximum kinetic or potential energy:\n$$E = \\frac{1}{2} m \\omega^2 A^2 = 2\\pi^2 m f^2 A^2$$\nwhere $m$ is mass, $\\omega = 2\\pi f$ is angular frequency, $f$ is frequency, and $A$ is amplitude.\n\n- From this formula, $E \\propto A^2$ (directly proportional to the **square of the amplitude**).\n- Note that $E \\propto f^2$ (not $f$), and velocity $v$ varies throughout the oscillation while total energy $E$ stays constant.\n\nTherefore, **Option 4 (Square of the amplitude)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "The total energy of a particle undergoing simple harmonic motion is directly proportional to its"
+              ],
+              "choices": [
+                {
+                  "text": "Velocity."
+                },
+                {
+                  "text": "Square of the velocity."
+                },
+                {
+                  "text": "Amplitude."
+                },
+                {
+                  "text": "Square of the amplitude."
+                },
+                {
+                  "text": "Frequency."
+                }
+              ]
+            }
+          },
+          {
+            "number": 6,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-06-01.webp",
+                "page": 1
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "In the Standard Model of particle physics, there are **$6$** types (flavours) of quarks, grouped into three generations:\n\n1. **Up ($u$)** and **Down ($d$)**\n2. **Charm ($c$)** and **Strange ($s$)**\n3. **Top ($t$)** and **Bottom ($b$)**\n\nTherefore, **Option 5 ($6$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "How many types of quarks exist?"
+              ],
+              "choices": [
+                {
+                  "text": "2"
+                },
+                {
+                  "text": "3"
+                },
+                {
+                  "text": "4"
+                },
+                {
+                  "text": "5"
+                },
+                {
+                  "text": "6"
+                }
+              ]
+            }
+          },
+          {
+            "number": 7,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-07-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "By the **principle of superposition**, the resultant displacement at any point is the algebraic sum $y = y_1 + y_2$.\n\n- **Right-moving wave:** A positive rectangular pulse ($+h$) extending from $C$ through $B$ to $A$.\n- **Left-moving wave:** A positive pulse ($+h$) of width $CB$ just to the **left** of $O$, and a negative pulse ($-h$) of width $CB$ just to the **right** of $O$.\n\nWhen point $O$ reaches point $C$:\n\n1. **Before $C$ (left of $C$):** $0 + (+h) = +h$ (positive).\n2. **From $C$ to $B$:** $(+h) + (-h) = 0$ (zero, flat line).\n3. **From $B$ to $A$:** $(+h) + 0 = +h$ (positive).\n\nThis matches diagram (4) — **Option 4**.",
+            "transcription": {
+              "paragraphs": [
+                "The two waveforms shown in the figure are travelling in opposite directions in a medium along the same plane. What is the shape of the resultant waveform when point O reaches point C?"
+              ],
+              "choices": [
+                {
+                  "text": "Positive before C, negative from C to B, positive from B to A.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-07-02-choice-1.webp",
+                    "page": 2
+                  }
+                },
+                {
+                  "text": "Positive before C, zero from C to B, negative from B to A.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-07-02-choice-2.webp",
+                    "page": 2
+                  }
+                },
+                {
+                  "text": "Positive before C and from C to B, negative from B to A.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-07-02-choice-3.webp",
+                    "page": 2
+                  }
+                },
+                {
+                  "text": "Positive before C, zero from C to B, positive from B to A.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-07-02-choice-4.webp",
+                    "page": 2
+                  }
+                },
+                {
+                  "text": "Positive across the three intervals before C, from C to B, and from B to A.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-07-02-choice-5.webp",
+                    "page": 2
+                  }
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-07-02-figure-1.webp",
+                  "page": 2,
+                  "alt": "A positive rectangular pulse extends from C through B to A and moves right. Another waveform moves left with one equally high positive rectangle immediately before O and one equally deep negative rectangle immediately after O. Each rectangle is the length of C to B."
+                }
+              ]
+            }
+          },
+          {
+            "number": 8,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-08-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "The e.m.f. ($E$) of a cell is the potential difference across its terminals **when no current is drawn** ($V = E - Ir$, so $V = E$ only when $I = 0$).\n\n- A **potentiometer** uses a **null-deflection method**: at the balance point, the galvanometer reads zero, meaning **zero current** flows through the test cell. With $I = 0$, there is no potential drop $Ir$ across the cell's internal resistance, so it measures $E$ accurately.\n- A **non-ideal voltmeter** draws a small current $I$, giving $V = E - Ir < E$. A **meter bridge** measures resistance, a **galvanometer** detects small currents, and an **ammeter** measures current.\n\nTherefore, **Option 5 (Potentiometer)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Which of the following is the suitable device for most accurate measurement of an e.m.f. of a cell?"
+              ],
+              "choices": [
+                {
+                  "text": "Meter Bridge"
+                },
+                {
+                  "text": "Non-ideal voltmeter"
+                },
+                {
+                  "text": "Galvanometer"
+                },
+                {
+                  "text": "Ammeter"
+                },
+                {
+                  "text": "Potentiometer"
+                }
+              ]
+            }
+          },
+          {
+            "number": 9,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-09-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Write the two kinetic energy expressions:**\n$$K_{\\text{trans}} = \\frac{1}{2} M v^2, \\qquad K_{\\text{rot}} = \\frac{1}{2} I \\omega^2$$\n2. **Use the no-slipping condition ($v = R\\omega \\Rightarrow \\omega = \\frac{v}{R}$) and $I = \\frac{2}{5}MR^2$:**\n$$K_{\\text{rot}} = \\frac{1}{2} \\left(\\frac{2}{5} M R^2\\right)\\left(\\frac{v}{R}\\right)^2 = \\frac{1}{5} M v^2$$\n3. **Take the ratio:**\n$$\\frac{K_{\\text{trans}}}{K_{\\text{rot}}} = \\frac{\\frac{1}{2} M v^2}{\\frac{1}{5} M v^2} = \\frac{1/2}{1/5} = \\frac{5}{2}$$\n\nTherefore, **Option 4 ($5/2$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A uniform solid sphere starts from rest and rolls along an inclined plane without slipping. The moment of inertia I of a uniform solid sphere of mass M and radius R rotating about an axis through the centre is I = (2/5)MR². What is the ratio of the translational kinetic energy of the sphere to its rotational kinetic energy?"
+              ],
+              "choices": [
+                {
+                  "text": "2/5"
+                },
+                {
+                  "text": "1/2"
+                },
+                {
+                  "text": "1"
+                },
+                {
+                  "text": "5/2"
+                },
+                {
+                  "text": "4"
+                }
+              ]
+            }
+          },
+          {
+            "number": 10,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-10-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "- **(A) False:** An equipotential surface has constant electric **potential** ($V$), not necessarily constant electric **field intensity** ($E$). For example, on a charged conductor of irregular shape, the surface is equipotential, yet $E$ is stronger at sharp points than on flatter regions.\n- **(B) True:** Moving a charge $q$ along an equipotential surface requires zero work ($W = q\\Delta V = 0$). Since $W = q\\vec{E}\\cdot d\\vec{r} = 0$ for any displacement $d\\vec{r}$ along the surface, electric field lines are always perpendicular to equipotential surfaces.\n- **(C) True:** If two equipotential surfaces of different potentials intersected, the intersection point would have two different potentials at once, which is impossible.\n\nTherefore, **Option 4 (Only (B) and (C) are true)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Consider the following statements about electric equipotential surfaces.",
+                "(A) The electric field intensity is always constant over an equipotential surface.\n(B) The electric field lines and equipotential surfaces are always mutually perpendicular.\n(C) No two equipotential surfaces intersect with each other.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ]
+            }
+          },
+          {
+            "number": 11,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-11-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Find the angle of refraction ($r$):** By the law of reflection, the angle of reflection equals the angle of incidence ($60^\\circ$). Since the reflected and refracted rays are perpendicular ($90^\\circ$ apart), the angle of refraction is:\n$$r = 90^\\circ - 60^\\circ = 30^\\circ$$\n2. **Apply Snell's law:**\n$$n = \\frac{\\sin i}{\\sin r} = \\frac{\\sin 60^\\circ}{\\sin 30^\\circ} = \\frac{\\sqrt{3}/2}{1/2} = \\sqrt{3}$$\n*(Alternatively, by Brewster's law, $n = \\tan i_B = \\tan 60^\\circ = \\sqrt{3}$.)*\n\nTherefore, **Option 4 ($\\sqrt{3}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A monochromatic ray of light is incident on a glass block at an incident angle of 60°. If the partially reflected and refracted rays are perpendicular to each other, what is the refractive index of glass?"
+              ],
+              "choices": [
+                {
+                  "text": "1.3"
+                },
+                {
+                  "text": "1.4"
+                },
+                {
+                  "text": "1.5"
+                },
+                {
+                  "text": "√3"
+                },
+                {
+                  "text": "1.8"
+                }
+              ]
+            }
+          },
+          {
+            "number": 12,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-12-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Let the actual height of water be $h$. Since the container is $21\\text{ cm}$ tall, the empty air column above the water has height $(21 - h)$.\n\n1. **Apparent depth of the water** when viewed from above ($n = \\frac{4}{3}$):\n$$d_{\\text{app}} = \\frac{h}{n} = \\frac{h}{4/3} = \\frac{3}{4}h$$\n2. **Condition for appearing half filled:** The apparent depth of the water must equal the height of the empty space above it:\n$$\\frac{3}{4}h = 21 - h$$\n$$\\frac{7}{4}h = 21 \\implies h = \\frac{21 \\times 4}{7} = 12\\text{ cm}$$\n\nTherefore, **Option 3 ($12.0\\text{ cm}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "How much water should be filled in a cylindrical container 21 cm in height so that it appears half filled when viewed from the top of the container? The refractive index of water is 4/3."
+              ],
+              "choices": [
+                {
+                  "text": "16.0 cm"
+                },
+                {
+                  "text": "14.0 cm"
+                },
+                {
+                  "text": "12.0 cm"
+                },
+                {
+                  "text": "10.0 cm"
+                },
+                {
+                  "text": "8.0 cm"
+                }
+              ]
+            }
+          },
+          {
+            "number": 13,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-13-02.webp",
+                "page": 2
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "- **Activity ($A = \\lambda N$):** Increasing the mass of the sample increases the number of radioactive nuclei $N$ present, so the activity **increases**.\n- **Decay constant ($\\lambda$):** The decay constant is an intrinsic property of the particular radioisotope and does not depend on the mass or amount of the sample, so it **remains the same**.\n\nTherefore, **Option 1 (Increases, remains the same)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "If the mass of a radioactive sample is increased, the activity and the decay constant of the sample are respectively"
+              ],
+              "choices": [
+                {
+                  "text": "Increases, remains the same."
+                },
+                {
+                  "text": "Decreases, increases."
+                },
+                {
+                  "text": "Decreases, remains the same."
+                },
+                {
+                  "text": "Increases, decreases."
+                },
+                {
+                  "text": "Increases, increases."
+                }
+              ]
+            }
+          },
+          {
+            "number": 14,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-14-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "Since no external torque acts about the central axis, **angular momentum ($L = I\\omega$) is conserved**.\n\n1. Express rotational kinetic energy in terms of $L$ and $I$:\n$$K = \\frac{1}{2}I\\omega^2 = \\frac{L^2}{2I}$$\n2. When the moment of inertia doubles ($I_2 = 2I_1$) with $L$ constant:\n$$\\frac{K_2}{K_1} = \\frac{I_1}{I_2} = \\frac{I_1}{2I_1} = \\frac{1}{2} \\implies K_2 = \\frac{K}{2}$$\n\nTherefore, **Option 4 ($K/2$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A child holding two weights in his hands is sitting on a chair with folded hands on a platform rotating about its central axis. The rotational kinetic energy of the system is K. If the child stretches his arms so that the moment of inertia of the system doubles, what is the rotational kinetic energy of the system?"
+              ],
+              "choices": [
+                {
+                  "text": "4K"
+                },
+                {
+                  "text": "2K"
+                },
+                {
+                  "text": "K"
+                },
+                {
+                  "text": "K/2"
+                },
+                {
+                  "text": "K/4"
+                }
+              ]
+            }
+          },
+          {
+            "number": 15,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-15-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Sound intensity level is given by $\\beta = 10\\log_{10}\\!\\left(\\frac{I}{I_0}\\right)$.\n\n1. When the intensity becomes $100$ times the original value ($I_2 = 100I_1$), the increase in intensity level is:\n$$\\Delta\\beta = \\beta_2 - \\beta_1 = 10\\log_{10}\\!\\left(\\frac{I_2}{I_1}\\right) = 10\\log_{10}(100) = 10 \\times 2 = 20\\text{ dB}$$\n2. Add this to the original level:\n$$\\beta_2 = 50\\text{ dB} + 20\\text{ dB} = 70\\text{ dB}$$\n\nTherefore, **Option 3 ($70\\text{ dB}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "An electric generator in a construction site produces a sound intensity level of 50 dB at a certain point. Due to the operation of another equipment, the sound intensity at that point becomes 100 times of the original value. What is the new sound intensity level at that point?"
+              ],
+              "choices": [
+                {
+                  "text": "50 dB"
+                },
+                {
+                  "text": "60 dB"
+                },
+                {
+                  "text": "70 dB"
+                },
+                {
+                  "text": "80 dB"
+                },
+                {
+                  "text": "150 dB"
+                }
+              ]
+            }
+          },
+          {
+            "number": 16,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-16-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "In normal adjustment (final image at infinity):\n\n- **Compound microscope:**\n$$M \\approx \\frac{L}{f_o} \\cdot \\frac{D}{f_e}$$\nSince $M \\propto \\frac{1}{f_o}$, increasing the objective focal length $f_o$ **decreases** the magnifying power.\n- **Astronomical telescope:**\n$$M = \\frac{f_o}{f_e}$$\nSince $M \\propto f_o$, increasing the objective focal length $f_o$ **increases** the magnifying power.\n\nTherefore, **Option 2 (Decreases, increases)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A compound microscope and an astronomical telescope are in normal adjustment positions. If the focal length of both objective lenses is increased, what will happen to the magnifying power of the microscope and the telescope, respectively?"
+              ],
+              "choices": [
+                {
+                  "text": "Increases, decreases"
+                },
+                {
+                  "text": "Decreases, increases"
+                },
+                {
+                  "text": "Remains the same, increases"
+                },
+                {
+                  "text": "Increases, increases"
+                },
+                {
+                  "text": "Decreases, decreases"
+                }
+              ]
+            }
+          },
+          {
+            "number": 17,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-17-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "For the balloon to lift the largest mass $m$, the upward buoyant force (upthrust) from the displaced air must balance the total downward weight of the helium and the load:\n\n1. **Upthrust:** $U = \\rho_{\\text{air}} V g$\n2. **Total weight:** $W = (\\rho_{\\text{He}} V + m) g$\n3. **Equate $U = W$ and solve for $m$:**\n$$(\\rho_{\\text{He}} V + m) g = \\rho_{\\text{air}} V g$$\n$$m = (\\rho_{\\text{air}} - \\rho_{\\text{He}}) V = (1.28 - 0.18) \\times 500 = 1.10 \\times 500 = 550\\text{ kg}$$\n\nTherefore, **Option 2 ($550\\text{ kg}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "An inflated helium air balloon has a volume of 500 m³. What is the largest mass that can be raised upwards by the balloon? Neglect the mass of the material of the balloon. The densities of air and helium are 1.28 kg m⁻³ and 0.18 kg m⁻³, respectively."
+              ],
+              "choices": [
+                {
+                  "text": "400 kg"
+                },
+                {
+                  "text": "550 kg"
+                },
+                {
+                  "text": "600 kg"
+                },
+                {
+                  "text": "700 kg"
+                },
+                {
+                  "text": "750 kg"
+                }
+              ]
+            }
+          },
+          {
+            "number": 18,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-18-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "Consider an ideal gas expanding from $(P_1, V_1)$ to a larger volume $V_2$:\n\n- **(A) True:** Work done $W = \\int P\\,dV$ is the area under the $P$–$V$ curve. In an **isobaric** expansion, pressure stays constant at $P_1$, whereas in isothermal ($P \\propto V^{-1}$) and adiabatic ($P \\propto V^{-\\gamma}$) expansions the pressure drops. Thus the area under the curve (work done) is maximum for isobaric expansion.\n- **(B) False:** In an **adiabatic** process, no heat is exchanged ($Q = 0$).\n- **(C) False:** For an ideal gas, $\\Delta U = nC_v\\Delta T$. In an **isothermal** expansion, temperature is constant ($\\Delta T = 0$), so $\\Delta U = 0$ (whereas in an isobaric expansion $T$ increases, so $\\Delta U > 0$).\n\nTherefore, **Option 1 (Only (A) is true)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "An ideal gas expands from a lower volume to a higher volume by different thermodynamic processes. Consider the following statements.",
+                "(A) The amount of work done by the gas is maximum when the expansion is isobaric.\n(B) The heat absorbed by the gas is maximum when the expansion is adiabatic.\n(C) The change in internal energy of the gas is maximum when the expansion is isothermal.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ]
+            }
+          },
+          {
+            "number": 19,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-19-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Net displacement equals the **signed area** under the velocity ($v$) – time ($t$) graph:\n\n1. **From $t = 0$ to $4\\text{ s}$** (triangle above the $t$-axis, base $= 4\\text{ s}$, height $= +6\\text{ m s}^{-1}$):\n$$s_1 = \\frac{1}{2} \\times 4 \\times 6 = +12\\text{ m}$$\n2. **From $t = 4$ to $6\\text{ s}$** (triangle below the $t$-axis, base $= 2\\text{ s}$, height $= -6\\text{ m s}^{-1}$):\n$$s_2 = \\frac{1}{2} \\times 2 \\times (-6) = -6\\text{ m}$$\n3. **Net displacement:**\n$$s = s_1 + s_2 = 12\\text{ m} - 6\\text{ m} = 6\\text{ m}$$\n\nTherefore, **Option 3 ($6\\text{ m}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "The velocity (v) – time (t) graph of a particle is shown in the figure. What is the net displacement of the particle?"
+              ],
+              "choices": [
+                {
+                  "text": "18 m"
+                },
+                {
+                  "text": "12 m"
+                },
+                {
+                  "text": "6 m"
+                },
+                {
+                  "text": "3 m"
+                },
+                {
+                  "text": "0"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-19-03-figure-1.webp",
+                  "page": 3,
+                  "alt": "A straight line goes from (0 s, 0 m/s) to (2 s, 6 m/s). It then slopes down in a straight line through (4 s, 0 m/s) to (6 s, −6 m/s)."
+                }
+              ]
+            }
+          },
+          {
+            "number": 20,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-20-03.webp",
+                "page": 3
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "The circuit forms a **Wheatstone bridge** with the ammeter connected between the two middle junctions (between the $4\\,\\Omega$–$6\\,\\Omega$ branch and the $8\\,\\Omega$–$12\\,\\Omega$ branch):\n\n1. **Check the resistance ratio:**\n$$\\frac{4\\,\\Omega}{6\\,\\Omega} = \\frac{2}{3}, \\qquad \\frac{8\\,\\Omega}{12\\,\\Omega} = \\frac{2}{3}$$\n2. Since the ratios are equal, the bridge is **balanced**.\n3. Both ends of the ammeter are at the same electric potential, so **no current flows** through it.\n\nTherefore, **Option 1 ($0$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "What is the reading of the ammeter shown in the circuit?"
+              ],
+              "choices": [
+                {
+                  "text": "0"
+                },
+                {
+                  "text": "1 A"
+                },
+                {
+                  "text": "2 A"
+                },
+                {
+                  "text": "3 A"
+                },
+                {
+                  "text": "4 A"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-20-03-figure-1.webp",
+                  "page": 3,
+                  "alt": "A bridge circuit. The left node connects by the 20 V cell (positive on the left) to the top node, by 6 Ω to the middle node, and by 12 Ω to the right node. A 4 Ω resistor joins top to middle, an 8 Ω resistor joins top to right, and the ammeter joins middle to right."
+                }
+              ]
+            }
+          },
+          {
+            "number": 21,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-21-04.webp",
+                "page": 4
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "Before the string is cut, the system is in equilibrium, so the upward spring tension is $T_0 = (M + m)g$.\n\n- **(A) False:** A spring's tension ($T = kx$) depends on its extension $x$, which cannot change instantaneously when the string is cut. Immediately after cutting, the spring tension is still $(M + m)g$, not $Mg$.\n- **(B) True:** Immediately after cutting, the net upward force on $M$ is $T_0 - Mg = (M + m)g - Mg = mg$. Thus its upward acceleration is:\n$$a = \\frac{mg}{M}$$\nSince $M > m$, we have $\\frac{m}{M} < 1$, so $a < g$.\n- **(C) True:** Mass $M$ is initially below its new equilibrium position (where $kx_{\\text{new}} = Mg$) and experiences a linear restoring force, so it performs simple harmonic motion about its new equilibrium position.\n\nTherefore, **Option 4 (Only (B) and (C) are true)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A mass M is suspended from a rigid support by a light vertical spring, as shown in the figure. A second mass m is attached to M by a light string (M > m). When the system is in equilibrium, the string is instantly cut. Consider the following statements.",
+                "(A) Immediately after the string is cut, the tension in the spring becomes Mg.\n(B) Immediately after the string is cut, the mass M accelerates upwards with a magnitude of less than g.\n(C) Finally the mass M will begin to perform a simple harmonic motion about its new equilibrium position.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-21-04-figure-1.webp",
+                  "page": 4,
+                  "alt": "A spring hangs from a rigid horizontal support. Mass M hangs from the spring, and the smaller mass m hangs from M by the string."
+                }
+              ]
+            }
+          },
+          {
+            "number": 22,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-22-04.webp",
+                "page": 4
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Let each block have mass $m$. While both blocks are in the boat, each causes the boat to displace water of weight $mg$, i.e. volume $V_{\\text{disp}} = \\frac{m}{\\rho_w}$.\n\n- **Case I (Block A floats, $\\rho_A = 600 < 1000\\text{ kg m}^{-3}$):** A floating block still displaces a weight of water equal to its own weight $mg$ (volume $\\frac{m}{\\rho_w}$), the exact same volume as when it was in the boat. Thus the water level **remains at $h$**.\n- **Case II (Block B sinks, $\\rho_B = 1200 > 1000\\text{ kg m}^{-3}$):** A submerged block displaces only its own volume $V_B = \\frac{m}{\\rho_B}$. Since $\\rho_B > \\rho_w$, we have $\\frac{m}{\\rho_B} < \\frac{m}{\\rho_w}$, so less water is displaced and the water level becomes **lower than $h$**.\n\nTherefore, **Option 3** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A toy boat floats in a cylindrical water container. The boat carries two blocks A and B of equal mass. The densities of the materials of A and B are 600 kg m⁻³ and 1200 kg m⁻³, respectively. The height of the water level in the container is h.",
+                "Case I: Block A is removed from the boat and when it is placed on the water surface, it floats, while B remains in the boat.\nCase II: Block B is removed from the boat and when it is placed on the water surface, it sinks, while A remains in the boat.",
+                "Which of the following statements is true regarding the height of the water level in the container?"
+              ],
+              "choices": [
+                {
+                  "text": "It becomes higher than h in Case I and lower than h in Case II."
+                },
+                {
+                  "text": "It becomes higher than h in both Cases I and II."
+                },
+                {
+                  "text": "It remains at h in Case I and lower than h in Case II."
+                },
+                {
+                  "text": "It remains at h in both Cases I and II."
+                },
+                {
+                  "text": "It remains at h in Case I and higher than h in Case II."
+                }
+              ]
+            }
+          },
+          {
+            "number": 23,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-23-04.webp",
+                "page": 4
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Since the tank has a large cross-sectional area, the top liquid surface has negligible speed. Apply Bernoulli's equation from the free surface to each outlet:\n\n1. **Outlet B (oil, $h_{\\text{oil}} = 0.5\\text{ m}$):**\n$$\\frac{1}{2}\\rho_{\\text{oil}} v_B^2 = \\rho_{\\text{oil}} g h_{\\text{oil}} \\implies v_B^2 = 2g(0.5) = g$$\n2. **Outlet A (water, $h_w = 0.5\\text{ m}$ under $0.5\\text{ m}$ of oil):**\n$$\\frac{1}{2}\\rho_w v_A^2 = \\rho_{\\text{oil}} g h_{\\text{oil}} + \\rho_w g h_w$$\n$$v_A^2 = 2g\\!\\left(\\frac{500}{1000}(0.5) + 0.5\\right) = 2g(0.75) = \\frac{3}{2}g$$\n3. **Take the ratio:**\n$$\\frac{v_A}{v_B} = \\sqrt{\\frac{3g/2}{g}} = \\sqrt{\\frac{3}{2}}$$\n\nTherefore, **Option 3 ($\\sqrt{3/2}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A tank having a large cross-sectional area contains two immiscible liquids as shown in the figure. Water of density 1000 kg m⁻³ fills the lower half of the tank to a height of 0.5 m, while an oil of density 500 kg m⁻³ fills the upper half to a height of 0.5 m. The tank is open to the atmosphere. Two small outlets A and B are fitted to the tank in such a way that outlet A is at the bottom of the tank and outlet B is just above the oil-water interface. Water flows out through outlet A at speed vₐ, while oil flows out through outlet B at speed vᵦ. What is the ratio vₐ/vᵦ at this instant? Assume that liquids are non-viscous."
+              ],
+              "choices": [
+                {
+                  "text": "√(7/2)"
+                },
+                {
+                  "text": "√(5/2)"
+                },
+                {
+                  "text": "√(3/2)"
+                },
+                {
+                  "text": "√(2/3)"
+                },
+                {
+                  "text": "√(1/2)"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-23-04-figure-1.webp",
+                  "page": 4,
+                  "alt": "An open tank has 0.5 m of oil above 0.5 m of water. Outlet B points right from just above the interface, and outlet A points right from the bottom."
+                }
+              ]
+            }
+          },
+          {
+            "number": 24,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-24-04.webp",
+                "page": 4
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "Both cylinders contain ideal gases at the same temperature $T$ and equal volume $V$, with $M_{\\text{Ar}} > M_{\\text{Ne}}$:\n\n- **(A) True:** The mean translational kinetic energy of an ideal gas atom is $\\bar{E}_k = \\frac{3}{2}k_B T$, which depends only on temperature $T$. Since both are at the same $T$, their mean translational kinetic energy is identical.\n- **(B) False:** Root mean square speed is $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$. Because argon has a larger molar mass ($M_{\\text{Ar}} > M_{\\text{Ne}}$), argon atoms have a **lower** $v_{\\text{rms}}$ than neon atoms.\n- **(C) True:** From $PV = N k_B T$, if $N$, $V$, and $T$ are all the same, the pressures $P$ are equal.\n\nTherefore, **Option 3 (Only (A) and (C) are true)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Two sealed cylinders of equal volume are kept at the same temperature. One cylinder contains argon gas while the other contains neon gas. Relative atomic mass of argon is higher than that of neon. Assume both gases behave ideally. Consider the following statements.",
+                "(A) The mean translational kinetic energy of the gas atoms in both cylinders is the same.\n(B) The root mean square speed of argon atoms is greater than that of neon atoms.\n(C) If number of gas atoms in both cylinders are the same, the gas pressures inside the cylinders are equal.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ]
+            }
+          },
+          {
+            "number": 25,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-25-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "1. **First situation (critical angle $\\theta$):** The outgoing refracted ray travels along the interface, which is at $90^\\circ$ to the downward normal.\n2. **Second situation (total internal reflection):** When $\\theta$ is slightly increased, the ray reflects back into the lower medium at an angle $\\theta$ to the downward normal.\n3. **Angle between the two outgoing rays:**\n$$\\text{Angle} = 90^\\circ - \\theta$$\n\nTherefore, **Option 2 ($90^\\circ - \\theta$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A monochromatic ray of light is incident on the interface of two transparent media with an incident angle θ as shown in the figure. When θ is slightly increased the ray undergoes total internal reflection. What is the angle between the two outgoing rays in the above two situations?"
+              ],
+              "choices": [
+                {
+                  "text": "90° − 2θ"
+                },
+                {
+                  "text": "90° − θ"
+                },
+                {
+                  "text": "180° − 2θ"
+                },
+                {
+                  "text": "180° − θ"
+                },
+                {
+                  "text": "2θ"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-25-05-figure-1.webp",
+                  "page": 5,
+                  "alt": "A ray from below left strikes a horizontal interface at an angle θ to the downward normal. The outgoing ray travels to the right along the interface."
+                }
+              ]
+            }
+          },
+          {
+            "number": 26,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-26-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "- **(A) True:** In uniform circular motion, a body moves at constant speed while its velocity direction changes continuously, so it has centripetal acceleration.\n- **(B) True:** A ball thrown vertically upward has zero velocity ($v = 0$) at its highest point, yet it still has downward acceleration $g$.\n- **(C) True:** Any body slowing down (decelerating) has acceleration directed opposite to its velocity.\n\nTherefore, **Option 5 (All (A), (B) and (C) are true)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Consider the following statements.",
+                "(A) A body can be accelerating while travelling at constant speed.\n(B) A body can have acceleration even at an instant when its velocity is zero.\n(C) A body can be accelerating in the direction opposite to its velocity.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ]
+            }
+          },
+          {
+            "number": 27,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-27-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Free fall in air:** Falling through height $h$ gives entry speed $v^2 = 2gh \\implies h \\propto v^2$.\n2. **Constant speed in water (terminal velocity):** Since the ball moves at constant velocity $v$ in water, $v$ is its terminal velocity, where net downward weight (weight $-$ upthrust) balances viscous drag (Stokes' law):\n$$\\frac{4}{3}\\pi r^3 (\\rho_{\\text{ball}} - \\rho_{\\text{water}}) g = 6\\pi \\eta r v \\implies v \\propto r^2$$\n3. **Relate $h$ to $r$:**\n$$h \\propto v^2 \\propto (r^2)^2 = r^4$$\n\nTherefore, **Option 4 ($r^4$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Starting from rest a small spherical ball of radius r falls freely under gravity through a height h in air before entering a tank of water. Neglect air resistance. The ball enters water with a velocity v without any energy loss. After entering the water, if the velocity of the ball remains constant at v until it reaches the bottom of the tank, h is proportional to"
+              ],
+              "choices": [
+                {
+                  "text": "r"
+                },
+                {
+                  "text": "r²"
+                },
+                {
+                  "text": "r³"
+                },
+                {
+                  "text": "r⁴"
+                },
+                {
+                  "text": "r⁵"
+                }
+              ]
+            }
+          },
+          {
+            "number": 28,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-28-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "For the length difference $L_{\\text{Fe}} - L_{\\text{Br}} = 10\\text{ cm}$ to remain constant at all temperatures, both strips must expand by the same amount ($\\Delta L_{\\text{Fe}} = \\Delta L_{\\text{Br}}$):\n\n1. **Equate the expansions:**\n$$L_{\\text{Fe}} \\alpha_{\\text{Fe}} \\Delta T = L_{\\text{Br}} \\alpha_{\\text{Br}} \\Delta T$$\n$$L_{\\text{Fe}} (1.2 \\times 10^{-5}) = L_{\\text{Br}} (1.8 \\times 10^{-5}) \\implies L_{\\text{Fe}} = 1.5\\,L_{\\text{Br}}$$\n2. **Substitute into $L_{\\text{Fe}} - L_{\\text{Br}} = 10\\text{ cm}$:**\n$$1.5\\,L_{\\text{Br}} - L_{\\text{Br}} = 10\\text{ cm} \\implies 0.5\\,L_{\\text{Br}} = 10\\text{ cm} \\implies L_{\\text{Br}} = 20\\text{ cm}$$\n\nTherefore, **Option 4 ($20\\text{ cm}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "The figure shows a bimetallic strip made of iron and brass. Left ends of each strip are fixed together and the other ends are free. The difference between their lengths is 10 cm. If this difference is to remain constant with increase in temperature, what should be the length of the brass strip? Linear expansivities of iron and brass are 1.2 × 10⁻⁵ K⁻¹ and 1.8 × 10⁻⁵ K⁻¹, respectively."
+              ],
+              "choices": [
+                {
+                  "text": "5 cm"
+                },
+                {
+                  "text": "10 cm"
+                },
+                {
+                  "text": "15 cm"
+                },
+                {
+                  "text": "20 cm"
+                },
+                {
+                  "text": "25 cm"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-28-05-figure-1.webp",
+                  "page": 5,
+                  "alt": "The upper iron strip and lower brass strip share a fixed left end. The iron extends farther to the right than the brass."
+                }
+              ]
+            }
+          },
+          {
+            "number": 29,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-29-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "1. Setting $S = 1, R = 1$ puts an S–R flip-flop into its **forbidden (invalid) state**, forcing both outputs to the same level.\n2. When both inputs are then returned simultaneously to $S = 0, R = 0$ (the hold state), a **race condition** occurs: tiny differences in gate propagation delays determine whether the flip-flop latches to $Q = 1$ or $Q = 0$.\n3. Hence, the resulting output state cannot be determined with certainty.\n\nTherefore, **Option 3 (Its output state is unpredictable)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "The output of an S–R flip-flop is at Q = 1. After setting inputs simultaneously to S = 1, R = 1 briefly, both inputs are set to 0. Which of the following conclusions is true about the output state of the flip-flop now?"
+              ],
+              "choices": [
+                {
+                  "text": "It certainly sets to Q = 1."
+                },
+                {
+                  "text": "It certainly sets to Q = 0."
+                },
+                {
+                  "text": "Its output state is unpredictable."
+                },
+                {
+                  "text": "Q certainly follows the sequence Q = 1 → Q = 0 → Q = 0."
+                },
+                {
+                  "text": "Q certainly follows the sequence Q = 1 → Q = 1 → Q = 1."
+                }
+              ]
+            }
+          },
+          {
+            "number": 30,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-30-05.webp",
+                "page": 5
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "1. **Initially ($h = 0$, empty cylinder):** Since the cylinder is uniform and its base has negligible mass, the centre of gravity is at its midpoint, $y = \\frac{l}{2}$.\n2. **As water is added ($0 < h < l$):** The water sits in the lower part of the cylinder (with its own CG at $\\frac{h}{2} < \\frac{l}{2}$), pulling the combined centre of gravity **below** $\\frac{l}{2}$.\n3. **When full ($h = l$):** Both the cylinder and the water are uniform over the full height $l$, so the combined centre of gravity returns to $y = \\frac{l}{2}$.\n\nThus $y$ starts at $\\frac{l}{2}$, falls to a minimum, and rises back to $\\frac{l}{2}$ — **Option 2**.",
+            "transcription": {
+              "paragraphs": [
+                "A uniform vertical cylindrical container of height l has a base only which is of negligible mass. Initially the cylinder is empty and water is poured into the cylinder gradually at a constant rate. Which of the following graphs best represents the variation of the height (y) of the centre of gravity of the system measured from the base of the cylinder with the height (h) of water?"
+              ],
+              "choices": [
+                {
+                  "text": "Starts at l/2 and stays constant.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-30-05-choice-1.webp",
+                    "page": 5
+                  }
+                },
+                {
+                  "text": "Starts at l/2, falls to a minimum and rises to l/2.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-30-05-choice-2.webp",
+                    "page": 5
+                  }
+                },
+                {
+                  "text": "Starts at l/2, rises to a maximum and falls to l/2.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-30-05-choice-3.webp",
+                    "page": 5
+                  }
+                },
+                {
+                  "text": "Starts at l/2, falls to a minimum, rises above l/2 and ends at l/2.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-30-05-choice-4.webp",
+                    "page": 5
+                  }
+                },
+                {
+                  "text": "Starts at l/2, rises to a maximum, falls below l/2 and ends at l/2.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-30-05-choice-5.webp",
+                    "page": 5
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 31,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-31-06.webp",
+                "page": 6
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "1. **At steady state (heater on):** The rate of heat loss to the surroundings equals the heater's power input, $P = 10\\text{ W}$.\n2. **Right after switching off the heater:** At the same steady temperature, the system loses heat at the same rate ($10\\text{ J s}^{-1}$):\n$$\\left(C_{\\text{cal}} + m c\\right)\\frac{\\Delta \\theta}{\\Delta t} = P$$\n3. **Substitute the given values** ($C_{\\text{cal}} = 50\\text{ J K}^{-1}$, $m = 0.25\\text{ kg}$, $\\frac{\\Delta\\theta}{\\Delta t} = 1.0 \\times 10^{-2}\\text{ K s}^{-1}$):\n$$(50 + 0.25c)(1.0 \\times 10^{-2}) = 10$$\n$$50 + 0.25c = 1000 \\implies 0.25c = 950 \\implies c = 3800\\text{ J kg}^{-1}\\text{ K}^{-1}$$\n\nTherefore, **Option 3 ($3800\\text{ J kg}^{-1}\\text{ K}^{-1}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A calorimeter of heat capacity 50 J K⁻¹ contains a liquid of mass 0.25 kg. A 10 W immersion heater is placed in the liquid. The immersion heater is switched on and after some time the temperature of the liquid reaches a steady value. The heater is now switched off and it is observed that the initial rate of fall of temperature of the liquid is 1.0 × 10⁻² K s⁻¹. What is the specific heat capacity of the liquid?"
+              ],
+              "choices": [
+                {
+                  "text": "3000 J kg⁻¹ K⁻¹"
+                },
+                {
+                  "text": "3500 J kg⁻¹ K⁻¹"
+                },
+                {
+                  "text": "3800 J kg⁻¹ K⁻¹"
+                },
+                {
+                  "text": "4000 J kg⁻¹ K⁻¹"
+                },
+                {
+                  "text": "4500 J kg⁻¹ K⁻¹"
+                }
+              ]
+            }
+          },
+          {
+            "number": 32,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-32-06.webp",
+                "page": 6
+              }
+            ],
+            "accepted": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "explanation": "Let $W$ be the total weight of the child and platform:\n\n- **(A) True:** In Figure (1), two segments of the rope support the child-and-platform system, so $2T_1 = W \\implies T_1 = \\frac{W}{2}$. In Figure (2), one rope segment supports the system, so $T_2 = W$. Thus $T_1 = \\frac{1}{2}T_2$.\n- **(B) False:** With a frictionless pulley and massless rope, lifting the system by height $h$ requires work $Wh$ in both cases (in Figure (1), force $\\frac{W}{2}$ acts through rope length $2h$ relative to the platform, giving $\\frac{W}{2} \\times 2h = Wh$).\n- **(C) False:** In Figure (1), the rope pulls upward on the child with force $T_1$, reducing the platform's normal reaction on the child ($R_1 = W_{\\text{child}} - T_1$), whereas in Figure (2) $R_2 = W_{\\text{child}}$.\n\n*(Note: All five options were accepted in the official marking scheme.)*",
+            "transcription": {
+              "paragraphs": [
+                "Figure (1) shows a child pulling himself up at a constant speed while standing on a movable platform hung on a frictionless pulley. Figure (2) shows the child on the platform pulled at a constant speed by another child standing on the ground. Assume that the ropes are massless and inextensible. Consider the following statements.",
+                "(A) The force applied by the child in figure (1) is half of the force applied by the child on the ground in figure (2).\n(B) To move up by the same height, the work done by the child in figure (1) is less than the work done by the child on the ground in figure (2).\n(C) The reaction forces from the platform acting on the child standing on the platform are equal in both situations.",
+                "Of the above statements,"
+              ],
+              "choices": [
+                {
+                  "text": "Only (A) is true."
+                },
+                {
+                  "text": "Only (A) and (B) are true."
+                },
+                {
+                  "text": "Only (A) and (C) are true."
+                },
+                {
+                  "text": "Only (B) and (C) are true."
+                },
+                {
+                  "text": "All (A), (B) and (C) are true."
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-32-06-figure-1.webp",
+                  "page": 6,
+                  "alt": "Both pulleys are fixed to supports. In Figure 1 a child on the platform pulls down on the free rope. In Figure 2 a second child on the ground pulls down on the free rope."
+                }
+              ]
+            }
+          },
+          {
+            "number": 33,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-33-06.webp",
+                "page": 6
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "Each companion star orbits the central star at radius $R$, while the distance between the two companion stars is $2R$.\n\n1. **Net inward gravitational force on one companion star:**\n$$F = \\frac{GM^2}{R^2} + \\frac{GM^2}{(2R)^2} = \\frac{GM^2}{R^2}\\left(1 + \\frac{1}{4}\\right) = \\frac{5GM^2}{4R^2}$$\n2. **Equate to centripetal force $\\frac{Mv^2}{R}$:**\n$$\\frac{Mv^2}{R} = \\frac{5GM^2}{4R^2} \\implies v^2 = \\frac{5GM}{4R}$$\n$$v = \\frac{\\sqrt{5}}{2}\\sqrt{\\frac{GM}{R}}$$\n\nTherefore, **Option 5 ($\\frac{\\sqrt{5}}{2}\\sqrt{GM/R}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A star system consists of three collinear stars of equal mass M. The two companion stars move around the central star in a circular orbit of radius R. What is the linear speed of a companion star relative to the central star?"
+              ],
+              "choices": [
+                {
+                  "text": "½√(GM/R)"
+                },
+                {
+                  "text": "(1/√2)√(GM/R)"
+                },
+                {
+                  "text": "(√3/2)√(GM/R)"
+                },
+                {
+                  "text": "√(GM/R)"
+                },
+                {
+                  "text": "(√5/2)√(GM/R)"
+                }
+              ]
+            }
+          },
+          {
+            "number": 34,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-34-06.webp",
+                "page": 6
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "Apply **Fleming's right-hand rule** to the portion of the conducting plate directly under the magnet (moving to the right through a downward magnetic field from N to S):\n\n1. **Thumb (motion):** to the right.\n2. **Forefinger (magnetic field):** vertically downwards.\n3. **Middle finger (induced current):** directed into the plate (towards the back edge).\n4. The current returns through the field-free regions on either side, forming a **counter-clockwise** loop on the left and a **clockwise** loop on the right.\n\nThis matches **Diagram (1) — Option 1**.",
+            "transcription": {
+              "paragraphs": [
+                "A thin conducting plate is pulled out horizontally across a uniform magnetic field acting vertically downwards as shown in the figure. Which of the following diagrams accurately represents the direction of the eddy currents induced in the plate?"
+              ],
+              "choices": [
+                {
+                  "text": "Eddy current diagram 1",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-34-06-choice-1.webp",
+                    "page": 6
+                  }
+                },
+                {
+                  "text": "Eddy current diagram 2",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-34-06-choice-2.webp",
+                    "page": 6
+                  }
+                },
+                {
+                  "text": "Eddy current diagram 3",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-34-06-choice-3.webp",
+                    "page": 6
+                  }
+                },
+                {
+                  "text": "Eddy current diagram 4",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-34-06-choice-4.webp",
+                    "page": 6
+                  }
+                },
+                {
+                  "text": "Eddy current diagram 5",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-34-06-choice-5.webp",
+                    "page": 6
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 35,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-35-07.webp",
+                "page": 7
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "1. **Right-hand grip rule:** Point the right thumb **into the page** (direction of current in both wires). The fingers curl **clockwise** around each wire—meaning field lines point to the **right** at the top and to the **left** at the bottom.\n2. **Between the wires:** The fields from the two wires point in opposite directions and cancel at the midpoint, while far outside both wires the field lines merge into common **clockwise** loops (pointing right at the top).\n\nThis matches **Option 1**.",
+            "transcription": {
+              "paragraphs": [
+                "Two parallel wires of infinite length carry equal currents along same direction into the plane of the page. Which of the following diagrams best represents the pattern of the resulting magnetic field lines?"
+              ],
+              "choices": [
+                {
+                  "text": "Common loops point right at the top, with separate inner loops at the wires.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-35-07-choice-1.webp",
+                    "page": 7
+                  }
+                },
+                {
+                  "text": "Separate sets of loops, with downward field lines between the wires.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-35-07-choice-2.webp",
+                    "page": 7
+                  }
+                },
+                {
+                  "text": "Common loops point left at the top, with separate inner loops at the wires.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-35-07-choice-3.webp",
+                    "page": 7
+                  }
+                },
+                {
+                  "text": "Separate sets of loops, with upward field lines between the wires.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-35-07-choice-4.webp",
+                    "page": 7
+                  }
+                },
+                {
+                  "text": "Common loops point right at the top, with a crossing inner loop.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-35-07-choice-5.webp",
+                    "page": 7
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 36,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-36-07.webp",
+                "page": 7
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "Since the uniform rod has weight $Mg$ at its centre and is supported symmetrically by two vertical wires, each wire carries tension $T = \\frac{Mg}{2}$.\n\n1. **Extensions of the brass and copper wires** ($E_c > E_b$, so brass stretches more):\n$$\\Delta l_b = \\frac{Tl}{AE_b} = \\frac{Mgl}{2AE_b}, \\qquad \\Delta l_c = \\frac{Mgl}{2AE_c}$$\n2. **Difference in extensions:**\n$$\\Delta l_b - \\Delta l_c = \\frac{Mgl}{2A}\\left(\\frac{1}{E_b} - \\frac{1}{E_c}\\right)$$\n3. **Angle $\\theta$ (for small $\\theta$, $\\sin\\theta \\approx \\theta$):**\n$$\\theta \\approx \\frac{\\Delta l_b - \\Delta l_c}{L} = \\frac{Mgl}{2AL}\\left(\\frac{1}{E_b} - \\frac{1}{E_c}\\right)$$\n\nTherefore, **Option 2** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A heavy uniform rod of mass M and length L is suspended from a rigid ceiling by two vertical wires attached to each end of the rod. The un-stretched length and the cross-sectional area of the wires are l and A, respectively. One wire is made of copper and the other is made of brass. The Young’s moduli of copper and brass are E꜀ and Eᵦ (E꜀ > Eᵦ) respectively. What is the angle θ, in radians, shown in the figure that the rod makes with the horizontal? For a small angle θ measured in radians, sin θ = θ."
+              ],
+              "choices": [
+                {
+                  "text": "Mgl/(4AL) (1/Eᵦ − 1/E꜀)"
+                },
+                {
+                  "text": "Mgl/(2AL) (1/Eᵦ − 1/E꜀)"
+                },
+                {
+                  "text": "Mgl/(AL) (1/Eᵦ − 1/E꜀)"
+                },
+                {
+                  "text": "MgL/(2Al) (1/Eᵦ − 1/E꜀)"
+                },
+                {
+                  "text": "MgL/(Al) (1/Eᵦ − 1/E꜀)"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-36-07-figure-1.webp",
+                  "page": 7,
+                  "alt": "The suspended rod slopes down to the right. A dashed horizontal line through the left end makes an angle θ with the rod. A downward force Mg is shown at the rod centre."
+                }
+              ]
+            }
+          },
+          {
+            "number": 37,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-37-07.webp",
+                "page": 7
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "The ideal diode conducts only during the positive half-cycle ($+V_0$) and blocks current during the negative half-cycle ($-V_0$):\n\n1. **Positive half-cycle (duration $T/2$):** Instantaneous power is $P_+ = \\frac{V_0^2}{R}$.\n2. **Negative half-cycle (duration $T/2$):** Diode is reverse-biased ($I = 0$), so $P_- = 0$.\n3. **Average power over one full cycle:**\n$$P_{\\text{avg}} = \\frac{1}{2}\\left(\\frac{V_0^2}{R} + 0\\right) = \\frac{V_0^2}{2R}$$\n\nTherefore, **Option 3 ($\\frac{V_0^2}{2R}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A circuit with an ideal diode in series with a resistance R is shown in Figure (1). A supply voltage in the form of a square wave with amplitude V₀ is applied between the terminals A and B as shown in Figure (2). What is the value of average power dissipated across the resistance R over one cycle?"
+              ],
+              "choices": [
+                {
+                  "text": "0"
+                },
+                {
+                  "text": "V₀²/(4R)"
+                },
+                {
+                  "text": "V₀²/(2R)"
+                },
+                {
+                  "text": "V₀²/R"
+                },
+                {
+                  "text": "2V₀²/R"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-37-07-figure-1.webp",
+                  "page": 7,
+                  "alt": "Figure 1 shows a diode conducting from terminal A toward resistor R and terminal B. Figure 2 shows a square wave alternating between +V₀ and −V₀, with equal time in the two states."
+                }
+              ]
+            }
+          },
+          {
+            "number": 38,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-38-07.webp",
+                "page": 7
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Find the total resistance $R_{\\text{total}}$ of the circular wire:**\n   - Radius of loop $r = 10\\text{ cm} = 0.1\\text{ m} \\implies \\text{circumference } L = 2\\pi r = 0.2\\pi\\text{ m}$.\n   - Wire radius $a = 0.5\\text{ mm} = 5 \\times 10^{-4}\\text{ m} \\implies \\text{area } A = \\pi a^2 = \\pi (2.5 \\times 10^{-7})\\text{ m}^2$.\n$$R_{\\text{total}} = \\frac{\\rho L}{A} = \\frac{3.0 \\times 10^{-4} \\times 0.2\\pi}{\\pi \\times 2.5 \\times 10^{-7}} = 240\\,\\Omega$$\n2. **Maximum resistance between $A$ and $B$:** Points $A$ and $B$ split the loop into two parallel branches of resistances $R_1$ and $(R_{\\text{total}} - R_1)$. The parallel resistance $\\frac{R_1(R_{\\text{total}} - R_1)}{R_{\\text{total}}}$ is maximum when $B$ is diametrically opposite $A$ ($R_1 = R_2 = \\frac{R_{\\text{total}}}{2} = 120\\,\\Omega$):\n$$R_{\\max} = \\frac{120 \\times 120}{120 + 120} = 60\\,\\Omega$$\n\nTherefore, **Option 4 ($60\\,\\Omega$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A uniform wire of diameter 1.0 mm is bent to form a circular loop, as shown in the figure. The radius of the circular loop is 10 cm. The resistivity of the material of the wire is 3.0 × 10⁻⁴ Ω m. Two conducting wires are connected at points A and B to the loop, such that the point B can slide around the loop. What is the maximum resistance that can exist between points A and B?"
+              ],
+              "choices": [
+                {
+                  "text": "30 Ω"
+                },
+                {
+                  "text": "40 Ω"
+                },
+                {
+                  "text": "50 Ω"
+                },
+                {
+                  "text": "60 Ω"
+                },
+                {
+                  "text": "80 Ω"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-38-07-figure-1.webp",
+                  "page": 7,
+                  "alt": "A circular wire loop has a lead at fixed point A at the bottom and a second lead at point B on the upper right."
+                }
+              ]
+            }
+          },
+          {
+            "number": 39,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-39-08.webp",
+                "page": 8
+              }
+            ],
+            "accepted": [
+              0,
+              4
+            ],
+            "explanation": "1. **Collector saturation current ($V_{CE(\\text{sat})} = 0\\text{ V}$):**\n$$I_{C(\\text{sat})} = \\frac{12\\text{ V} - 0}{120\\,\\Omega} = 0.1\\text{ A}$$\n2. **Minimum base current required for saturation ($\\beta = 20$):**\n$$I_{B(\\min)} = \\frac{I_{C(\\text{sat})}}{\\beta} = \\frac{0.1\\text{ A}}{20} = 0.005\\text{ A}$$\n3. **Corresponding base resistance ($V_{BE} = 0.5\\text{ V}$):**\n$$R_B = \\frac{6\\text{ V} - 0.5\\text{ V}}{0.005\\text{ A}} = \\frac{5.5}{0.005} = 1100\\,\\Omega = 1.1\\text{ k}\\Omega$$\n\n*(Note: Saturation requires $I_B \\ge 0.005\\text{ A}$, i.e., $R_B \\le 1.1\\text{ k}\\Omega$, so $1.1\\text{ k}\\Omega$ is the maximum value. Because the question asked for \"minimum\", both **Option 1** and **Option 5** were accepted in the marking scheme.)*",
+            "transcription": {
+              "paragraphs": [
+                "The transistor shown in figure has current gain β = 20, V_BE = 0.5 V, and V_CE(saturation) = 0 V. What is the minimum value of R_B needed for the transistor to operate in saturation mode?"
+              ],
+              "choices": [
+                {
+                  "text": "120 Ω"
+                },
+                {
+                  "text": "240 Ω"
+                },
+                {
+                  "text": "540 Ω"
+                },
+                {
+                  "text": "1.0 kΩ"
+                },
+                {
+                  "text": "1.1 kΩ"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-39-08-figure-1.webp",
+                  "page": 8,
+                  "alt": "An NPN transistor has a grounded emitter. Its collector goes to +12 V through a 120 Ω resistor. Its base goes to +6 V through R_B."
+                }
+              ]
+            }
+          },
+          {
+            "number": 40,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-40-08.webp",
+                "page": 8
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "1. **Below the threshold frequency ($f < f_0$):** Photon energy $hf$ is less than the work function $\\phi$ of the cathode, so no photoelectrons are emitted and the photocurrent is $I = 0$.\n2. **At and above the threshold frequency ($f \\ge f_0$):** Photoelectric emission occurs. Since the intensity (and hence the rate of photoelectron emission in this standard setup) is kept constant, the saturation photocurrent jumps to a positive constant value independent of further increases in frequency.\n\nThis matches **Option 1**.",
+            "transcription": {
+              "paragraphs": [
+                "In a photo-electric experimental setup the cathode is illuminated by a light source. The frequency (f) of the incident light is increased while keeping the intensity of the light beam constant. Which of the following graphs best represents the variation of the photo-current (I) with f?"
+              ],
+              "choices": [
+                {
+                  "text": "Zero up to a nonzero threshold, then jumps to a positive constant.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-40-08-choice-1.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Zero up to a nonzero threshold, then rises and flattens.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-40-08-choice-2.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Zero up to a nonzero threshold, then rises linearly.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-40-08-choice-3.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Positive constant from zero frequency onwards.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-40-08-choice-4.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Increases linearly from the origin.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-40-08-choice-5.webp",
+                    "page": 8
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 41,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-41-08.webp",
+                "page": 8
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "1. **Linear mass density of the wire:**\n$$\\mu = \\frac{m}{l} = \\frac{0.3 \\times 10^{-3}\\text{ kg}}{0.4\\text{ m}} = 7.5 \\times 10^{-4}\\text{ kg m}^{-1}$$\n2. **Wave speed along the wire ($T = 750\\text{ N}$):**\n$$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{750}{7.5 \\times 10^{-4}}} = \\sqrt{10^6} = 1000\\text{ m s}^{-1}$$\n3. **Fundamental frequency ($f_1$):**\n$$f_1 = \\frac{v}{2l} = \\frac{1000}{2 \\times 0.4} = 1250\\text{ Hz}$$\n4. **Highest audible harmonic ($f_n = nf_1 \\le 10\\,000\\text{ Hz}$):**\n$$n \\le \\frac{10\\,000}{1250} = 8$$\n\nTherefore, **Option 5 ($8$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A uniform steel wire rigidly fixed at both ends is subjected to a tension of 750 N. The length of the wire is 0.4 m and has a mass of 0.3 g. What is the highest harmonic produced by this wire that could be heard by a person who is capable of hearing frequencies up to 10 000 Hz?"
+              ],
+              "choices": [
+                {
+                  "text": "4"
+                },
+                {
+                  "text": "5"
+                },
+                {
+                  "text": "6"
+                },
+                {
+                  "text": "7"
+                },
+                {
+                  "text": "8"
+                }
+              ]
+            }
+          },
+          {
+            "number": 42,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-42-08.webp",
+                "page": 8
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "Since the rod is fully lagged and at steady state, the rate of heat flow $\\frac{dQ}{dt} = -kA\\frac{d\\theta}{dd}$ is constant along the entire rod. Thus the magnitude of the temperature gradient is inversely proportional to the cross-sectional area:\n$$\\left|\\frac{d\\theta}{dd}\\right| \\propto \\frac{1}{A}$$\n\n- **From A to B:** Area $A$ decreases gradually, so the slope $\\left|\\frac{d\\theta}{dd}\\right|$ becomes **increasingly steep**.\n- **From B to C:** Area $A$ increases gradually, so the slope $\\left|\\frac{d\\theta}{dd}\\right|$ **decreases** (levels out smoothly) toward $\\theta_2$ at C.\n\nThis matches **Option 2**.",
+            "transcription": {
+              "paragraphs": [
+                "A combined metal rod consists of a gradually decreasing cross-section part AB and a gradually increasing cross-section part BC as shown in the figure. The rod is fully lagged and the ends are maintained at temperatures θ₁ and θ₂ (θ₁ > θ₂) respectively. At the steady state which of the following graphs best represents the variation of temperature θ of the rod with distance d along the axis of the rod?"
+              ],
+              "choices": [
+                {
+                  "text": "Falls from θ₁ with increasingly steep slope to B, then falls linearly to θ₂ at C.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-42-08-choice-1.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Falls from θ₁ with increasingly steep slope to B, then levels out smoothly to θ₂ at C.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-42-08-choice-2.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Falls from θ₁ with increasingly steep slope to B, changes slope abruptly at B, then levels out toward θ₂ at C.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-42-08-choice-3.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Falls steeply from θ₁, levels out toward B, then falls linearly to θ₂ at C.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-42-08-choice-4.webp",
+                    "page": 8
+                  }
+                },
+                {
+                  "text": "Falls steeply from θ₁ and levels out continuously toward θ₂ at C.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-42-08-choice-5.webp",
+                    "page": 8
+                  }
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-42-08-figure-1.webp",
+                  "page": 8,
+                  "alt": "The tapered rod narrows from its hot end A at θ₁ to the join B, then widens toward the cold end C at θ₂. The distance d increases from A to C."
+                }
+              ]
+            }
+          },
+          {
+            "number": 43,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-43-09.webp",
+                "page": 9
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "Apply **Gauss's law** ($E = \\frac{q_{\\text{enc}}}{4\\pi\\varepsilon_0 r^2}$) in each region:\n\n1. **$r < R$ (inside the conducting sphere):** $q_{\\text{enc}} = 0$, so $E = 0$.\n2. **$R < r < 2R$ (between sphere and shell):** $q_{\\text{enc}} = +Q$, so $E = \\frac{Q}{4\\pi\\varepsilon_0 r^2} > 0$. It jumps at $r = R$ and decreases as $\\frac{1}{r^2}$ while remaining positive.\n3. **$r > 2R$ (outside the shell):** $q_{\\text{enc}} = +2Q$, so $E = \\frac{2Q}{4\\pi\\varepsilon_0 r^2}$. At $r = 2R$, $E$ jumps **up** (doubles) and then decreases as $\\frac{1}{r^2}$.\n\nThis matches **Option 1**.",
+            "transcription": {
+              "paragraphs": [
+                "A solid conducting sphere with radius R carrying a charge +Q is concentric with a very thin insulating shell of radius 2R carrying charge +Q. The charge is distributed uniformly over the insulating shell. Which of the following graphs best represents the variation of electric field intensity E with the radial distance r from the common center?"
+              ],
+              "choices": [
+                {
+                  "text": "Zero up to R, jumps at R, decreases while remaining positive, then jumps up again at 2R and decreases.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-43-09-choice-1.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Zero up to R, jumps at R, decreases to zero at 2R, then jumps up and decreases.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-43-09-choice-2.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Zero up to R, jumps at R, decreases slightly, then jumps to a value higher than the jump at R and decreases.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-43-09-choice-3.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Zero up to R, jumps at R, drops steeply to zero before 2R, then jumps at 2R and decreases.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-43-09-choice-4.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Increases linearly up to R, drops to zero at 2R, then jumps up and decreases.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-43-09-choice-5.webp",
+                    "page": 9
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "number": 44,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-44-09.webp",
+                "page": 9
+              }
+            ],
+            "accepted": [
+              0
+            ],
+            "explanation": "The system acts as two capacitors connected in **parallel** (sharing the same potential difference across the plates):\n\n1. **Dielectric-filled part (area $A_1 = Lx$):**\n$$C_1 = \\frac{k\\varepsilon_0 L x}{d}$$\n2. **Air-filled part (area $A_2 = L(L - x)$):**\n$$C_2 = \\frac{\\varepsilon_0 L (L - x)}{d}$$\n3. **Effective capacitance:**\n$$C = C_1 + C_2 = \\frac{\\varepsilon_0 L}{d}\\big[kx + (L - x)\\big] = \\frac{\\varepsilon_0 L}{d}\\big[L + (k - 1)x\\big]$$\n\nTherefore, **Option 1** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Two square conducting plates with sides of length L are separated by a distance d. A dielectric slab with dielectric constant k with sides of length L and thickness d is inserted a distance x into the space between the plates, as shown in the figure. What is the effective capacitance of the system?"
+              ],
+              "choices": [
+                {
+                  "text": "(ε₀L/d)[L + (k − 1)x]"
+                },
+                {
+                  "text": "(ε₀L/d)[L + kx]"
+                },
+                {
+                  "text": "ε₀k(L − x)x/d"
+                },
+                {
+                  "text": "ε₀kLx/d"
+                },
+                {
+                  "text": "(2ε₀L/d)[L + (k − 1)x]"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-44-09-figure-1.webp",
+                  "page": 9,
+                  "alt": "Two vertical plates of length L are separated by d. A slab fills the gap across its full width and is inserted from the top to overlap length x of the plates."
+                }
+              ]
+            }
+          },
+          {
+            "number": 45,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-45-09.webp",
+                "page": 9
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "1. The magnetic field due to the long straight wire at distance $r$ is $B = \\frac{\\mu_0 I}{2\\pi r}$, which depends only on the perpendicular distance from the wire.\n2. As the loop moves **parallel** to the wire at constant separation $d$, the magnetic flux $\\Phi_B$ passing through the loop does **not** change ($\\frac{d\\Phi_B}{dt} = 0$).\n3. By Faraday's law, the induced e.m.f. is $\\mathcal{E} = -\\frac{d\\Phi_B}{dt} = 0$, so the induced current is $i = 0$ at all times.\n\nTherefore, **Option 2 (Zero current)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "An infinitely long straight wire carries a constant current I. A rectangular conducting loop starts moving at constant velocity v as shown in the figure at time t = 0, keeping separation d constant. The wire and the loop lie on the same plane. Which of the following graphs best represents the variation of the current (i) induced in the loop with time t?"
+              ],
+              "choices": [
+                {
+                  "text": "Constant positive current.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-45-09-choice-1.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Zero current.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-45-09-choice-2.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Current rises linearly from zero.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-45-09-choice-3.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Current rises from zero with increasing slope.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-45-09-choice-4.webp",
+                    "page": 9
+                  }
+                },
+                {
+                  "text": "Current rises from zero with decreasing slope.",
+                  "figure": {
+                    "url": "/papers/al-physics-en-2026/i-45-09-choice-5.webp",
+                    "page": 9
+                  }
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-45-09-figure-1.webp",
+                  "page": 9,
+                  "alt": "The wire carries current toward the right. The loop is below the wire and moves right parallel to it, keeping distance d between its top edge and the wire."
+                }
+              ]
+            }
+          },
+          {
+            "number": 46,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-46-10.webp",
+                "page": 10
+              }
+            ],
+            "accepted": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "explanation": "A soap bubble has **two** free surfaces (inner and outer), so its surface energy is $E = 2(4\\pi r^2 T) = 8\\pi r^2 T$.\n\n1. **Radius increased from $r$ to $2r$:**\n$$E_1 = 8\\pi T\\big((2r)^2 - r^2\\big) = 24\\pi r^2 T$$\n2. **Two bubbles of radius $r$ coalesce** (assuming volume conservation, $R^3 = 2r^3 \\implies R = 2^{1/3}r$):\n$$E_2 = 2(8\\pi r^2 T) - 8\\pi R^2 T = 8\\pi r^2 T(2 - 2^{2/3})$$\n3. **Ratio:**\n$$\\frac{E_1}{E_2} = \\frac{24\\pi r^2 T}{8\\pi r^2 T(2 - 2^{2/3})} = \\frac{3}{2 - 2^{2/3}}$$\n\n*(Note: Because isothermal coalescence of soap bubbles does not strictly conserve volume due to excess pressure $\\frac{4T}{r}$, all five options were accepted in the official marking scheme.)*",
+            "transcription": {
+              "paragraphs": [
+                "When the radius of a soap bubble is increased from r to 2r isothermally by blowing air, the surface energy of the bubble increases by E₁. When two identical soap bubbles each of radius r made from the same soap solution coalesce to form a single bubble, the surface energy decreases by E₂. What is the magnitude of the ratio of E₁/E₂?"
+              ],
+              "choices": [
+                {
+                  "text": "3/(2 − 2^(2/3))"
+                },
+                {
+                  "text": "4/(2 − 2^(2/3))"
+                },
+                {
+                  "text": "3/(2 − 2^(1/3))"
+                },
+                {
+                  "text": "4/(2 − 2^(1/3))"
+                },
+                {
+                  "text": "3/2^(2/3)"
+                }
+              ]
+            }
+          },
+          {
+            "number": 47,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-47-10.webp",
+                "page": 10
+              }
+            ],
+            "accepted": [
+              4
+            ],
+            "explanation": "Let the engine frequencies be $f_1 > f_2$, the plane's speed be $v$, and the speed of sound be $c = 330\\text{ m s}^{-1}$.\n\n1. **Approaching the observer (Doppler effect):**\n$$\\Delta f_{\\text{app}} = (f_1 - f_2)\\frac{c}{c - v} = 8\\text{ Hz}$$\n2. **Receding from the observer:**\n$$\\Delta f_{\\text{rec}} = (f_1 - f_2)\\frac{c}{c + v} = 2\\text{ Hz}$$\n3. **Divide the two equations:**\n$$\\frac{c + v}{c - v} = \\frac{8}{2} = 4 \\implies c + v = 4c - 4v \\implies 5v = 3c$$\n$$v = \\frac{3}{5} \\times 330\\text{ m s}^{-1} = 198\\text{ m s}^{-1}$$\n\nTherefore, **Option 5 ($198\\text{ m s}^{-1}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "An airplane with two non-identical engines flies over a stationary observer at a low altitude along a horizontal straight path with constant speed. As the plane flies the beat frequency heard by the observer from the two engines changes from 8 Hz to 2 Hz. Assume that the speed at which the plane moves towards and away from the observer is equal to the actual speed of the plane. What is the speed of the airplane? The speed of sound in air is 330 m s⁻¹."
+              ],
+              "choices": [
+                {
+                  "text": "100 m s⁻¹"
+                },
+                {
+                  "text": "125 m s⁻¹"
+                },
+                {
+                  "text": "150 m s⁻¹"
+                },
+                {
+                  "text": "195 m s⁻¹"
+                },
+                {
+                  "text": "198 m s⁻¹"
+                }
+              ]
+            }
+          },
+          {
+            "number": 48,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-48-10.webp",
+                "page": 10
+              }
+            ],
+            "accepted": [
+              1
+            ],
+            "explanation": "1. The student assumed the final temperature was $100\\,^\\circ\\text{C}$ and that a fraction $x$ of water turned into steam.\n2. Obtaining $x > 1$ means the heat released by the hot copper container cooling to $100\\,^\\circ\\text{C}$ is **more than enough** to heat all the water to $100\\,^\\circ\\text{C}$ and vaporise $100\\%$ of it.\n3. Because the lid is closed and there is no heat loss, the leftover heat raises the temperature of the copper and steam **above $100\\,^\\circ\\text{C}$**.\n\nTherefore, **Option 2** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A hot copper container with its copper lid of total mass M is at a temperature θ₁. Water of mass m at temperature θ₂ (θ₂ < θ₁) is poured into the container, and then the lid is quickly closed. A student assumes that a fraction x (in terms of mass) of water converts into steam and does a calculation to find x. If the student finds that x > 1, which of the following is true? Assume that there is no heat loss to the surroundings."
+              ],
+              "choices": [
+                {
+                  "text": "All water has converted into steam and the final temperature of the system is equal to 100 °C."
+                },
+                {
+                  "text": "All water has converted into steam and the final temperature of the system is greater than 100 °C."
+                },
+                {
+                  "text": "All water has converted into steam and the final temperature of the system is less than 100 °C."
+                },
+                {
+                  "text": "Some portion of water has converted into steam and the final temperature of the system is less than 100 °C."
+                },
+                {
+                  "text": "Some portion of water has converted into steam and the final temperature of the system is equal to 100 °C."
+                }
+              ]
+            }
+          },
+          {
+            "number": 49,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-49-10.webp",
+                "page": 10
+              }
+            ],
+            "accepted": [
+              3
+            ],
+            "explanation": "1. **Apply Kirchhoff's current law** at the junction:\n$$I_3 = I_1 + I_2$$\n2. Since both $R_1 > 0$ and $R_3 > 0$, the ratio $\\frac{R_3}{R_3 + R_1}$ is strictly less than $1$.\n3. Multiplying $I_3 = I_1 + I_2$ by $\\frac{R_3}{R_3 + R_1} < 1$ gives:\n$$\\frac{R_3(I_1 + I_2)}{R_3 + R_1} < I_3 \\implies I_3 > \\frac{R_3(I_1 + I_2)}{R_3 + R_1}$$\n\nTherefore, **Option 4** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "Consider the given circuit. Here R₂ > R₁ ≫ R₃. Which of the following inequalities is correct?"
+              ],
+              "choices": [
+                {
+                  "text": "I₃ > 2I₁"
+                },
+                {
+                  "text": "I₃ < 2I₂"
+                },
+                {
+                  "text": "I₃ > 2I₂(R₂/R₁)"
+                },
+                {
+                  "text": "I₃ > R₃(I₁ + I₂)/(R₃ + R₁)"
+                },
+                {
+                  "text": "I₃ > (R₂/R₁)(I₁ + I₂)"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-49-10-figure-1.webp",
+                  "page": 10,
+                  "alt": "Three branches connect common left and right nodes. The top branch has R₂ and current I₂ to the right. The middle branch has R₃ and cell E, positive on the left, and current I₃ to the left. The bottom branch has R₁ and current I₁ to the right."
+                }
+              ]
+            }
+          },
+          {
+            "number": 50,
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/i-50-10.webp",
+                "page": 10
+              }
+            ],
+            "accepted": [
+              2
+            ],
+            "explanation": "1. **Magnetic force does zero work:** The magnetic force $\\vec{F}_B = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to the particle's velocity $\\vec{v}$, so it never changes the particle's speed or kinetic energy.\n2. **Electric force does all the work:** Moving through vertical height $y$ along the electric field $E$ does work $W = qEy$.\n3. **Work–energy theorem** (starting from rest):\n$$\\frac{1}{2}mv^2 = qEy \\implies v = \\sqrt{\\frac{2qEy}{m}}$$\n\nTherefore, **Option 3 ($\\sqrt{2qEy/m}$)** is correct.",
+            "transcription": {
+              "paragraphs": [
+                "A uniform electric field of intensity E acts in +y direction and a uniform magnetic field of flux density B is directed out of the plane of the page as shown in the figure. A particle with mass m and charge +q is released from rest at point O. What is the speed of the charged particle at a vertical height y measured from the horizontal? Neglect gravitational forces."
+              ],
+              "choices": [
+                {
+                  "text": "√(qEy/(2m))"
+                },
+                {
+                  "text": "√(qEy/m)"
+                },
+                {
+                  "text": "√(2qEy/m)"
+                },
+                {
+                  "text": "√(q(E + B)y/m)"
+                },
+                {
+                  "text": "√(2q(E + B)y/m)"
+                }
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/i-50-10-figure-1.webp",
+                  "page": 10,
+                  "alt": "The positive charge starts at the origin O. Electric field arrows point in the positive y direction. Dots show the magnetic field directed out of the page."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "al-physics-en-2026-ii",
+      "title": "2026 A/L Physics (English) · Paper II",
+      "minutes": 180,
+      "paper": {
+        "publisher": "Department of Examinations, Sri Lanka",
+        "code": "AL/2026/01/E-II",
+        "instructions": "Answer all four Part A questions and four of the six Part B questions. For Questions 9 and 10, choose either alternative A or B. The first 10 minutes are for reading. Use g = 10 m s⁻² where required. Calculators are prohibited.",
+        "written": true,
+        "readingMinutes": 10,
+        "items": [
+          {
+            "number": 1,
+            "section": "A",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-01-12.webp",
+                "page": 12
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-01-13.webp",
+                "page": 13
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "An experimental setup used in a school laboratory to find out the density of a liquid is shown in the figure.",
+                "(a) What is the name of the apparatus shown in the figure?",
+                "(b) (i) Name the items marked as M.\n(ii) What is the purpose of having them?\n(iii) Before taking any set of readings these items have to be adjusted. What is this adjustment?",
+                "(c) Give two advantages of using a syringe to draw up liquid columns compared to oral suction.\n(i) Experimental advantage.\n(ii) Health and safety related advantage.",
+                "(d) In the apparatus shown above, the two glass tubes with scales have to be vertical. What is the reason for this?",
+                "(e) (i) The densities of water and the liquid are d_w and d_l respectively. The length of each M is x and the air pressure inside the tubes is P. If h_w and h_l represent the heights of the water column and the liquid column respectively as measured from the top ends of respective M, write down the equation relating P, h_w, h_l, d_w, d_l and x.\n(ii) Rearrange the above equation to determine d_l by plotting a suitable straight line graph keeping h_w as the independent variable.\n(iii) Hence, write down expressions for the gradient and intercept of the graph.\n(iv) If the gradient of the drawn straight line is 0.80, determine d_l. (d_w = 1000 kg m⁻³.)\n(v) Why is it inappropriate to use the intercept over the gradient to determine d_l?",
+                "(f) (i) You are provided with three glass tubes A, B and C. The internal diameters of A, B and C tubes are 15 mm, 6 mm and 0.5 mm respectively. Which glass tube would you select to make the apparatus shown in the above figure?\n(ii) Give reasons as to why you do not select the other two tubes."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-01-12-figure-1.webp",
+                  "page": 12,
+                  "alt": "A syringe connects to the top of an inverted U tube. The left and right legs dip into separate containers labelled Water and Liquid. Each leg has a vertical scale and a marker M of length x. Arrows labelled h_w and h_l run from the tops of the markers to the tops of the respective liquid columns."
+                }
+              ]
+            },
+            "explanation": "## (a)\n**Hare’s apparatus** (inverted U-tube apparatus used to compare liquid densities).\n\n## (b)(i)\n**Indices / pointers / markers** (sliding pointers attached to each tube).\n\n## (b)(ii)\nTo provide a fixed reference level for measuring the vertical heights $h_w$ and $h_l$ of the liquid columns from the liquid surfaces in the beakers.\n\n## (b)(iii)\nBefore taking any readings, adjust each marker $M$ vertically so that its bottom tip **just touches the free surface** of the liquid in its respective beaker.\n\n## (c)(i)\nProvides finer, steadier control of the air pressure inside the tube so the liquid columns can be held at desired heights without oscillations or air leaks.\n\n## (c)(ii)\nPrevents accidental inhalation or ingestion of toxic, corrosive, or volatile liquid or its vapour.\n\n## (d)\nHydrostatic pressure depends on **vertical height** ($P = \\rho g h$). If the tubes were tilted at an angle $\\theta$, the scale reading along the tube would be $l = h / \\cos\\theta \\neq h$, introducing a systematic error.\n\n## (e)(i)\nAt the free surface in each beaker, the pressure is atmospheric pressure $P_0$:\n$$P_0 = P + (h_w + x)d_w g = P + (h_l + x)d_l g$$\nEquating both sides eliminates $P_0$ and $g$:\n$$(h_w + x)d_w = (h_l + x)d_l$$\n\n## (e)(ii)\nRearranging with $h_w$ as the independent variable ($x$-axis) and $h_l$ as the dependent variable ($y$-axis):\n$$h_l = \\left(\\frac{d_w}{d_l}\\right)h_w + x\\left(\\frac{d_w}{d_l} - 1\\right)$$\nPlot **$h_l$** against **$h_w$**.\n\n## (e)(iii)\n- $\\text{Gradient } (m) = \\dfrac{d_w}{d_l}$\n- $\\text{Intercept } (c) = x\\left(\\dfrac{d_w}{d_l} - 1\\right)$\n\n## (e)(iv)\n$$\\frac{d_w}{d_l} = 0.80 \\implies d_l = \\frac{1000}{0.80} = \\mathbf{1250\\text{ kg m}^{-3}}$$\n\n## (e)(v)\nThe intercept depends on $x$, which is small and prone to measurement and meniscus/capillarity errors, whereas the gradient $\\dfrac{d_w}{d_l}$ is independent of $x$ and cancels out constant zero or capillary offsets.\n\n## (f)(i)\nSelect **Tube B** ($6\\text{ mm}$).\n\n## (f)(ii)\n- **Tube A ($15\\text{ mm}$):** Too wide — drawing up tall columns removes a large volume of liquid from the beakers (lowering the beaker levels significantly below $M$) and requires a large syringe volume.\n- **Tube C ($0.5\\text{ mm}$):** Too narrow — strong **capillary rise** (surface tension) introduces large height errors and makes the liquid columns sluggish."
+          },
+          {
+            "number": 2,
+            "section": "A",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-02-13.webp",
+                "page": 13
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-02-14.webp",
+                "page": 14
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-02-15.webp",
+                "page": 15
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "An experiment is conducted in the school laboratory to determine the specific heat capacity of an unknown liquid (L) using the method of cooling. First, a copper calorimeter is filled up to 1 cm from the top of the calorimeter with a known volume of water, heated to 70 °C and allowed to cool in an environment at a constant room temperature of 25 °C. The experiment is then repeated under the exact environmental conditions using the same volume of liquid L. The cooling curves (temperature θ vs. time t) obtained from the two experiments are drawn on the same grid, as shown below.",
+                "(a) Write down an equation for Newton’s law of cooling and identify all the symbols used.",
+                "(b) (i) Why is it essential to use the same calorimeter in both occasions in the experiment?\n(ii) Why must the volumes of water and liquid be equal?",
+                "(c) In this experiment, an electric fan can be used to supply a constant air flow around the calorimeter. Give a reason for this.",
+                "(d) Constant stirring is essential while taking temperature measurements. What is the reason for this?",
+                "(e) The mass of water used is m_w = 0.25 kg and the mass of liquid is m_L = 0.20 kg. The copper calorimeter with the stirrer has a mass of 0.05 kg and the specific heat capacities of copper and water are 400 J kg⁻¹ K⁻¹ and 4200 J kg⁻¹ K⁻¹ respectively.",
+                "(i) At the temperature of 55 °C, the rate of cooling of water is measured to be 0.60 °C min⁻¹. Calculate the rate of loss of heat dQ/dt from the system to the surroundings at this temperature.\n(ii) At the same temperature, the rate of cooling of liquid L is 1.50 °C min⁻¹. Calculate the specific heat capacity C_L of the liquid.",
+                "(f) A student used a small plane mirror to construct the tangent to a cooling curve at 55 °C (mirror method). Write down the steps of the procedure that he has to adopt.\n(i) Related to placing the mirror.\n(ii) Related to drawing the appropriate lines. Give two steps.",
+                "(g) Starting the experiment with initial temperature exceeding 70 °C is not desirable. Give a reason for this."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-02-13-figure-1.webp",
+                  "page": 13,
+                  "alt": "A graph of temperature θ (20 to 80 °C) against time t (0 to 35 minutes), with grid intervals of 10 °C and 5 minutes. Both curves start at 70 °C. The upper curve is water, ending near 40 °C after 27 minutes. The lower curve is liquid L, ending near 30 °C at the same time."
+                }
+              ]
+            },
+            "explanation": "## (a)\n$$\\frac{d\\theta}{dt} = -k(\\theta - \\theta_0)$$\nwhere $\\theta$ is the temperature of the body at time $t$, $\\theta_0$ is the constant room/surrounding temperature, $\\dfrac{d\\theta}{dt}$ is the rate of cooling, and $k$ is a positive constant depending on the surface area, nature of the surface, and thermal capacity of the system.\n\n## (b)(i)\nEnsures identical mass, specific heat capacity, surface area, and surface emissivity/nature, so the heat-loss characteristics remain identical in both runs.\n\n## (b)(ii)\nEnsures the exposed top surface area of the liquid and the wetted wall area of the calorimeter are identical, keeping the effective radiating/convecting area the same.\n\n## (c)\nProvides a steady forced-convection air flow around the calorimeter and keeps the surrounding air temperature uniform, which is required for Newton’s law of cooling to hold.\n\n## (d)\nKeeps the temperature uniform throughout the liquid and calorimeter so the thermometer measures the true average temperature.\n\n## (e)(i)\nConvert the cooling rate to $\\text{K s}^{-1}$: $0.60\\,^\\circ\\text{C min}^{-1} = \\dfrac{0.60}{60} = 0.010\\text{ K s}^{-1}$.\n$$\\frac{dQ}{dt} = (m_w c_w + m_c c_c)\\left|\\frac{d\\theta}{dt}\\right|_w = (0.25 \\times 4200 + 0.05 \\times 400) \\times 0.010 = 1070 \\times 0.010 = \\mathbf{10.7\\text{ W}}\\quad (\\text{or } 642\\text{ J min}^{-1})$$\n\n## (e)(ii)\nAt $55\\,^\\circ\\text{C}$, the rate of heat loss $\\dfrac{dQ}{dt}$ is identical for both liquids:\n$$(m_L C_L + m_c c_c)\\left|\\frac{d\\theta}{dt}\\right|_L = (m_w c_w + m_c c_c)\\left|\\frac{d\\theta}{dt}\\right|_w$$\n$$(0.20 C_L + 20) \\times 1.50 = 1070 \\times 0.60 = 642$$\n$$0.20 C_L + 20 = \\frac{642}{1.50} = 428 \\implies 0.20 C_L = 408 \\implies C_L = \\mathbf{2040\\text{ J kg}^{-1}\\text{ K}^{-1}}$$\n\n## (f)(i)\nStand the small plane mirror vertically (perpendicular to the graph paper) at the $55\\,^\\circ\\text{C}$ point on the curve and rotate it until the curve and its reflection form a single smooth, continuous curve with no kink at the mirror edge.\n\n## (f)(ii)\n1. Draw a straight line along the reflecting edge of the mirror to mark the **normal** at $55\\,^\\circ\\text{C}$.\n2. Using a set square or protractor, draw a straight line **perpendicular** to this normal passing through the $55\\,^\\circ\\text{C}$ point; this is the **tangent**.\n\n## (g)\nAt temperatures well above $70\\,^\\circ\\text{C}$, the excess temperature $(\\theta - \\theta_0)$ is too large for Newton’s law of cooling to remain accurate, and rapid evaporation/radiation causes significant mass and heat losses."
+          },
+          {
+            "number": 3,
+            "section": "A",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-03-15.webp",
+                "page": 15
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-03-16.webp",
+                "page": 16
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "Figure (1)(A) shows an alternative experimental setup that can be used to find the velocity of sound in air using a resonance tube with one end closed and a tuning fork. The principle of this setup is similar to the principle of the setup normally used in the school laboratory. The water level in the tube can be lowered using the attached tap and it can be raised by adding water to the tube.",
+                "(a) (i) Name the other essential item that you need to perform this experiment apart from the tuning fork.\n(ii) Draw the tuning fork at the appropriate place and its orientation in Figure (1)(A).",
+                "(b) Draw the standing wave patterns for the first mode of vibration (fundamental) and the second mode of vibration in the respective figures by considering the end correction of the tube.",
+                "(c) At which position of the tube is the pressure variation of air maximum? Select the correct answer.\nAt the closed end / at the open end.",
+                "(d) (i) Derive an equation for the velocity v of sound in air in terms of the tuning fork frequency f, and the difference in resonance lengths d, shown in Figure (1).\n(ii) If f = 512 Hz and d = 34 cm, calculate the velocity v of sound in air.\n(iii) What happens to the end correction when the internal diameter of the tube is increased? Select the correct answer.\nIncreases / decreases / does not change.",
+                "(e) You are provided with a set of tuning forks and a bottle [see Figure (2)] containing an air cavity of volume V, opened to the atmosphere through a narrow tube of cross-sectional area A and length L with the end correction. Volume V is reduced by adding water. When the air in the tube is disturbed by a vibrating tuning fork, the system produces resonance at a characteristic frequency f given by the following equation. Here v is the velocity of sound in air.\nf = (v/2π)√(A/(VL)).",
+                "(i) What happens to f for a larger L value? Select the correct answer.\nIncreases / decreases / does not change.\n(ii) Which tuning fork do you select first to start the experiment? Select the correct answer.\nHighest frequency tuning fork / lowest frequency tuning fork.\n(iii) Rearrange the equation in (e) above and make V the subject to plot a straight line graph.",
+                "(iv) Label the axes and draw the expected graph corresponding to the equation in (e)(iii).",
+                "(v) Hence, write down an equation for the velocity v of sound in air in terms of the gradient of the graph m, A and L."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-03-15-figure-1.webp",
+                  "page": 15,
+                  "alt": "Figure (1). Two open vertical tubes with taps draining into beakers. The water level in tube A is higher than in tube B by the distance d.",
+                  "afterParagraph": 0
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-03-16-figure-2.webp",
+                  "page": 16,
+                  "alt": "Figure (2). A bottle with water at the bottom and air volume V above it. The bottle is open to the atmosphere through a narrow neck of effective length L and cross-sectional area A.",
+                  "afterParagraph": 5
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-03-16-figure-3.webp",
+                  "page": 16,
+                  "alt": "Blank horizontal and vertical axes through the origin, with arrows pointing to the right and up.",
+                  "afterParagraph": 7
+                }
+              ]
+            },
+            "explanation": "## (a)(i)\nA **metre rule** (or measuring scale) to measure the resonance lengths (and a rubber pad/hammer to strike the tuning fork).\n\n## (a)(ii)\nHold the vibrating tuning fork **horizontally just above the open end** of the resonance tube so its prongs vibrate in a **vertical plane**, sending longitudinal compression waves down into the air column.\n\n## (b)\n- **First mode (fundamental):** Node ($N$) at the water surface, antinode ($A$) at a distance $c$ above the open end; effective length $l_1 + c = \\dfrac{\\lambda}{4}$.\n- **Second mode (first overtone):** Node ($N$) at the water surface, another node $\\dfrac{\\lambda}{2}$ above it, and an antinode ($A$) at distance $c$ above the open end; effective length $l_2 + c = \\dfrac{3\\lambda}{4}$.\n\n## (c)\n**At the closed end** (a displacement node is a pressure antinode, where air particles are compressed and rarefied most strongly).\n\n## (d)(i)\n$$l_1 + c = \\frac{\\lambda}{4}, \\qquad l_2 + c = \\frac{3\\lambda}{4}$$\nSubtracting eliminates the end correction $c$:\n$$d = l_2 - l_1 = \\frac{3\\lambda}{4} - \\frac{\\lambda}{4} = \\frac{\\lambda}{2} \\implies \\lambda = 2d$$\nUsing $v = f\\lambda$:\n$$v = 2fd$$\n\n## (d)(ii)\n$$v = 2 \\times 512 \\times 0.34 = \\mathbf{348.16\\text{ m s}^{-1}} \\approx \\mathbf{348.2\\text{ m s}^{-1}}$$\n\n## (d)(iii)\n**Increases** (since end correction $c \\approx 0.6 r = 0.3 D$).\n\n## (e)(i)\n**Decreases** (from $f = \\dfrac{v}{2\\pi}\\sqrt{\\dfrac{A}{VL}}$, $f \\propto \\dfrac{1}{\\sqrt{L}}$).\n\n## (e)(ii)\n**Lowest frequency tuning fork** (at the start, the air volume $V$ is maximum before adding water, which gives the lowest resonant frequency; as water is added to reduce $V$, $f$ increases).\n\n## (e)(iii)\nSquaring $f = \\dfrac{v}{2\\pi}\\sqrt{\\dfrac{A}{VL}}$ gives:\n$$f^2 = \\frac{v^2 A}{4\\pi^2 V L} \\implies V = \\left(\\frac{v^2 A}{4\\pi^2 L}\\right)\\frac{1}{f^2}$$\n\n## (e)(iv)\nPlot **$V$** on the vertical ($y$) axis against **$\\dfrac{1}{f^2}$** on the horizontal ($x$) axis. The expected graph is a **straight line passing through the origin** with a positive gradient $m$.\n\n## (e)(v)\n$$m = \\frac{v^2 A}{4\\pi^2 L} \\implies v = \\mathbf{2\\pi \\sqrt{\\frac{mL}{A}}}$$"
+          },
+          {
+            "number": 4,
+            "section": "A",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-04-17.webp",
+                "page": 17
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-04-18.webp",
+                "page": 18
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "A student is asked to determine the e.m.f. E and the internal resistance r of a dry cell. A dry cell, a rheostat (0–100 Ω), a resistor with resistance R and connecting wires are provided to him.",
+                "(a) Figure (1) shows a circuit used to determine E and r of the dry cell. Select the most suitable apparatus from the pairs given below for each labelled box in the circuit.\nA: galvanometer / digital voltmeter.\nB: milliammeter / voltmeter.\nC: plug key / tap key.",
+                "(b) (i) Why is a fixed resistor included in the circuit in addition to the rheostat?\n(ii) Two resistors with values of 10 Ω and 1000 Ω are available for R. Which resistance is more suitable to use? Give a reason based on the range of current readings.",
+                "(c) (i) Identify the terminals that should be connected to the circuit in the rheostat shown in Figure (2).\nX and Y / X and Z.",
+                "(ii) Before the key is closed for the first reading, which of the following positions should the slider of the rheostat shown in (c)(i) above be placed for the safety of the circuit?\nSlider close to X / slider close to Y.",
+                "(d) What is the reason for selecting the appropriate key mentioned in (a) above?",
+                "(e) (i) When the current through the dry cell is I, the potential difference across the terminals of the dry cell is V. Write down an equation for the e.m.f. E of the dry cell in terms of V, I, and the internal resistance r of the dry cell.\n(ii) Rearrange the equation in (e)(i) above, in order to plot a straight line graph.",
+                "(f) In the experiment, the following graph was obtained.",
+                "(i) Using the most suitable two points, calculate the gradient of the graph.\n(ii) Hence determine the internal resistance r of the dry cell.\n(iii) By extending the straight line, determine the value of E to the nearest second decimal place.\n(iv) The above dry cell is replaced by another dry cell with lower E value and higher r value. Sketch the straight line that you expect to get on the given grid above.",
+                "(g) If a voltmeter with unknown low resistance is used in the circuit, how would the determined values of E and r above be affected?\n(i) Value of E: will get a higher value / will get a lower value / not affected.\n(ii) Value of r: will get a higher value / will get a lower value / not affected."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-04-17-figure-1.webp",
+                  "page": 17,
+                  "alt": "Figure (1). The dry cell E, with internal resistance r, is in parallel with device A. The outer branch contains the rheostat, fixed resistor R, and devices B and C in series.",
+                  "afterParagraph": 1
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-04-17-figure-2.webp",
+                  "page": 17,
+                  "alt": "Figure (2). The rheostat terminals X and Y connect to the left and right ends of the resistance winding. Z connects to the metal rod used by the slider shown near the centre.",
+                  "afterParagraph": 3
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-04-18-figure-3.webp",
+                  "page": 18,
+                  "alt": "A voltage-versus-current graph with a descending fitted straight line. Current ranges from 0 to 175 mA, labelled every 25 mA. Voltage ranges from 1.35 to 1.60 V, labelled every 0.05 V. The line passes near 50 mA, 1.52 V and 150 mA, 1.40 V.",
+                  "afterParagraph": 7
+                }
+              ]
+            },
+            "explanation": "## (a)\n- **A:** **Digital voltmeter** (connected in parallel across the cell; high resistance draws negligible current).\n- **B:** **Milliammeter** (connected in series; matches the $0\\text{–}175\\text{ mA}$ range of the graph).\n- **C:** **Tap key** (closed only momentarily when taking each reading).\n\n## (b)(i)\nLimits the maximum current in the circuit, protecting the dry cell and milliammeter from excessive current/short-circuiting when the rheostat resistance is reduced to zero.\n\n## (b)(ii)\n**$10\\,\\Omega$** is more suitable. With $1000\\,\\Omega$ and a $\\sim 1.5\\text{ V}$ cell, the maximum current would be only $\\sim 1.5\\text{ mA}$, giving too narrow a current range and negligible terminal voltage drop $Ir$. With $10\\,\\Omega$ and the $0\\text{–}100\\,\\Omega$ rheostat, the current spans roughly $14\\text{ mA}$ to $150\\text{ mA}$, matching the experiment’s graph.\n\n## (c)(i)\n**X and Z** (one fixed end of the coil and the sliding contact rod, allowing the resistance to be varied).\n\n## (c)(ii)\n**Slider close to Y** (places the maximum rheostat resistance in series between $X$ and $Z$, keeping the initial current minimal for safety).\n\n## (d)\nA tap key keeps the circuit closed only momentarily during each measurement, preventing cell polarization, battery discharge, and Joule heating (which would alter $E$ and $r$).\n\n## (e)(i)\n$$E = V + Ir$$\n\n## (e)(ii)\n$$V = -rI + E$$\n(linear form $y = mx + c$, with $V$ on the $y$-axis and $I$ on the $x$-axis).\n\n## (f)(i)\nUsing the two clear points $(50\\text{ mA},\\, 1.52\\text{ V})$ and $(150\\text{ mA},\\, 1.40\\text{ V})$:\n$$\\text{Gradient} = \\frac{1.40 - 1.52}{(150 - 50) \\times 10^{-3}} = \\frac{-0.12}{0.10} = \\mathbf{-1.2\\,\\Omega}$$\n\n## (f)(ii)\n$$r = -\\text{Gradient} = \\mathbf{1.2\\,\\Omega}$$\n\n## (f)(iii)\nExtending the line to $I = 0$ (or substituting $(0.050\\text{ A},\\, 1.52\\text{ V})$):\n$$E = V + Ir = 1.52 + (0.050)(1.2) = \\mathbf{1.58\\text{ V}}$$\n\n## (f)(iv)\nDraw a straight line with a **lower $y$-intercept** ($< 1.58\\text{ V}$) and a **steeper downward slope** (larger magnitude of gradient).\n\n## (g)(i)\n**Will get a lower value.** Current through the voltmeter ($I_V = V/R_V$) gives $V = E - (I + V/R_V)r \\implies V = \\dfrac{E}{1 + r/R_V} - \\left(\\dfrac{r}{1 + r/R_V}\\right)I$, so the apparent intercept $\\dfrac{E}{1 + r/R_V} < E$.\n\n## (g)(ii)\n**Will get a lower value.** From the same relation, the apparent slope magnitude $\\dfrac{r}{1 + r/R_V} < r$."
+          },
+          {
+            "number": 5,
+            "section": "B",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-05-19.webp",
+                "page": 19
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-05-20.webp",
+                "page": 20
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "Read the following passage and answer the questions.\nA hydroelectric power station uses the gravitational potential energy of water collected in reservoirs situated in high altitudes to generate electricity. When electricity is needed, controlled gates open to allow this stored water to descend through a thick steel pipe (penstock) as shown in Figure (1). Due to gravity, the falling water builds immense water pressure as it nears the end of its journey.",
+                "At the lower end of the steel pipe, this large volume of water is allowed to flow through a nozzle. The nozzle creates a very high-velocity jet of water that provides the mechanical force needed to rotate a turbine. This turbine is known as Pelton turbine named after L. A. Pelton who invented it in 1880. This consists of a wheel, which is a circular disc and on the periphery of it, a number of Pelton buckets are mounted with equal spacing between them. Each bucket consists of two semi-ellipsoidal shaped cups (see Figure 2).",
+                "Water striking a bucket forces the wheel to rotate at high speed, converting the water’s kinetic energy into mechanical rotational energy. This rotating wheel is connected to a central shaft that turns a large electrical generator. The generator has powerful magnets which rotate inside stationary ring of copper coils. This process, through electromagnetic induction, creates electrical current and sends across the national transmission grid. Unlike fossil-fuel stations, hydroelectric power stations generate no direct greenhouse gases, other toxic gases like carbon monoxide and sulfur dioxide, particulate matter and ash. Figures are not drawn to scale.",
+                "(a) Why is it essential to store water in high altitude reservoirs in a hydroelectric power station?",
+                "(b) What is the shape of the cups of a bucket mounted on the periphery of the turning wheel?",
+                "(c) State in order the four energy types involved in the energy transformation of a hydroelectric power station.",
+                "(d) What is the principle behind generating electricity from rotating magnets inside fixed copper coils?",
+                "(e) Why is electricity generation from hydropower very much suitable over burning fossil fuels?",
+                "(f) (i) In a hydroelectric power station the water level in the reservoir is at a vertical height of 540.0 m above the horizontal level AB shown in Figure (1). The reservoir is open to atmospheric pressure P and the pressure of water just before it enters the nozzle is 54.875P. Assuming that the surface area of the reservoir is large, the water flow is steady and water is non-viscous, calculate the speed of water v′ before it enters the nozzle. Atmospheric pressure P = 10⁵ Pa. Density of water = 10³ kg m⁻³.",
+                "(ii) If the ratio of the internal cross-sectional area of the penstock to the internal cross-sectional area of the nozzle outlet is 20, determine the velocity v of the horizontal water jet ejecting from the nozzle at B. Assume that water is incompressible.\n(iii) Calculate the rate of mass flow m of water leaving from the nozzle. Internal diameter of the nozzle outlet is 20 cm. Take π = 3.",
+                "(g) (i) When the water jet with velocity v calculated in (f)(ii) strikes a bucket, it acquires a horizontal velocity u. Write down an equation for the velocity vᵣ of the incoming water jet relative to the bucket in terms of v and u (v > u).\n(ii) As shown in Figure (2), when the water jet strikes the center of the bucket, it divides into two equal streams. Write down an equation for the horizontal component of the velocity vₑ of the outgoing water stream relative to the upper cup when it leaves the upper cup in terms of vᵣ and α. Assume that the relative speed of the water jet is unchanged throughout the flow.",
+                "(iii) The rate of mass flow of water incident on the upper cup will be m/2, where m was calculated in (f)(iii). Show that the horizontal force F acting on the upper cup due to the rate of change of momentum of the water stream is given by F = (m/2)vᵣ(1 + cos α) once the steady state is achieved.\n(iv) Write down the total horizontal force F′ acting on the bucket in terms of F.",
+                "(h) (i) If the mean diameter of the wheel with buckets is 1.5 m and it rotates with 720 revolutions per minute, determine u mentioned in (g)(i). Take π = 3.\n(ii) Calculate the value of F′. α = 20° and take cos 20° = 0.95.\n(iii) Calculate the input power imparted to the wheel. Give your answer to the nearest MW."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-05-19-figure-1.webp",
+                  "page": 19,
+                  "alt": "Figure (1). A reservoir surface is 540.0 m above horizontal level AB. A steel penstock carries water down to a nozzle. The speed is v′ before the nozzle and v when the jet emerges at B toward the wheel with Pelton buckets.",
+                  "afterParagraph": 0
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-05-19-figure-2.webp",
+                  "page": 19,
+                  "alt": "Figure (2). A horizontal jet travels right from the nozzle to the center of a two-cup Pelton bucket. The outgoing streams curve back left, with the upper one making angle α with the horizontal.",
+                  "afterParagraph": 2
+                }
+              ]
+            },
+            "explanation": "## (a)\nTo give the water a large **gravitational potential energy** ($mgh$), which converts into high pressure and kinetic energy as it descends through the penstock.\n\n## (b)\n**Two semi-ellipsoidal shaped cups** per bucket.\n\n## (c)\n**Gravitational potential energy $\\rightarrow$ Kinetic energy (of water jet) $\\rightarrow$ Mechanical rotational energy (of turbine) $\\rightarrow$ Electrical energy.**\n\n## (d)\n**Electromagnetic induction** (Faraday’s law).\n\n## (e)\nProduces **no direct greenhouse gases** ($\\text{CO}_2$), toxic gases ($\\text{CO}$, $\\text{SO}_2$), particulate matter, or ash (and is a renewable energy source).\n\n## (f)(i)\nApplying Bernoulli’s equation between the reservoir surface ($v_0 \\approx 0$, pressure $P$, height $h = 540.0\\text{ m}$) and just before the nozzle (pressure $54.875P$, height $0$):\n$$P + \\rho g h = 54.875P + \\frac{1}{2}\\rho v'^2$$\n$$10^5 + (1000)(10)(540.0) = 54.875 \\times 10^5 + \\frac{1}{2}(1000)v'^2$$\n$$55.0 \\times 10^5 = 54.875 \\times 10^5 + 500v'^2 \\implies 500v'^2 = 12\\,500 \\implies v'^2 = 25 \\implies v' = \\mathbf{5.0\\text{ m s}^{-1}}$$\n\n## (f)(ii)\nBy the continuity equation ($A_{\\text{pen}} v' = A_{\\text{noz}} v$):\n$$v = \\left(\\frac{A_{\\text{pen}}}{A_{\\text{noz}}}\\right)v' = 20 \\times 5.0 = \\mathbf{100\\text{ m s}^{-1}}$$\n\n## (f)(iii)\nWith $d = 20\\text{ cm} \\implies r = 0.10\\text{ m}$ and $\\pi = 3$:\n$$A_{\\text{noz}} = \\pi r^2 = 3 \\times (0.10)^2 = 0.03\\text{ m}^2$$\n$$m = \\rho A_{\\text{noz}} v = 1000 \\times 0.03 \\times 100 = \\mathbf{3000\\text{ kg s}^{-1}}$$\n\n## (g)(i)\n$$v_r = v - u$$\n\n## (g)(ii)\n$$v_e = -v_r \\cos\\alpha$$\n(magnitude $v_r \\cos\\alpha$, directed opposite to the incoming jet).\n\n## (g)(iii)\nRate of change of horizontal momentum of the upper stream (mass flow rate $m/2$):\n$$F = \\frac{m}{2}\\big(v_r - (-v_r \\cos\\alpha)\\big) = \\frac{m}{2}v_r(1 + \\cos\\alpha)$$\n\n## (g)(iv)\nBy symmetry, both cups experience equal horizontal force $F$:\n$$F' = 2F$$\n\n## (h)(i)\nWith $D = 1.5\\text{ m}$, $f = 720\\text{ rpm} = 12\\text{ rev s}^{-1}$, and $\\pi = 3$:\n$$u = \\pi D f = 3 \\times 1.5 \\times 12 = \\mathbf{54\\text{ m s}^{-1}}$$\n\n## (h)(ii)\nHere $v_r = v - u = 100 - 54 = 46\\text{ m s}^{-1}$ and $\\cos 20^\\circ = 0.95$:\n$$F' = m v_r (1 + \\cos\\alpha) = 3000 \\times 46 \\times (1 + 0.95) = 138\\,000 \\times 1.95 = \\mathbf{269\\,100\\text{ N}} \\approx \\mathbf{2.69 \\times 10^5\\text{ N}}$$\n\n## (h)(iii)\n$$P_{\\text{in}} = F' u = 269\\,100 \\times 54 = 14\\,531\\,400\\text{ W} \\approx \\mathbf{15\\text{ MW}}$$"
+          },
+          {
+            "number": 6,
+            "section": "B",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-06-20.webp",
+                "page": 20
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-06-21.webp",
+                "page": 21
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "(a) Consider two media, medium 1 and medium 2, separated by a horizontal interface. A wave travels through medium 1 and refracts into medium 2. The angle of incidence in medium 1 is i and the angle of refraction in medium 2 is r. The wave velocities in media 1 and 2 are V₁ and V₂ respectively. Snell’s laws can be applied to any type of wave refraction.\n(i) Write down an equation for the refractive index (₁n₂) of medium 2 relative to medium 1 in terms of i and r.\n(ii) Write down an equation for the refractive index ₁n₂ in terms of V₁ and V₂.",
+                "(b) The earth’s crust can be modelled as parallel sedimentary layers, each with a characteristic wave velocity V. Low-frequency sound waves generated at point P near the earth surface undergo reflection and refraction at the layer boundaries before being detected by receivers placed on the surface. The wave velocities and subsurface layer structure can be determined by analysing the arrival times of these waves.",
+                "The waves propagating through the earth obey the laws of reflection and refraction (Snell’s laws) at the layer boundaries. Furthermore, the wave velocity within each layer is assumed to be constant and independent of direction.",
+                "In such exploration, three possible ray paths of the generated waves arriving at the receiver are shown in the diagram. The first wave (direct wave) travels directly from the source P to the receiver S through layer 1 with velocity V₁. The second wave (reflected wave) travels from the source P to the receiver S after being reflected at point T on the boundary between layers 1 and 2 with velocity V₁. The third wave (head wave) travels from the source P through layer 1 with velocity V₁, undergoes critical refraction at point Q with the incident angle equal to the critical angle C, and then propagates along the interface in layer 2 with velocity V₂. It is subsequently critically refracted back into layer 1 at point R at the same critical angle C and finally arrives at the receiver S as shown in the diagram.",
+                "(i) The wave generated at point P travelling through layer 1 along a straight line arrives at the receiver S after 0.25 s. The receiver is positioned x = 1000 m away from the source. Calculate the wave velocity V₁ in layer 1.\n(ii) If the frequency of the above waves is 50 Hz, determine the wavelength λ of the waves travelling in layer 1.",
+                "(c) The wave travelling from the source P is reflected at the boundary between layer 1 and layer 2 at T and returns to the receiver S after 0.40 s.\n(i) Using the wave velocity V₁ calculated in (b)(i) and the arrival time of the reflected wave, calculate the total distance PTS travelled by the reflected wave.\n(ii) Hence, using the geometry of the reflected wave path, calculate the thickness h of layer 1. Take √39 = 6.25.",
+                "(d) Consider PQRS wave path as shown in the diagram.\n(i) Using the condition for critical refraction at point Q, write an equation for the critical angle C in terms of the wave velocity V₁ in layer 1 and the wave velocity V₂ in layer 2.",
+                "(ii) If the total travel time of the critically refracted wave (head wave) from the source P to the receiver S, traveling via the path PQRS, is T_H, show that T_H = x/V₂ + [2h/(V₁ cos C)](1 − V₁²/V₂²). Take tan C = sin C/cos C. Hint: T_H = PQ/V₁ + QR/V₂ + RS/V₁, where x is the distance between the source and the receiver and h is the thickness of layer 1.",
+                "(iii) Two receivers placed at two different horizontal distances from the source detect critically refracted waves generated from the source. At x₁ = 1000 m the arrival time of the head wave is t₁ = 0.39 s. At x₂ = 1600 m the arrival time is t₂ = 0.51 s. The travel time of the head wave obtained in (d)(ii) can be rewritten as T_H = x/V₂ + A, where A is a constant and x is the horizontal distance from the source to the receiver. Determine the wave velocity V₂ in layer 2.\n(iv) Using the equation in (a)(ii), determine ₁n₂."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-06-20-figure-1.webp",
+                  "page": 20,
+                  "alt": "Source P and receiver S lie on the ground surface, separated by x. Layer 1 is h thick and has velocity V₁, less than V₂ in layer 2. The straight ray goes from P to S, the reflected ray P–T–S reflects at the boundary, and the head wave P–Q–R–S travels along the boundary from Q to R, with angle C to the normal on both sloping legs.",
+                  "afterParagraph": 2
+                }
+              ]
+            },
+            "explanation": "## (a)(i)\n$$ {}_1n_2 = \\frac{\\sin i}{\\sin r}$$\n\n## (a)(ii)\n$$ {}_1n_2 = \\frac{V_1}{V_2}$$\n\n## (b)(i)\n$$V_1 = \\frac{x}{t} = \\frac{1000}{0.25} = \\mathbf{4000\\text{ m s}^{-1}}$$\n\n## (b)(ii)\n$$\\lambda = \\frac{V_1}{f} = \\frac{4000}{50} = \\mathbf{80\\text{ m}}$$\n\n## (c)(i)\n$$PTS = V_1 t = 4000 \\times 0.40 = \\mathbf{1600\\text{ m}}$$\n\n## (c)(ii)\nBy symmetry, $PT = TS = 800\\text{ m}$ and the horizontal half-distance is $\\dfrac{x}{2} = 500\\text{ m}$. By Pythagoras’ theorem:\n$$h = \\sqrt{800^2 - 500^2} = 100\\sqrt{64 - 25} = 100\\sqrt{39} = 100 \\times 6.25 = \\mathbf{625\\text{ m}}$$\n\n## (d)(i)\nAt critical refraction ($r = 90^\\circ$):\n$$\\sin C = \\frac{V_1}{V_2}$$\n\n## (d)(ii)\nFrom the geometry, $PQ = RS = \\dfrac{h}{\\cos C}$ and $QR = x - 2h\\tan C$. Substituting into $T_H = \\dfrac{PQ}{V_1} + \\dfrac{QR}{V_2} + \\dfrac{RS}{V_1}$:\n$$T_H = \\frac{2h}{V_1\\cos C} + \\frac{x - 2h\\tan C}{V_2} = \\frac{x}{V_2} + \\frac{2h}{V_1\\cos C} - \\frac{2h\\sin C}{V_2\\cos C}$$\n$$T_H = \\frac{x}{V_2} + \\frac{2h}{V_1\\cos C}\\left(1 - \\frac{V_1\\sin C}{V_2}\\right)$$\nUsing $\\sin C = \\dfrac{V_1}{V_2}$:\n$$T_H = \\frac{x}{V_2} + \\frac{2h}{V_1\\cos C}\\left(1 - \\frac{V_1^2}{V_2^2}\\right)$$\n\n## (d)(iii)\nSince $T_H = \\dfrac{x}{V_2} + A$, the gradient of $T_H$ vs $x$ is $\\dfrac{1}{V_2}$:\n$$\\frac{1}{V_2} = \\frac{t_2 - t_1}{x_2 - x_1} = \\frac{0.51 - 0.39}{1600 - 1000} = \\frac{0.12}{600} = 2.0 \\times 10^{-4}\\text{ s m}^{-1}$$\n$$V_2 = \\frac{1}{2.0 \\times 10^{-4}} = \\mathbf{5000\\text{ m s}^{-1}}$$\n\n## (d)(iv)\n$$ {}_1n_2 = \\frac{V_1}{V_2} = \\frac{4000}{5000} = \\mathbf{0.80}$$"
+          },
+          {
+            "number": 7,
+            "section": "B",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-07-21.webp",
+                "page": 21
+              },
+              {
+                "url": "/papers/al-physics-en-2026/ii-07-22.webp",
+                "page": 22
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "(a) An industrial laboratory tests a lubricant fluid before it is used in a hydraulic system. Its coefficient of viscosity can be measured using the modified parallel-plate viscometer shown in Figure (1). The viscometer consists of a smooth square upper plate of side length L placed above a larger smooth fixed plate. The plates are separated by a small uniform gap h, which is completely filled with the test fluid. The upper plate is connected by a light inextensible string passing over a frictionless pulley to a hanging mass M.",
+                "As the upper plate moves, the displacement of point A on the plate is continuously measured using a displacement sensor. After a short time, the upper plate attains a constant velocity. During this steady motion, point A is observed to move a distance s in a time interval t.",
+                "(i) Considering the steady motion, obtain an equation for the coefficient of viscosity of the fluid η in terms of M, L, s, t and h.\n(ii) In the experiment, the viscometer is operated using a mass of M = 0.50 kg. During steady motion, point A on the upper plate moves a distance of 0.20 m in 8.0 s. L = 0.10 m and h = 0.10 mm. Calculate the coefficient of viscosity η of the fluid.",
+                "(b) Figure (2) shows a sectional view of a coaxial-cylinder rotating viscometer, commonly used in industrial laboratories to measure the coefficient of viscosity. The outer cylinder rotates while the inner cylinder is suspended by a torsion rod. The viscous force exerted by the fluid produces a torque on the inner cylinder, causing the torsion rod to twist by an angle θ.",
+                "(i) If the torsional constant of the rod is C, write down an equation for the restoring torque τ of the rod in terms of C and the angular deflection θ in radians.\n(ii) The viscous force acting on the inner cylinder is 10.0 N. If the radius of the inner cylinder is 5.0 cm and the angular deflection of the torsion rod is 0.20 rad, calculate the torsional constant C of the rod.",
+                "(c) A viscous fluid can be used to detect the variation of the diameters of very small metal spheres made of the same material, as shown in Figure (3). Here a small steel sphere is released at rest inside a vertical transparent tube filled with the fluid. After attaining terminal velocity, the sphere moves downward and activates a switch at the bottom of the tube. The time taken to activate the switch will be different for spheres of different diameters.",
+                "(i) Derive an equation for the terminal velocity vₜ of the steel sphere in terms of its radius r, density of the material of the sphere ρₛ, density of the fluid ρ_f and coefficient of viscosity η.\n(ii) Write down an equation for the time T taken by the sphere in terms of vₜ and H if it travels a vertical height H after reaching terminal velocity.",
+                "(iii) I. A steel sphere made of material of density 8000 kg m⁻³ and radius 5.0 mm is released in a fluid of coefficient of viscosity 1.0 Pa s and density 800 kg m⁻³. After reaching terminal velocity, the sphere travels a distance of 0.50 m before activating the switch. Calculate the time taken by the sphere to activate the switch after reaching terminal velocity.\nII. Two spheres A and B made of the same material, with sphere B having a smaller radius than A, are released at rest inside the tube at the same time. Which sphere will activate the switch first?",
+                "(iv) During the experiment, if the temperature of the fluid increases, explain how this affects the time calculated in (c)(iii)."
+              ],
+              "figures": [
+                {
+                  "url": "/papers/al-physics-en-2026/ii-07-21-figure-1.webp",
+                  "page": 21,
+                  "alt": "Figure (1). A sensor is above point A on the upper plate. The upper plate rests on a film of fluid above a fixed plate. A string runs from the upper plate to the right over a pulley and down to a hanging mass M.",
+                  "afterParagraph": 1
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-07-21-figure-2.webp",
+                  "page": 21,
+                  "alt": "Figure (2). A rotating outer cylinder surrounds an inner cylinder of radius 5.0 cm. Fluid fills the gap. A vertical torsion rod attached to an overhead support suspends the inner cylinder.",
+                  "afterParagraph": 3
+                },
+                {
+                  "url": "/papers/al-physics-en-2026/ii-07-22-figure-3.webp",
+                  "page": 22,
+                  "alt": "Figure (3). A sphere descends through liquid in a vertical tube toward a switch at the bottom. The diagram marks the falling distance H from an upper point within the tube to the switch.",
+                  "afterParagraph": 5
+                }
+              ]
+            },
+            "explanation": "## (a)(i)\nDuring steady motion, the constant velocity of the upper plate is $v = \\dfrac{s}{t}$, and the viscous drag force balances the hanging weight $Mg$:\n$$F = \\eta A \\frac{v}{h} = \\eta L^2 \\frac{s}{th} = Mg \\implies \\eta = \\frac{Mgth}{L^2 s}$$\n\n## (a)(ii)\nWith $M = 0.50\\text{ kg}$, $s = 0.20\\text{ m}$, $t = 8.0\\text{ s}$, $L = 0.10\\text{ m}$, $h = 0.10\\text{ mm} = 1.0 \\times 10^{-4}\\text{ m}$, and $g = 10\\text{ m s}^{-2}$:\n$$\\eta = \\frac{0.50 \\times 10 \\times 8.0 \\times 1.0 \\times 10^{-4}}{(0.10)^2 \\times 0.20} = \\frac{4.0 \\times 10^{-3}}{2.0 \\times 10^{-3}} = \\mathbf{2.0\\text{ Pa s}}$$\n\n## (b)(i)\n$$\\tau = C\\theta$$\n\n## (b)(ii)\nWith $F = 10.0\\text{ N}$, $r = 5.0\\text{ cm} = 0.050\\text{ m}$, and $\\theta = 0.20\\text{ rad}$:\n$$\\tau = Fr = 10.0 \\times 0.050 = 0.50\\text{ N m}$$\n$$C = \\frac{\\tau}{\\theta} = \\frac{0.50}{0.20} = \\mathbf{2.5\\text{ N m rad}^{-1}}$$\n\n## (c)(i)\nAt terminal velocity, downward weight equals upward buoyancy plus Stokes’ viscous drag:\n$$\\frac{4}{3}\\pi r^3 \\rho_s g = \\frac{4}{3}\\pi r^3 \\rho_f g + 6\\pi \\eta r v_t$$\n$$6\\pi \\eta r v_t = \\frac{4}{3}\\pi r^3 (\\rho_s - \\rho_f)g \\implies v_t = \\frac{2r^2(\\rho_s - \\rho_f)g}{9\\eta}$$\n\n## (c)(ii)\n$$T = \\frac{H}{v_t}$$\n\n## (c)(iii)\n- **I.** With $r = 5.0 \\times 10^{-3}\\text{ m}$, $\\rho_s = 8000\\text{ kg m}^{-3}$, $\\rho_f = 800\\text{ kg m}^{-3}$, $\\eta = 1.0\\text{ Pa s}$, and $H = 0.50\\text{ m}$:\n$$v_t = \\frac{2 \\times (5.0 \\times 10^{-3})^2 \\times (8000 - 800) \\times 10}{9 \\times 1.0} = \\frac{50 \\times 10^{-6} \\times 7200 \\times 10}{9} = 0.40\\text{ m s}^{-1}$$\n$$T = \\frac{H}{v_t} = \\frac{0.50}{0.40} = \\mathbf{1.25\\text{ s}}$$\n- **II.** **Sphere A** activates the switch first (since $v_t \\propto r^2$ and sphere A has a larger radius than sphere B, it reaches a higher terminal velocity).\n\n## (c)(iv)\nIncreasing temperature **decreases the viscosity $\\eta$** of the fluid. This **increases the terminal velocity $v_t$** and therefore **decreases the time $T$** taken to activate the switch."
+          },
+          {
+            "number": 8,
+            "section": "B",
+            "diagrams": [
+              {
+                "url": "/papers/al-physics-en-2026/ii-08-22.webp",
+                "page": 22
+              }
+            ],
+            "transcription": {
+              "paragraphs": [
+                "Artemis II mission took place from April 1 to April 10 in 2026. It was the first crewed flight of the Orion spacecraft around the moon and back, making history by flying further than any humans have before. Instead of directly launching from the ground to the moon, the spacecraft orbits (known as parking orbit) around the earth first, then fired its engines to achieve the precise velocity required to enter a trajectory heading towards the moon.",
+                "(a) Consider the Orion spacecraft of mass m orbiting around the earth with speed vₒ in a circular orbit with radius r from the center of the earth. Assume that the earth is a solid uniform sphere of mass M and the spacecraft is a point object. The universal gravitation constant is G.",
+                "(i) Derive an equation for the orbital speed vₒ of the spacecraft in terms of M, r and G.\n(ii) Show that the orbital period T of the spacecraft is given by T = 2π√(r³/(MG)).\n(iii) Derive an equation for the total mechanical energy E of the spacecraft in terms of M, m, r and G.\n(iv) Show that the escape velocity vₑ of the spacecraft from the circular orbit with radius r is given by vₑ = √(2GM/r).\n(v) Hence, write down an equation for vₑ in terms of vₒ.",
+                "(b) Even though the Orion spacecraft’s parking orbit is elliptical, assume that it stayed in a circular parking orbit at an altitude of 400 km from the earth surface. Radius of the earth R = 6.6 × 10⁶ m. Mass of the earth M = 6.0 × 10²⁴ kg. Take G = 7.0 × 10⁻¹¹ N m² kg⁻².",
+                "(i) Using the equation derived in (a)(i), calculate the orbital speed vₒ of the Orion spacecraft orbiting along the parking orbit. Take √60 = 7.75.\n(ii) Using the equation derived in (a)(iii), calculate the total mechanical energy E of the spacecraft. Mass of the spacecraft m = 3.3 × 10⁴ kg.\n(iii) Using conservation of mechanical energy, show that the minimum launching speed v_L on the earth that the spacecraft should have in order to arrive at the parking orbit is given by v_L = √[GM(2/R − 1/r)].\n(iv) Calculate the value of v_L. Take √(740/11) = 8.2.\n(v) Using the relationship in (a)(v), calculate the escape velocity vₑ of the spacecraft from the parking orbit. Take √2 = 1.4.",
+                "(vi) Calculate the orbital period T of the spacecraft. Take π = 3 and 42/√60 = 5.4.\n(vii) How many orbits per day will it complete?\n(viii) The actual time for the Orion spacecraft to go around the parking orbit with the orbital speed calculated in (b)(i) took one day. Give the reason for this."
+              ]
+            },
+            "explanation": "## (a)(i)\nGravitational attraction provides the centripetal force:\n$$\\frac{GMm}{r^2} = \\frac{mv_o^2}{r} \\implies v_o = \\sqrt{\\frac{GM}{r}}$$\n\n## (a)(ii)\n$$T = \\frac{2\\pi r}{v_o} = 2\\pi r\\sqrt{\\frac{r}{GM}} = 2\\pi\\sqrt{\\frac{r^3}{MG}}$$\n\n## (a)(iii)\n$$E = K + U = \\frac{1}{2}mv_o^2 - \\frac{GMm}{r} = \\frac{GMm}{2r} - \\frac{GMm}{r} = -\\frac{GMm}{2r}$$\n\n## (a)(iv)\nTo escape to infinity with zero kinetic energy ($E_{\\text{final}} = 0$):\n$$\\frac{1}{2}mv_e^2 - \\frac{GMm}{r} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{r}}$$\n\n## (a)(v)\n$$v_e = \\sqrt{2}\\,v_o$$\n\n## (b)(i)\nHere $r = R + h = 6.6 \\times 10^6 + 0.4 \\times 10^6 = 7.0 \\times 10^6\\text{ m}$:\n$$v_o = \\sqrt{\\frac{7.0 \\times 10^{-11} \\times 6.0 \\times 10^{24}}{7.0 \\times 10^6}} = \\sqrt{60 \\times 10^6} = \\sqrt{60} \\times 10^3 = \\mathbf{7.75 \\times 10^3\\text{ m s}^{-1}}\\quad (7.75\\text{ km s}^{-1})$$\n\n## (b)(ii)\nWith $m = 3.3 \\times 10^4\\text{ kg}$:\n$$E = -\\frac{7.0 \\times 10^{-11} \\times 6.0 \\times 10^{24} \\times 3.3 \\times 10^4}{2 \\times 7.0 \\times 10^6} = -3.0 \\times 10^7 \\times 3.3 \\times 10^4 = \\mathbf{-9.9 \\times 10^{11}\\text{ J}}$$\n\n## (b)(iii)\nBy conservation of mechanical energy from Earth’s surface (radius $R$) to the parking orbit (radius $r$):\n$$\\frac{1}{2}mv_L^2 - \\frac{GMm}{R} = -\\frac{GMm}{2r} \\implies v_L^2 = GM\\left(\\frac{2}{R} - \\frac{1}{r}\\right) \\implies v_L = \\sqrt{GM\\left(\\frac{2}{R} - \\frac{1}{r}\\right)}$$\n\n## (b)(iv)\n$$v_L = \\sqrt{7.0 \\times 10^{-11} \\times 6.0 \\times 10^{24}\\left(\\frac{2}{6.6 \\times 10^6} - \\frac{1}{7.0 \\times 10^6}\\right)} = \\sqrt{4.2 \\times 10^8 \\times \\frac{14.0 - 6.6}{46.2}} = \\sqrt{\\frac{740}{11} \\times 10^6} = \\mathbf{8.2 \\times 10^3\\text{ m s}^{-1}}$$\n\n## (b)(v)\n$$v_e = \\sqrt{2}\\,v_o = 1.4 \\times 7.75 \\times 10^3 = \\mathbf{1.085 \\times 10^4\\text{ m s}^{-1}}\\quad (10.85\\text{ km s}^{-1})$$\n\n## (b)(vi)\n$$T = \\frac{2\\pi r}{v_o} = \\frac{2 \\times 3 \\times 7.0 \\times 10^6}{\\sqrt{60} \\times 10^3} = \\frac{42}{\\sqrt{60}} \\times 10^3 = 5.4 \\times 10^3\\text{ s} = \\mathbf{5400\\text{ s}}\\quad (90\\text{ min})$$\n\n## (b)(vii)\n$$\\frac{24 \\times 3600\\text{ s}}{5400\\text{ s}} = \\mathbf{16\\text{ orbits day}^{-1}}$$\n\n## (b)(viii)\nThe actual parking orbit was a **highly elliptical orbit** with a much larger semi-major axis (reaching a far higher apogee altitude than $400\\text{ km}$), so by Kepler’s third law ($T \\propto a^{3/2}$) its period was $24\\text{ hours}$ (1 day)."
+          },
+          {
+            "number": 9,
+            "section": "B",
+            "diagrams": [],
+            "alternatives": [
+              {
+                "label": "A",
+                "diagrams": [
+                  {
+                    "url": "/papers/al-physics-en-2026/ii-09a-23.webp",
+                    "page": 23
+                  }
+                ],
+                "transcription": {
+                  "paragraphs": [
+                    "An induction cooker shown in Figure (1) is a fast, without flames and efficient heating device that uses an alternating magnetic field to generate heat directly within electrically conductive materials. It works by creating eddy currents through electromagnetic induction. A metal pot is placed on top of an induction cooker.",
+                    "Figure (2) shows the uniform circular conducting bottom of the pot. It is a thin disk of radius l and thickness h. The induction cooker produces a magnetic field of flux density B which is directed into the plane of the disk and varies with time t at a constant rate of ΔB/Δt. Consider a small circular strip of radius r, width Δr and thickness h situated on the disk as shown in Figure (2).",
+                    "(a) (i) Write down an equation for the magnitude of induced e.m.f. ε in the loop of radius r in terms of r and ΔB/Δt.",
+                    "(ii) The resistivity of the conducting material of the disk is ρ. Write down an equation for the resistance R of the circular strip of radius r, width Δr and thickness h in terms of ρ, r, Δr and h. Take the length of the circular strip as the circumference of the loop of radius r.",
+                    "(iii) Hence, derive an equation for the current ΔI induced in the strip in terms of ρ, r, Δr, h and ΔB/Δt. Assume that the e.m.f. induced in the strip is constant throughout the strip and is equal to the expression obtained in (a)(i).\n(iv) Derive an equation for the rate of heat generated ΔP in the strip in terms of ρ, r, Δr, h and ΔB/Δt.",
+                    "(v) The rate of heat generated P in the whole disk is given by P = [πl⁴h/(8ρ)](ΔB/Δt)². The bottom of the pot is made of cast iron and it has specifications of l = 0.1 m, h = 2.0 × 10⁻⁴ m and ρ = 8 × 10⁻⁷ Ω m. The induction cooker coil produces ΔB/Δt = 4000 T s⁻¹. Calculate the total rate of heat generated P in the bottom of the pot. Take π = 3.",
+                    "(b) Standard household power runs at 50 Hz. Induction cookers increase this up to a frequency range of 20 kHz to 50 kHz. What is the reason for this?",
+                    "(c) Can clay pots be used with induction cookers? Give reasons for your answer.",
+                    "(d) To cook a certain food 1.8 kW h of heat is needed. How much energy (in kW h) must be drawn from the main supply in order to cook this food using\n(i) an induction cooker with efficiency 90%, and\n(ii) an electric hot plate with efficiency 60%?"
+                  ],
+                  "figures": [
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-09a-23-figure-1.webp",
+                      "page": 23,
+                      "alt": "Figure (1). The metal pot rests on the cooker surface over a flat spiral coil supplied with high frequency AC. Curving magnetic field lines loop around the coil and pass through the bottom of the pot.",
+                      "afterParagraph": 0
+                    },
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-09a-23-figure-2.webp",
+                      "page": 23,
+                      "alt": "Figure (2). Looking down on the disk, the disk radius is l and the selected circular strip is at radius r. A magnified cross-section of the strip shows its width Δr and thickness h.",
+                      "afterParagraph": 1
+                    }
+                  ]
+                },
+                "explanation": "## (a)(i)\nBy Faraday’s law ($\\Phi = B \\pi r^2$):\n$$\\varepsilon = \\frac{\\Delta\\Phi}{\\Delta t} = \\pi r^2 \\frac{\\Delta B}{\\Delta t}$$\n\n## (a)(ii)\nLength $= 2\\pi r$, cross-sectional area $= h\\,\\Delta r$:\n$$R = \\rho \\frac{2\\pi r}{h\\,\\Delta r}$$\n\n## (a)(iii)\n$$\\Delta I = \\frac{\\varepsilon}{R} = \\frac{\\pi r^2 (\\Delta B/\\Delta t)}{\\rho \\cdot 2\\pi r / (h\\,\\Delta r)} = \\frac{r h\\,\\Delta r}{2\\rho}\\frac{\\Delta B}{\\Delta t}$$\n\n## (a)(iv)\n$$\\Delta P = \\varepsilon\\,\\Delta I = \\left(\\pi r^2 \\frac{\\Delta B}{\\Delta t}\\right)\\left(\\frac{r h\\,\\Delta r}{2\\rho}\\frac{\\Delta B}{\\Delta t}\\right) = \\frac{\\pi r^3 h\\,\\Delta r}{2\\rho}\\left(\\frac{\\Delta B}{\\Delta t}\\right)^2$$\n\n## (a)(v)\nWith $l = 0.1\\text{ m}$, $h = 2.0 \\times 10^{-4}\\text{ m}$, $\\rho = 8 \\times 10^{-7}\\,\\Omega\\text{ m}$, $\\Delta B/\\Delta t = 4000\\text{ T s}^{-1}$, and $\\pi = 3$:\n$$P = \\frac{\\pi l^4 h}{8\\rho}\\left(\\frac{\\Delta B}{\\Delta t}\\right)^2 = \\frac{3 \\times (0.1)^4 \\times 2.0 \\times 10^{-4}}{8 \\times 8 \\times 10^{-7}} \\times (4000)^2 = \\frac{6.0 \\times 10^{-8}}{6.4 \\times 10^{-6}} \\times 1.6 \\times 10^7 = \\mathbf{1500\\text{ W}}\\quad (1.5\\text{ kW})$$\n\n## (b)\nSince $P \\propto (\\Delta B/\\Delta t)^2 \\propto f^2$, raising the frequency from $50\\text{ Hz}$ to $20\\text{–}50\\text{ kHz}$ greatly increases $\\Delta B/\\Delta t$, generating strong eddy currents and rapid heating (and keeps the operating frequency above the human audible range).\n\n## (c)\n**No.** Clay is an electrical insulator, so no eddy currents can be induced in it to generate heat.\n\n## (d)(i)\n$$E_{\\text{in}} = \\frac{1.8}{0.90} = \\mathbf{2.0\\text{ kW h}}$$\n\n## (d)(ii)\n$$E_{\\text{in}} = \\frac{1.8}{0.60} = \\mathbf{3.0\\text{ kW h}}$$"
+              },
+              {
+                "label": "B",
+                "diagrams": [
+                  {
+                    "url": "/papers/al-physics-en-2026/ii-09b-24.webp",
+                    "page": 24
+                  }
+                ],
+                "transcription": {
+                  "paragraphs": [
+                    "A factory uses an electric motor to drive a machine. During operation, the motor may become overheated if it is overloaded or if its cooling system fails. A temperature sensor is attached to the motor casing. The sensor produces a small voltage that depends on the temperature of the motor. When the motor is operating at normal temperature, the sensor output voltage is 0.04 V. When the motor temperature rises above the safe limit, the sensor output voltage will be 0.41 V and will increase further with temperature. A certain digital circuit requires logic LOW and logic HIGH voltage levels corresponding to normal operating temperature and overheating, respectively.",
+                    "(a) Why can 0.41 V not be directly used to produce logic HIGH voltage level as the input to a digital circuit?",
+                    "(b) The sensor output is connected to the non-inverting input (V_in) of an operational amplifier as shown in Figure (1), having input resistance R₁ = 2 kΩ and feedback resistance R₂ = 18 kΩ. Consider that the op-amp is ideal and the supply voltage +V_CC = +10 V and −V_CC = −10 V.",
+                    "(i) Using golden rules, derive an equation for the voltage gain of the amplifier.\n(ii) Calculate the voltage gain of the amplifier.\n(iii) Determine the amplifier output voltage when the sensor output is 0.04 V.\n(iv) Determine the amplifier output voltage when the sensor output is 0.41 V.\n(v) The sensor output rises to 1.5 V due to a fault in the sensor circuit. Calculate the expected amplifier output voltage using the expression in (b)(i), and explain why the actual output voltage cannot be equal to this value.",
+                    "(c) The amplified output obtained from (b) is connected to the non-inverting input (V₊) of an op-amp comparator as shown in Figure (2). Here +V_CC = +5 V and −V_CC = 0 V. Assume that the op-amp is ideal.",
+                    "(i) Calculate the inverting input voltage V₋ of the circuit.\n(ii) Determine the output voltages of the comparator for the following situations.\nI. The motor is operating at normal temperature.\nII. The motor temperature is above the safe limit.",
+                    "(d) The output of the comparator from (c) is fed to a 5 V buzzer which sounds when supplied with a 5 V input. The buzzer would respond only to the present output state of the comparator. Therefore, after an overheating event, the buzzer stops sounding when the motor temperature returns to the normal range, even though the motor has not yet been checked by an operator. An S–R flip-flop is used to solve this issue. A push button is provided for the operator, and pressing it produces a 5 V signal.",
+                    "(i) State which signal should be connected to the SET input of the flip-flop.\n(ii) State which signal should be connected to the RESET input of the flip-flop.\n(iii) Which output of the flip-flop should be connected to the buzzer?",
+                    "(e) The operator wants to make the reset operation safer. The flip-flop should reset only when I. the motor temperature has returned below the safe limit, and II. the reset push button is pressed. Let C = comparator output and P = reset push button output.",
+                    "(i) Write a logic expression for the RESET input of the flip-flop.\n(ii) Copy the given flip-flop block diagram shown in Figure (3). Draw a suitable logic circuit on the block diagram, using C, P and only two appropriate logic gates."
+                  ],
+                  "figures": [
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-09b-24-figure-1.webp",
+                      "page": 24,
+                      "alt": "Figure (1). V_in goes to the non-inverting input. The inverting input connects to ground through R₁ and to output V_out through R₂. The op-amp uses positive and negative supply rails.",
+                      "afterParagraph": 2
+                    },
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-09b-24-figure-2.webp",
+                      "page": 24,
+                      "alt": "Figure (2). The inverting input V₋ is at the junction of a 1 kΩ resistor to +V_CC and a 4 kΩ resistor to ground. The lower non-inverting input is labelled V₊ and the output V_out.",
+                      "afterParagraph": 4
+                    },
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-09b-24-figure-3.webp",
+                      "page": 24,
+                      "alt": "Figure (3). The flip-flop has S and R inputs on its left side and Q and inverted Q outputs on its right side.",
+                      "afterParagraph": 8
+                    }
+                  ]
+                },
+                "explanation": "## (a)\n$0.41\\text{ V}$ is far below the minimum input voltage threshold required by a digital logic gate to recognize a **logic HIGH** (it would be interpreted as **logic LOW**).\n\n## (b)(i)\nUsing the op-amp golden rules ($I_- = I_+ = 0$ and $V_- = V_+ = V_{\\text{in}}$):\n$$\\frac{V_{\\text{in}}}{R_1} = \\frac{V_{\\text{out}} - V_{\\text{in}}}{R_2} \\implies \\frac{V_{\\text{out}}}{V_{\\text{in}}} = 1 + \\frac{R_2}{R_1}$$\n\n## (b)(ii)\n$$A_v = 1 + \\frac{18}{2} = \\mathbf{10}$$\n\n## (b)(iii)\n$$V_{\\text{out}} = 10 \\times 0.04 = \\mathbf{0.40\\text{ V}}$$\n\n## (b)(iv)\n$$V_{\\text{out}} = 10 \\times 0.41 = \\mathbf{4.1\\text{ V}}$$\n\n## (b)(v)\n- Expected from formula: $V_{\\text{out}} = 10 \\times 1.5 = \\mathbf{15\\text{ V}}$.\n- The actual output **cannot exceed the positive supply rail ($+10\\text{ V}$)**, so the op-amp **saturates at $+10\\text{ V}$**.\n\n## (c)(i)\n$$V_- = 5\\text{ V} \\times \\frac{4\\text{ k}\\Omega}{1\\text{ k}\\Omega + 4\\text{ k}\\Omega} = \\mathbf{4.0\\text{ V}}$$\n\n## (c)(ii)\n- **I. Normal temperature ($V_+ = 0.40\\text{ V} < V_-$):** $V_{\\text{out}} = \\mathbf{0\\text{ V}}$\n- **II. Overheating ($V_+ = 4.1\\text{ V} > V_-$):** $V_{\\text{out}} = \\mathbf{+5\\text{ V}}$\n\n## (d)(i)\nComparator output ($C$).\n\n## (d)(ii)\nReset push button ($P$).\n\n## (d)(iii)\n**$Q$** output.\n\n## (e)(i)\n$$R = \\overline{C} \\cdot P$$\n\n## (e)(ii)\nPass $C$ through a **NOT** gate to obtain $\\overline{C}$, then feed $\\overline{C}$ and $P$ into an **AND** gate whose output connects to the **$R$** input of the flip-flop."
+              }
+            ],
+            "explanation": "**Alternative A**\n\n## (a)(i)\nBy Faraday’s law ($\\Phi = B \\pi r^2$):\n$$\\varepsilon = \\frac{\\Delta\\Phi}{\\Delta t} = \\pi r^2 \\frac{\\Delta B}{\\Delta t}$$\n\n## (a)(ii)\nLength $= 2\\pi r$, cross-sectional area $= h\\,\\Delta r$:\n$$R = \\rho \\frac{2\\pi r}{h\\,\\Delta r}$$\n\n## (a)(iii)\n$$\\Delta I = \\frac{\\varepsilon}{R} = \\frac{\\pi r^2 (\\Delta B/\\Delta t)}{\\rho \\cdot 2\\pi r / (h\\,\\Delta r)} = \\frac{r h\\,\\Delta r}{2\\rho}\\frac{\\Delta B}{\\Delta t}$$\n\n## (a)(iv)\n$$\\Delta P = \\varepsilon\\,\\Delta I = \\left(\\pi r^2 \\frac{\\Delta B}{\\Delta t}\\right)\\left(\\frac{r h\\,\\Delta r}{2\\rho}\\frac{\\Delta B}{\\Delta t}\\right) = \\frac{\\pi r^3 h\\,\\Delta r}{2\\rho}\\left(\\frac{\\Delta B}{\\Delta t}\\right)^2$$\n\n## (a)(v)\nWith $l = 0.1\\text{ m}$, $h = 2.0 \\times 10^{-4}\\text{ m}$, $\\rho = 8 \\times 10^{-7}\\,\\Omega\\text{ m}$, $\\Delta B/\\Delta t = 4000\\text{ T s}^{-1}$, and $\\pi = 3$:\n$$P = \\frac{\\pi l^4 h}{8\\rho}\\left(\\frac{\\Delta B}{\\Delta t}\\right)^2 = \\frac{3 \\times (0.1)^4 \\times 2.0 \\times 10^{-4}}{8 \\times 8 \\times 10^{-7}} \\times (4000)^2 = \\frac{6.0 \\times 10^{-8}}{6.4 \\times 10^{-6}} \\times 1.6 \\times 10^7 = \\mathbf{1500\\text{ W}}\\quad (1.5\\text{ kW})$$\n\n## (b)\nSince $P \\propto (\\Delta B/\\Delta t)^2 \\propto f^2$, raising the frequency from $50\\text{ Hz}$ to $20\\text{–}50\\text{ kHz}$ greatly increases $\\Delta B/\\Delta t$, generating strong eddy currents and rapid heating (and keeps the operating frequency above the human audible range).\n\n## (c)\n**No.** Clay is an electrical insulator, so no eddy currents can be induced in it to generate heat.\n\n## (d)(i)\n$$E_{\\text{in}} = \\frac{1.8}{0.90} = \\mathbf{2.0\\text{ kW h}}$$\n\n## (d)(ii)\n$$E_{\\text{in}} = \\frac{1.8}{0.60} = \\mathbf{3.0\\text{ kW h}}$$\n\n---\n\n**Alternative B**\n\n## (a)\n$0.41\\text{ V}$ is far below the minimum input voltage threshold required by a digital logic gate to recognize a **logic HIGH** (it would be interpreted as **logic LOW**).\n\n## (b)(i)\nUsing the op-amp golden rules ($I_- = I_+ = 0$ and $V_- = V_+ = V_{\\text{in}}$):\n$$\\frac{V_{\\text{in}}}{R_1} = \\frac{V_{\\text{out}} - V_{\\text{in}}}{R_2} \\implies \\frac{V_{\\text{out}}}{V_{\\text{in}}} = 1 + \\frac{R_2}{R_1}$$\n\n## (b)(ii)\n$$A_v = 1 + \\frac{18}{2} = \\mathbf{10}$$\n\n## (b)(iii)\n$$V_{\\text{out}} = 10 \\times 0.04 = \\mathbf{0.40\\text{ V}}$$\n\n## (b)(iv)\n$$V_{\\text{out}} = 10 \\times 0.41 = \\mathbf{4.1\\text{ V}}$$\n\n## (b)(v)\n- Expected from formula: $V_{\\text{out}} = 10 \\times 1.5 = \\mathbf{15\\text{ V}}$.\n- The actual output **cannot exceed the positive supply rail ($+10\\text{ V}$)**, so the op-amp **saturates at $+10\\text{ V}$**.\n\n## (c)(i)\n$$V_- = 5\\text{ V} \\times \\frac{4\\text{ k}\\Omega}{1\\text{ k}\\Omega + 4\\text{ k}\\Omega} = \\mathbf{4.0\\text{ V}}$$\n\n## (c)(ii)\n- **I. Normal temperature ($V_+ = 0.40\\text{ V} < V_-$):** $V_{\\text{out}} = \\mathbf{0\\text{ V}}$\n- **II. Overheating ($V_+ = 4.1\\text{ V} > V_-$):** $V_{\\text{out}} = \\mathbf{+5\\text{ V}}$\n\n## (d)(i)\nComparator output ($C$).\n\n## (d)(ii)\nReset push button ($P$).\n\n## (d)(iii)\n**$Q$** output.\n\n## (e)(i)\n$$R = \\overline{C} \\cdot P$$\n\n## (e)(ii)\nPass $C$ through a **NOT** gate to obtain $\\overline{C}$, then feed $\\overline{C}$ and $P$ into an **AND** gate whose output connects to the **$R$** input of the flip-flop."
+          },
+          {
+            "number": 10,
+            "section": "B",
+            "diagrams": [],
+            "alternatives": [
+              {
+                "label": "A",
+                "diagrams": [
+                  {
+                    "url": "/papers/al-physics-en-2026/ii-10a-25.webp",
+                    "page": 25
+                  }
+                ],
+                "transcription": {
+                  "paragraphs": [
+                    "(a) (i) Starting from Charles’s law and pressure law, derive the ideal gas equation PV = nRT for n number of moles. Other symbols have their usual meanings.\n(ii) The first law of thermodynamics for a closed system is ΔQ = ΔU + ΔW. Identify each term in the above equation.",
+                    "(b) A solar thermal power plant uses mirrors to concentrate solar radiation onto a receiver. The receiver transfers this accumulated thermal energy to a fixed mass of an ideal gas contained in an engine where a cylinder fitted with a frictionless movable piston. Thermal energy supplied causes the gas to expand and perform useful work. During the cooling stage, thermal energy is transferred from the gas to the surrounding water, allowing the gas to return to its initial state. The back and forth motion of the piston is used to drive an electrical generator. The figure shows the pressure P versus volume V diagram for one complete cycle for such an engine working under idealized conditions. Let P_A, P_B and P_C, V_A, V_B and V_C, and T_A, T_B and T_C be pressures, volumes and absolute temperatures at points A, B and C, respectively.",
+                    "(i) Identify the thermodynamic processes represented by A → B and B → C.\n(ii) State whether C → D and D → A are cooling or heating processes.\n(iii) Calculate the ratio T_C/T_A.",
+                    "(c) In the process A → B, the heat absorbed by the gas ΔQ_AB is given by ΔQ_AB = n(3/2)R(T_B − T_A). Here n is the number of moles of the ideal gas used.\n(i) Show that ΔQ_AB can be written as ΔQ_AB = (3/2)V_A(P_B − P_A).\n(ii) Hence, calculate ΔQ_AB.\n(iii) What is the increase in the internal energy ΔU_AB of the gas?",
+                    "(d) In the process B → C, the heat absorbed by the gas ΔQ_BC is given by ΔQ_BC = n(5/2)R(T_C − T_B).\n(i) Derive an equation for ΔQ_BC in terms of P_B, V_C and V_B.\n(ii) Hence, calculate ΔQ_BC.\n(iii) During the process B → C, calculate the work done by the gas, ΔW_BC.\n(iv) Hence, calculate the increase in the internal energy ΔU_BC of the gas.",
+                    "(e) (i) Calculate the net work done by the gas ΔW_net during one complete cycle.\n(ii) Hence, calculate the thermal efficiency η of the complete cycle. Give your answer to the nearest integer as a percentage.\n(iii) Due to solar irradiation the power plant receives 10 000 W of thermal power. What is the mechanical power produced by the plant?",
+                    "(f) After several months of operation, dust accumulates on the reflecting mirrors of the solar thermal power plant. What changes would you expect in the P–V diagram given above?"
+                  ],
+                  "figures": [
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-10a-25-figure-1.webp",
+                      "page": 25,
+                      "alt": "Pressure P in pascals is vertical and volume V in cubic metres is horizontal. The rectangular cycle runs clockwise from A (2 m³, 1 × 10⁵ Pa) to B (2 m³, 4 × 10⁵ Pa), C (5 m³, 4 × 10⁵ Pa), D (5 m³, 1 × 10⁵ Pa), and back to A.",
+                      "afterParagraph": 1
+                    }
+                  ]
+                },
+                "explanation": "## (a)(i)\nBy Charles’s law, $V \\propto T$ (at constant $P$), and by the pressure law, $P \\propto T$ (at constant $V$). Combining these gives $\\dfrac{PV}{T} = \\text{constant}$. For $n$ moles of gas, the constant is $nR$, hence:\n$$PV = nRT$$\n\n## (a)(ii)\n- $\\Delta Q$: heat energy supplied to the system.\n- $\\Delta U$: increase in internal energy of the system.\n- $\\Delta W$: work done **by** the system.\n\n## (b)(i)\n- $A \\rightarrow B$: **Isochoric (constant-volume)** heating.\n- $B \\rightarrow C$: **Isobaric (constant-pressure)** expansion.\n\n## (b)(ii)\nBoth $C \\rightarrow D$ and $D \\rightarrow A$ are **cooling** processes (temperature decreases in both).\n\n## (b)(iii)\n$$\\frac{T_C}{T_A} = \\frac{P_C V_C}{P_A V_A} = \\frac{(4 \\times 10^5)(5)}{(1 \\times 10^5)(2)} = \\mathbf{10}$$\n\n## (c)(i)\nSince $V_A = V_B$, $nR(T_B - T_A) = P_B V_A - P_A V_A = V_A(P_B - P_A)$, so:\n$$\\Delta Q_{AB} = \\frac{3}{2}V_A(P_B - P_A)$$\n\n## (c)(ii)\n$$\\Delta Q_{AB} = \\frac{3}{2} \\times 2 \\times (4 - 1) \\times 10^5 = \\mathbf{9.0 \\times 10^5\\text{ J}}\\quad (900\\text{ kJ})$$\n\n## (c)(iii)\nSince $\\Delta V = 0$, $\\Delta W_{AB} = 0$, so:\n$$\\Delta U_{AB} = \\Delta Q_{AB} = \\mathbf{9.0 \\times 10^5\\text{ J}}$$\n\n## (d)(i)\nSince $P_B = P_C$, $nR(T_C - T_B) = P_B(V_C - V_B)$, so:\n$$\\Delta Q_{BC} = \\frac{5}{2}P_B(V_C - V_B)$$\n\n## (d)(ii)\n$$\\Delta Q_{BC} = \\frac{5}{2} \\times 4 \\times 10^5 \\times (5 - 2) = \\mathbf{3.0 \\times 10^6\\text{ J}}\\quad (3000\\text{ kJ})$$\n\n## (d)(iii)\n$$\\Delta W_{BC} = P_B(V_C - V_B) = 4 \\times 10^5 \\times 3 = \\mathbf{1.2 \\times 10^6\\text{ J}}\\quad (1200\\text{ kJ})$$\n\n## (d)(iv)\n$$\\Delta U_{BC} = \\Delta Q_{BC} - \\Delta W_{BC} = 3.0 \\times 10^6 - 1.2 \\times 10^6 = \\mathbf{1.8 \\times 10^6\\text{ J}}\\quad (1800\\text{ kJ})$$\n\n## (e)(i)\nArea of the rectangular loop:\n$$\\Delta W_{\\text{net}} = (P_B - P_A)(V_C - V_A) = (3 \\times 10^5)(3) = \\mathbf{9.0 \\times 10^5\\text{ J}}$$\n\n## (e)(ii)\nTotal heat absorbed is $Q_{\\text{in}} = \\Delta Q_{AB} + \\Delta Q_{BC} = 0.9 \\times 10^6 + 3.0 \\times 10^6 = 3.9 \\times 10^6\\text{ J}$:\n$$\\eta = \\frac{\\Delta W_{\\text{net}}}{Q_{\\text{in}}} \\times 100\\% = \\frac{9.0 \\times 10^5}{3.9 \\times 10^6} \\times 100\\% = 23.08\\% \\approx \\mathbf{23\\%}$$\n\n## (e)(iii)\n$$P_{\\text{mech}} = \\eta P_{\\text{in}} = \\frac{9}{39} \\times 10\\,000 \\approx \\mathbf{2308\\text{ W}}\\quad (\\text{or } 2300\\text{ W using } 23\\%)$$\n\n## (f)\nLess solar thermal energy reaches the gas, reducing the peak pressure/temperature ($P_B, P_C$) and/or expansion volume ($V_C$), so the **area of the $P\\text{–}V$ loop shrinks** (less net work per cycle)."
+              },
+              {
+                "label": "B",
+                "diagrams": [
+                  {
+                    "url": "/papers/al-physics-en-2026/ii-10b-26.webp",
+                    "page": 26
+                  }
+                ],
+                "transcription": {
+                  "paragraphs": [
+                    "A synchrotron is a special research facility in which electrons are accelerated to speeds close to the speed of light and stored in a circular storage ring. As the electrons are continuously deflected by magnetic fields, they emit intense electromagnetic radiation known as synchrotron radiation (SR). This radiation covers a wide range of wavelengths across the electromagnetic spectrum. The radiation produced is directed to experimental stations where it is used for research in materials science, physics, biology and nanotechnology. Since synchrotron radiation has a very high photon flux, strict radiation-safety procedures are followed. The figure shows a simplified arrangement of a synchrotron facility.",
+                    "Take hc = 1240 eV nm for calculations, where h is Planck’s constant and c is the speed of light. Also, 1 eV = 1.6 × 10⁻¹⁹ J and electron charge = 1.6 × 10⁻¹⁹ C.",
+                    "(a) The storage ring contains 5.0 × 10¹² electrons. Each electron completes 2.0 × 10⁶ revolutions per second. The motion of these electrons produces an electric current known as the beam current.\n(i) Determine the total number of electrons passing a fixed point in the storage ring in one second.\n(ii) Hence, determine the beam current in the storage ring.",
+                    "(b) Different experimental stations are designed to receive radiation with different wavelengths and photon energy ranges for various experimental applications. A synchrotron facility operates three experimental stations using electromagnetic radiation in the given wavelength ranges.\nStation A: 1 × 10⁻¹⁰ m to 1 × 10⁻⁸ m.\nStation B: 1 × 10⁻⁸ m to 4 × 10⁻⁷ m.\nStation C: 7 × 10⁻⁷ m to 1 × 10⁻⁴ m.\nWrite down the name of the region of the electromagnetic spectrum corresponding to each wavelength range.",
+                    "(c) In a synchrotron radiation experiment, a carbon nanomaterial is analyzed using X-ray photons. It is found that photons with an energy of 310 eV can remove electrons from inner shells of carbon atoms in the material. In the experiment, the X-ray beam used for the analysis has a power of 9.92 mW and is focused onto an area of 2.0 × 10⁻⁶ m² on the sample surface.\n(i) Determine the wavelength corresponding to this photon energy.\n(ii) Determine the number of photons incident on the sample per second.\n(iii) Determine the photon flux (number of photons incident per unit area per second) on the sample.",
+                    "(d) In a conventional X-ray tube, high-energy electrons are accelerated towards an aluminium target. Characteristic X-rays are emitted when an electron from a higher energy level fills a vacancy in an inner shell of an aluminium atom. If the energies of the higher and lower levels for aluminium are E₁ = −74 eV and E₂ = −1624 eV, respectively, calculate the energy of the characteristic X-ray photon emitted.",
+                    "(e) State one advantage of synchrotron X-ray radiation over characteristic X-rays.",
+                    "(f) Synchrotron facilities are designated radiation-controlled areas. Radiation produced near the storage ring may travel towards an experimental station. Therefore, shielding materials are installed between the storage ring and experimental stations, and personnel working wear personal dosimeters.",
+                    "The effective dose rate without shielding is 0.40 mSv day⁻¹. The shielding material reduces the effective dose rate to one-half of its existing value for every 2.0 cm thickness.\n(i) Calculate the effective dose rate after passing through 4.0 cm thick shielding.\n(ii) A researcher working at the experimental station receives this reduced effective dose rate. Calculate the total effective dose received during 8 hours per day for 99 working days."
+                  ],
+                  "figures": [
+                    {
+                      "url": "/papers/al-physics-en-2026/ii-10b-26-figure-1.webp",
+                      "page": 26,
+                      "alt": "Electrons travel around a circular storage ring through magnets. A dashed circular band shows the shielding. Synchrotron radiation leaves the ring tangentially toward an experimental station to the right.",
+                      "afterParagraph": 0
+                    }
+                  ]
+                },
+                "explanation": "## (a)(i)\n$$N_{\\text{pass}} = (5.0 \\times 10^{12}) \\times (2.0 \\times 10^6) = \\mathbf{1.0 \\times 10^{19}\\text{ s}^{-1}}$$\n\n## (a)(ii)\n$$I = N_{\\text{pass}} e = (1.0 \\times 10^{19})(1.6 \\times 10^{-19}) = \\mathbf{1.6\\text{ A}}$$\n\n## (b)\n- **Station A** ($1 \\times 10^{-10}\\text{ m}$ to $1 \\times 10^{-8}\\text{ m}$): **X-rays**\n- **Station B** ($1 \\times 10^{-8}\\text{ m}$ to $4 \\times 10^{-7}\\text{ m}$): **Ultraviolet (UV)**\n- **Station C** ($7 \\times 10^{-7}\\text{ m}$ to $1 \\times 10^{-4}\\text{ m}$): **Infrared (IR)**\n\n## (c)(i)\nWith $E = 310\\text{ eV}$ and $hc = 1240\\text{ eV nm}$:\n$$\\lambda = \\frac{hc}{E} = \\frac{1240}{310} = \\mathbf{4.0\\text{ nm}} = \\mathbf{4.0 \\times 10^{-9}\\text{ m}}$$\n\n## (c)(ii)\nWith $P = 9.92\\text{ mW} = 9.92 \\times 10^{-3}\\text{ W}$:\n$$E_{\\text{photon}} = 310 \\times 1.6 \\times 10^{-19} = 4.96 \\times 10^{-17}\\text{ J}$$\n$$\\text{Photons s}^{-1} = \\frac{P}{E_{\\text{photon}}} = \\frac{9.92 \\times 10^{-3}}{4.96 \\times 10^{-17}} = \\mathbf{2.0 \\times 10^{14}\\text{ s}^{-1}}$$\n\n## (c)(iii)\nWith $A = 2.0 \\times 10^{-6}\\text{ m}^2$:\n$$\\Phi = \\frac{2.0 \\times 10^{14}}{2.0 \\times 10^{-6}} = \\mathbf{1.0 \\times 10^{20}\\text{ photons m}^{-2}\\text{ s}^{-1}}$$\n\n## (d)\n$$\\Delta E = E_1 - E_2 = -74 - (-1624) = \\mathbf{1550\\text{ eV}}\\quad (= 2.48 \\times 10^{-16}\\text{ J})$$\n\n## (e)\nSynchrotron radiation has a **continuous, tunable wavelength spectrum** (as well as much higher intensity/brightness and collimation).\n\n## (f)(i)\nSince $4.0\\text{ cm}$ equals $2$ half-value thicknesses ($2 \\times 2.0\\text{ cm}$):\n$$\\text{Rate} = 0.40 \\times \\left(\\frac{1}{2}\\right)^2 = \\mathbf{0.10\\text{ mSv day}^{-1}}$$\n\n## (f)(ii)\nSince $8\\text{ hours} = \\dfrac{8}{24} = \\dfrac{1}{3}\\text{ day}$:\n$$\\text{Total dose} = 0.10 \\times \\frac{1}{3} \\times 99 = \\mathbf{3.3\\text{ mSv}}$$"
+              }
+            ],
+            "explanation": "**Alternative A**\n\n## (a)(i)\nBy Charles’s law, $V \\propto T$ (at constant $P$), and by the pressure law, $P \\propto T$ (at constant $V$). Combining these gives $\\dfrac{PV}{T} = \\text{constant}$. For $n$ moles of gas, the constant is $nR$, hence:\n$$PV = nRT$$\n\n## (a)(ii)\n- $\\Delta Q$: heat energy supplied to the system.\n- $\\Delta U$: increase in internal energy of the system.\n- $\\Delta W$: work done **by** the system.\n\n## (b)(i)\n- $A \\rightarrow B$: **Isochoric (constant-volume)** heating.\n- $B \\rightarrow C$: **Isobaric (constant-pressure)** expansion.\n\n## (b)(ii)\nBoth $C \\rightarrow D$ and $D \\rightarrow A$ are **cooling** processes (temperature decreases in both).\n\n## (b)(iii)\n$$\\frac{T_C}{T_A} = \\frac{P_C V_C}{P_A V_A} = \\frac{(4 \\times 10^5)(5)}{(1 \\times 10^5)(2)} = \\mathbf{10}$$\n\n## (c)(i)\nSince $V_A = V_B$, $nR(T_B - T_A) = P_B V_A - P_A V_A = V_A(P_B - P_A)$, so:\n$$\\Delta Q_{AB} = \\frac{3}{2}V_A(P_B - P_A)$$\n\n## (c)(ii)\n$$\\Delta Q_{AB} = \\frac{3}{2} \\times 2 \\times (4 - 1) \\times 10^5 = \\mathbf{9.0 \\times 10^5\\text{ J}}\\quad (900\\text{ kJ})$$\n\n## (c)(iii)\nSince $\\Delta V = 0$, $\\Delta W_{AB} = 0$, so:\n$$\\Delta U_{AB} = \\Delta Q_{AB} = \\mathbf{9.0 \\times 10^5\\text{ J}}$$\n\n## (d)(i)\nSince $P_B = P_C$, $nR(T_C - T_B) = P_B(V_C - V_B)$, so:\n$$\\Delta Q_{BC} = \\frac{5}{2}P_B(V_C - V_B)$$\n\n## (d)(ii)\n$$\\Delta Q_{BC} = \\frac{5}{2} \\times 4 \\times 10^5 \\times (5 - 2) = \\mathbf{3.0 \\times 10^6\\text{ J}}\\quad (3000\\text{ kJ})$$\n\n## (d)(iii)\n$$\\Delta W_{BC} = P_B(V_C - V_B) = 4 \\times 10^5 \\times 3 = \\mathbf{1.2 \\times 10^6\\text{ J}}\\quad (1200\\text{ kJ})$$\n\n## (d)(iv)\n$$\\Delta U_{BC} = \\Delta Q_{BC} - \\Delta W_{BC} = 3.0 \\times 10^6 - 1.2 \\times 10^6 = \\mathbf{1.8 \\times 10^6\\text{ J}}\\quad (1800\\text{ kJ})$$\n\n## (e)(i)\nArea of the rectangular loop:\n$$\\Delta W_{\\text{net}} = (P_B - P_A)(V_C - V_A) = (3 \\times 10^5)(3) = \\mathbf{9.0 \\times 10^5\\text{ J}}$$\n\n## (e)(ii)\nTotal heat absorbed is $Q_{\\text{in}} = \\Delta Q_{AB} + \\Delta Q_{BC} = 0.9 \\times 10^6 + 3.0 \\times 10^6 = 3.9 \\times 10^6\\text{ J}$:\n$$\\eta = \\frac{\\Delta W_{\\text{net}}}{Q_{\\text{in}}} \\times 100\\% = \\frac{9.0 \\times 10^5}{3.9 \\times 10^6} \\times 100\\% = 23.08\\% \\approx \\mathbf{23\\%}$$\n\n## (e)(iii)\n$$P_{\\text{mech}} = \\eta P_{\\text{in}} = \\frac{9}{39} \\times 10\\,000 \\approx \\mathbf{2308\\text{ W}}\\quad (\\text{or } 2300\\text{ W using } 23\\%)$$\n\n## (f)\nLess solar thermal energy reaches the gas, reducing the peak pressure/temperature ($P_B, P_C$) and/or expansion volume ($V_C$), so the **area of the $P\\text{–}V$ loop shrinks** (less net work per cycle).\n\n---\n\n**Alternative B**\n\n## (a)(i)\n$$N_{\\text{pass}} = (5.0 \\times 10^{12}) \\times (2.0 \\times 10^6) = \\mathbf{1.0 \\times 10^{19}\\text{ s}^{-1}}$$\n\n## (a)(ii)\n$$I = N_{\\text{pass}} e = (1.0 \\times 10^{19})(1.6 \\times 10^{-19}) = \\mathbf{1.6\\text{ A}}$$\n\n## (b)\n- **Station A** ($1 \\times 10^{-10}\\text{ m}$ to $1 \\times 10^{-8}\\text{ m}$): **X-rays**\n- **Station B** ($1 \\times 10^{-8}\\text{ m}$ to $4 \\times 10^{-7}\\text{ m}$): **Ultraviolet (UV)**\n- **Station C** ($7 \\times 10^{-7}\\text{ m}$ to $1 \\times 10^{-4}\\text{ m}$): **Infrared (IR)**\n\n## (c)(i)\nWith $E = 310\\text{ eV}$ and $hc = 1240\\text{ eV nm}$:\n$$\\lambda = \\frac{hc}{E} = \\frac{1240}{310} = \\mathbf{4.0\\text{ nm}} = \\mathbf{4.0 \\times 10^{-9}\\text{ m}}$$\n\n## (c)(ii)\nWith $P = 9.92\\text{ mW} = 9.92 \\times 10^{-3}\\text{ W}$:\n$$E_{\\text{photon}} = 310 \\times 1.6 \\times 10^{-19} = 4.96 \\times 10^{-17}\\text{ J}$$\n$$\\text{Photons s}^{-1} = \\frac{P}{E_{\\text{photon}}} = \\frac{9.92 \\times 10^{-3}}{4.96 \\times 10^{-17}} = \\mathbf{2.0 \\times 10^{14}\\text{ s}^{-1}}$$\n\n## (c)(iii)\nWith $A = 2.0 \\times 10^{-6}\\text{ m}^2$:\n$$\\Phi = \\frac{2.0 \\times 10^{14}}{2.0 \\times 10^{-6}} = \\mathbf{1.0 \\times 10^{20}\\text{ photons m}^{-2}\\text{ s}^{-1}}$$\n\n## (d)\n$$\\Delta E = E_1 - E_2 = -74 - (-1624) = \\mathbf{1550\\text{ eV}}\\quad (= 2.48 \\times 10^{-16}\\text{ J})$$\n\n## (e)\nSynchrotron radiation has a **continuous, tunable wavelength spectrum** (as well as much higher intensity/brightness and collimation).\n\n## (f)(i)\nSince $4.0\\text{ cm}$ equals $2$ half-value thicknesses ($2 \\times 2.0\\text{ cm}$):\n$$\\text{Rate} = 0.40 \\times \\left(\\frac{1}{2}\\right)^2 = \\mathbf{0.10\\text{ mSv day}^{-1}}$$\n\n## (f)(ii)\nSince $8\\text{ hours} = \\dfrac{8}{24} = \\dfrac{1}{3}\\text{ day}$:\n$$\\text{Total dose} = 0.10 \\times \\frac{1}{3} \\times 99 = \\mathbf{3.3\\text{ mSv}}$$"
+          }
+        ]
+      }
+    }
+  ]
+}

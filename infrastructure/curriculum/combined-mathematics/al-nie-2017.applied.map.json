@@ -1,0 +1,4023 @@
+{
+ "subject": {
+  "id": "CM2",
+  "title": "Combined Mathematics II (Applied)",
+  "examination": "G.C.E. Advanced Level",
+  "country": "LK"
+ },
+ "syllabus": {
+  "id": "al-nie-2017",
+  "publisher": "National Institute of Education",
+  "effectiveFrom": 2017,
+  "url": "https://nie.lk/pdffiles/tg/eALSyl%20ComMaths.pdf",
+  "sha256": "adeb309c8b5d4fbb08a8be06e2414520bb9fb9b101fc638f21dca55b63b7385b",
+  "locale": "en",
+  "transcribedOn": "2026-12-12",
+  "periods": 282
+ },
+ "units": [
+  {
+   "id": "CM2-U01",
+   "number": 1,
+   "title": "Vectors",
+   "periods": 14,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM2-C01",
+     "number": 1,
+     "statement": "Manipulate vectors",
+     "levels": [
+      {
+       "id": "CM2-1.1",
+       "code": "1.1",
+       "title": "Investigating vectors",
+       "periods": 3,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 50,
+        "end": 51
+       },
+       "notes": [
+        "The print lists the outcome on conditions for parallel vectors twice."
+       ],
+       "topics": [
+        {
+         "id": "CM2-1.1-t1",
+         "title": "Introduction of scalar quantities and scalars",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t2",
+         "title": "Introduction of vector quantities and vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t3",
+         "title": "Magnitude and direction of a vector",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t4",
+         "title": "Vector notation",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-1.1-t4.1",
+           "title": "Algebraic and geometric",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-1.1-t4.2",
+           "title": "Null vector",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-1.1-t5",
+         "title": "Notation for the magnitude (modulus) of a vector",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t6",
+         "title": "Equality of two vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t7",
+         "title": "Triangle law of vector addition",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t8",
+         "title": "Multiplying a vector by a scalar",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t9",
+         "title": "Defining the difference of two vectors as a sum",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t10",
+         "title": "Unit vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t11",
+         "title": "Parallel vectors",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-1.1-t11.1",
+           "title": "Condition for two vectors to be parallel",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-1.1-t12",
+         "title": "Addition of three or more vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.1-t13",
+         "title": "Resolution of a vector in any directions",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-1.1-o1",
+         "text": "Explain the difference between scalar quantities and scalars"
+        },
+        {
+         "id": "CM2-1.1-o2",
+         "text": "Explain the difference between a vector quantity and a vector"
+        },
+        {
+         "id": "CM2-1.1-o3",
+         "text": "Represent a vector geometrically"
+        },
+        {
+         "id": "CM2-1.1-o4",
+         "text": "Express the algebraic notation of a vector"
+        },
+        {
+         "id": "CM2-1.1-o5",
+         "text": "Define the modulus of a vector"
+        },
+        {
+         "id": "CM2-1.1-o6",
+         "text": "Define the null vector"
+        },
+        {
+         "id": "CM2-1.1-o7",
+         "text": "Define −a, where a is a vector"
+        },
+        {
+         "id": "CM2-1.1-o8",
+         "text": "State the conditions for two vectors to be equal"
+        },
+        {
+         "id": "CM2-1.1-o9",
+         "text": "State the triangle law of addition"
+        },
+        {
+         "id": "CM2-1.1-o10",
+         "text": "Deduce the parallelogram law of addition"
+        },
+        {
+         "id": "CM2-1.1-o11",
+         "text": "Add three or more vectors"
+        },
+        {
+         "id": "CM2-1.1-o12",
+         "text": "Multiply a vector by a scalar"
+        },
+        {
+         "id": "CM2-1.1-o13",
+         "text": "Subtract a vector from another"
+        },
+        {
+         "id": "CM2-1.1-o14",
+         "text": "Identify the angle between two vectors"
+        },
+        {
+         "id": "CM2-1.1-o15",
+         "text": "Identify parallel vectors"
+        },
+        {
+         "id": "CM2-1.1-o16",
+         "text": "State the conditions for two vectors to be parallel"
+        },
+        {
+         "id": "CM2-1.1-o17",
+         "text": "State the conditions for two vectors to be parallel"
+        },
+        {
+         "id": "CM2-1.1-o18",
+         "text": "Define a unit vector"
+        },
+        {
+         "id": "CM2-1.1-o19",
+         "text": "Resolve a vector in given directions"
+        }
+       ]
+      },
+      {
+       "id": "CM2-1.2",
+       "code": "1.2",
+       "title": "Algebra of vectors",
+       "periods": 1,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 51,
+        "end": 51
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-1.2-t1",
+         "title": "Laws for vector addition and multiplication by a scalar",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-1.2-o1",
+         "text": "State the properties of addition and multiplication by a scalar"
+        }
+       ]
+      },
+      {
+       "id": "CM2-1.3",
+       "code": "1.3",
+       "title": "Position vectors",
+       "periods": 6,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 51,
+        "end": 51
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-1.3-t1",
+         "title": "Position vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.3-t2",
+         "title": "Introduction of i and j",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.3-t3",
+         "title": "Position vector relative to the 2D Cartesian coordinate system",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.3-t4",
+         "title": "Addition of two vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.3-t5",
+         "title": "Application of the following results",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-1.3-t5.1",
+           "title": "If a and b are non-zero, non-parallel vectors and λa + μb = 0, then λ = 0 and μ = 0",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-1.3-o1",
+         "text": "Define position vectors"
+        },
+        {
+         "id": "CM2-1.3-o2",
+         "text": "Express the position vector of a point in terms of its Cartesian coordinates"
+        },
+        {
+         "id": "CM2-1.3-o3",
+         "text": "Add and subtract vectors in the form xi + yj"
+        },
+        {
+         "id": "CM2-1.3-o4",
+         "text": "Prove that if a, b are non-zero, non-parallel and λa + μb = 0, then λ = 0 and μ = 0"
+        },
+        {
+         "id": "CM2-1.3-o5",
+         "text": "Apply the above results"
+        }
+       ]
+      },
+      {
+       "id": "CM2-1.4",
+       "code": "1.4",
+       "title": "Scalar and vector products",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 52,
+        "end": 52
+       },
+       "notes": [
+        "Applications of the vector product are not expected."
+       ],
+       "topics": [
+        {
+         "id": "CM2-1.4-t1",
+         "title": "Definition of the scalar product of two vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.4-t2",
+         "title": "Properties of the scalar product",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-1.4-t2.1",
+           "title": "a·b = b·a (commutative law)",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-1.4-t2.2",
+           "title": "a·(b + c) = a·b + a·c (distributive law)",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-1.4-t3",
+         "title": "Angle between two vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.4-t4",
+         "title": "Condition for two non-zero vectors to be perpendicular",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.4-t5",
+         "title": "Introduction of k",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.4-t6",
+         "title": "Definition of the vector product of two vectors",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-1.4-t7",
+         "title": "Properties of the vector product",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-1.4-t7.1",
+           "title": "a ∧ b = −b ∧ a",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-1.4-o1",
+         "text": "Define the scalar product of two vectors"
+        },
+        {
+         "id": "CM2-1.4-o2",
+         "text": "State that the scalar product of two vectors is a scalar"
+        },
+        {
+         "id": "CM2-1.4-o3",
+         "text": "State the properties of the scalar product"
+        },
+        {
+         "id": "CM2-1.4-o4",
+         "text": "Interpret the scalar product geometrically"
+        },
+        {
+         "id": "CM2-1.4-o5",
+         "text": "Find the angle between two non-zero vectors"
+        },
+        {
+         "id": "CM2-1.4-o6",
+         "text": "Explain the condition for two non-zero vectors to be perpendicular"
+        },
+        {
+         "id": "CM2-1.4-o7",
+         "text": "Define the vector product of two vectors"
+        },
+        {
+         "id": "CM2-1.4-o8",
+         "text": "State the properties of the vector product"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM2-U02",
+   "number": 2,
+   "title": "Systems of coplanar forces",
+   "periods": 90,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM2-C02",
+     "number": 2,
+     "statement": "Use systems of coplanar forces",
+     "levels": [
+      {
+       "id": "CM2-2.1",
+       "code": "2.1",
+       "title": "Forces acting on a particle",
+       "periods": 2,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 52,
+        "end": 52
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.1-t1",
+         "title": "Concept of a particle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.1-t2",
+         "title": "Concept of a force and its representation",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.1-t3",
+         "title": "Dimension and unit of force",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.1-t4",
+         "title": "Types of forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.1-t5",
+         "title": "Resultant force",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.1-o1",
+         "text": "Describe the concept of a particle"
+        },
+        {
+         "id": "CM2-2.1-o2",
+         "text": "Describe the concept of a force"
+        },
+        {
+         "id": "CM2-2.1-o3",
+         "text": "State that a force is a localised vector"
+        },
+        {
+         "id": "CM2-2.1-o4",
+         "text": "Represent a force geometrically"
+        },
+        {
+         "id": "CM2-2.1-o5",
+         "text": "Introduce the dimension and unit of a force"
+        },
+        {
+         "id": "CM2-2.1-o6",
+         "text": "Introduce different types of forces in mechanics"
+        },
+        {
+         "id": "CM2-2.1-o7",
+         "text": "Describe the resultant of a system of coplanar forces acting at a point"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.2",
+       "code": "2.2",
+       "title": "Two forces on a particle",
+       "periods": 4,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 53,
+        "end": 53
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.2-t1",
+         "title": "Resultant of two forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.2-t2",
+         "title": "Parallelogram law of forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.2-t3",
+         "title": "Equilibrium under two forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.2-t4",
+         "title": "Resolution of a force",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.2-t4.1",
+           "title": "In two given directions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.2-t4.2",
+           "title": "In two directions perpendicular to each other",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.2-o1",
+         "text": "State the resultant of two forces"
+        },
+        {
+         "id": "CM2-2.2-o2",
+         "text": "State the parallelogram law of forces"
+        },
+        {
+         "id": "CM2-2.2-o3",
+         "text": "Use the parallelogram law to obtain formulae for the resultant of two forces at a point"
+        },
+        {
+         "id": "CM2-2.2-o4",
+         "text": "Solve problems using the parallelogram law of forces"
+        },
+        {
+         "id": "CM2-2.2-o5",
+         "text": "Write the condition for a particle to be in equilibrium under two forces"
+        },
+        {
+         "id": "CM2-2.2-o6",
+         "text": "Resolve a force into components in two given directions"
+        },
+        {
+         "id": "CM2-2.2-o7",
+         "text": "Resolve a force into two perpendicular components"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.3",
+       "code": "2.3",
+       "title": "Coplanar forces on a particle",
+       "periods": 5,
+       "grade": 12,
+       "term": 1,
+       "pdfPages": {
+        "start": 53,
+        "end": 54
+       },
+       "notes": [
+        "The first learning outcome prints only the word \"Expresses\"; the rest of the line is missing."
+       ],
+       "topics": [
+        {
+         "id": "CM2-2.3-t1",
+         "title": "Coplanar forces acting on a particle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.3-t2",
+         "title": "Resolving the system of coplanar forces in two perpendicular directions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.3-t3",
+         "title": "Resultant of the system of coplanar forces",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.3-t3.1",
+           "title": "Method of resolution of forces",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.3-t3.2",
+           "title": "Graphical method",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.3-t4",
+         "title": "Conditions for equilibrium",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.3-t4.1",
+           "title": "Null resultant vector: R = Xi + Yj = 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.3-t4.2",
+           "title": "Vector sum = 0 or, equivalently, X = 0 and Y = 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.3-t4.3",
+           "title": "Completion of the polygon of forces",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.3-o1",
+         "text": "Express (the rest of this outcome is not printed)"
+        },
+        {
+         "id": "CM2-2.3-o2",
+         "text": "Determine the resultant of three or more coplanar forces on a particle by resolution"
+        },
+        {
+         "id": "CM2-2.3-o3",
+         "text": "Determine graphically the resultant of three or more coplanar forces on a particle"
+        },
+        {
+         "id": "CM2-2.3-o4",
+         "text": "State the conditions for a system of coplanar forces on a particle to be in equilibrium"
+        },
+        {
+         "id": "CM2-2.3-o5",
+         "text": "Write the conditions for equilibrium: R = 0, X = 0, Y = 0"
+        },
+        {
+         "id": "CM2-2.3-o6",
+         "text": "Complete a polygon of forces"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.4",
+       "code": "2.4",
+       "title": "Equilibrium under three forces",
+       "periods": 5,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 54,
+        "end": 54
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.4-t1",
+         "title": "Triangle law of forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.4-t2",
+         "title": "Converse of the triangle law of forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.4-t3",
+         "title": "Lami's theorem",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.4-t4",
+         "title": "Problems involving Lami's theorem",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.4-o1",
+         "text": "Explain equilibrium of a particle under three coplanar forces"
+        },
+        {
+         "id": "CM2-2.4-o2",
+         "text": "State the conditions for equilibrium of a particle under three forces"
+        },
+        {
+         "id": "CM2-2.4-o3",
+         "text": "State the law of the triangle of forces for equilibrium of three coplanar forces"
+        },
+        {
+         "id": "CM2-2.4-o4",
+         "text": "State the converse of the law of the triangle of forces"
+        },
+        {
+         "id": "CM2-2.4-o5",
+         "text": "State Lami's theorem for three coplanar forces acting at a point"
+        },
+        {
+         "id": "CM2-2.4-o6",
+         "text": "Prove Lami's theorem"
+        },
+        {
+         "id": "CM2-2.4-o7",
+         "text": "Solve problems involving equilibrium of three coplanar forces on a particle"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.5",
+       "code": "2.5",
+       "title": "Resultant of forces on a rigid body",
+       "periods": 4,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 55,
+        "end": 55
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.5-t1",
+         "title": "Concept of a rigid body",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.5-t1.1",
+           "title": "Forces acting on a rigid body",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.2",
+           "title": "Principle of transmission of forces",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.3",
+           "title": "Translational and rotational effect of a force",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.4",
+           "title": "Moment of a force about a point",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.5",
+           "title": "Dimension and unit of moment",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.6",
+           "title": "Physical meaning of moment",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.7",
+           "title": "Magnitude and sense of the moment of a force about a point",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.5-t1.8",
+           "title": "Geometric interpretation of moment",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.5-t2",
+         "title": "General principle about moments of forces",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.5-t2.1",
+           "title": "The algebraic sum of the moments of the component forces about a point in the plane of a coplanar system equals the moment of the resultant about that point",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.5-o1",
+         "text": "Describe a rigid body"
+        },
+        {
+         "id": "CM2-2.5-o2",
+         "text": "State the principle of transmission of forces"
+        },
+        {
+         "id": "CM2-2.5-o3",
+         "text": "Explain the translation and rotation of a force"
+        },
+        {
+         "id": "CM2-2.5-o4",
+         "text": "Define the moment of a force about a point"
+        },
+        {
+         "id": "CM2-2.5-o5",
+         "text": "State the dimensions and units of moments"
+        },
+        {
+         "id": "CM2-2.5-o6",
+         "text": "Explain the physical meaning of moment"
+        },
+        {
+         "id": "CM2-2.5-o7",
+         "text": "Find the magnitude and sense of the moment about a point"
+        },
+        {
+         "id": "CM2-2.5-o8",
+         "text": "Represent the magnitude of the moment of a force about a point geometrically"
+        },
+        {
+         "id": "CM2-2.5-o9",
+         "text": "Determine the algebraic sum of the moments of coplanar forces about a point in their plane"
+        },
+        {
+         "id": "CM2-2.5-o10",
+         "text": "Use the general principle of moments of a system of forces"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.6",
+       "code": "2.6",
+       "title": "Parallel forces and couples",
+       "periods": 6,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 56,
+        "end": 56
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.6-t1",
+         "title": "Resultant of two forces",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.6-t1.1",
+           "title": "When the two forces are not parallel",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.6-t1.2",
+           "title": "When the two forces are parallel and like",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.6-t1.3",
+           "title": "When two forces of unequal magnitude are parallel and unlike",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.6-t2",
+         "title": "Equilibrium under two forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.6-t3",
+         "title": "Introduction of a couple",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.6-t4",
+         "title": "Moment of a couple",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.6-t4.1",
+           "title": "Magnitude and sense of the moment of a couple",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.6-t4.2",
+           "title": "The moment of a couple is independent of the point about which it is taken",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.6-t5",
+         "title": "Equivalence of two coplanar couples",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.6-t6",
+         "title": "Equilibrium under two couples",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.6-t7",
+         "title": "Composition of coplanar couples",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.6-o1",
+         "text": "Find the resultant of two non-parallel forces on a rigid body"
+        },
+        {
+         "id": "CM2-2.6-o2",
+         "text": "Find the resultant of two parallel forces"
+        },
+        {
+         "id": "CM2-2.6-o3",
+         "text": "State the conditions for equilibrium of two forces on a rigid body"
+        },
+        {
+         "id": "CM2-2.6-o4",
+         "text": "Describe a couple"
+        },
+        {
+         "id": "CM2-2.6-o5",
+         "text": "Describe the sense of a couple"
+        },
+        {
+         "id": "CM2-2.6-o6",
+         "text": "Calculate the magnitude and moment of a couple"
+        },
+        {
+         "id": "CM2-2.6-o7",
+         "text": "State that the moment of a couple is independent of the point about which it is taken"
+        },
+        {
+         "id": "CM2-2.6-o8",
+         "text": "State the conditions for two coplanar couples to be equivalent"
+        },
+        {
+         "id": "CM2-2.6-o9",
+         "text": "State the conditions for two coplanar couples to balance each other"
+        },
+        {
+         "id": "CM2-2.6-o10",
+         "text": "Combine coplanar couples"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.7",
+       "code": "2.7",
+       "title": "Coplanar forces on a rigid body",
+       "periods": 8,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 57,
+        "end": 57
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.7-t1",
+         "title": "A force F at a point is equivalent to a single force F at any given point together with a couple",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.7-t2",
+         "title": "Reducing a system of coplanar forces to a single force R at a given point together with a couple of moment G",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.7-t3",
+         "title": "Magnitude, direction and line of action of the resultant",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.7-t4",
+         "title": "Conditions for the reduction of a system of coplanar forces to",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.7-t4.1",
+           "title": "A single force: R ≠ 0 (X ≠ 0 or Y ≠ 0)",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.7-t4.2",
+           "title": "A couple: R = 0 (X = 0 and Y = 0) and G ≠ 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.7-t4.3",
+           "title": "Equilibrium: R = 0 (X = 0 and Y = 0) and G = 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.7-t4.4",
+           "title": "Single force at another point: R ≠ 0, G ≠ 0",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.7-t5",
+         "title": "Problems involving equilibrium of rigid bodies under coplanar forces",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.7-o1",
+         "text": "Reduce a couple and a single force in its plane to a single force"
+        },
+        {
+         "id": "CM2-2.7-o2",
+         "text": "Show that a force at a point is equivalent to an equal force at another point with a couple"
+        },
+        {
+         "id": "CM2-2.7-o3",
+         "text": "Reduce a system of coplanar forces to a single force at O with a couple of moment G"
+        },
+        {
+         "id": "CM2-2.7-o4",
+         "text": "Find the magnitude, direction and line of action of a system of coplanar forces"
+        },
+        {
+         "id": "CM2-2.7-o5",
+         "text": "Reduce a system of coplanar forces to a single force at a given point in the plane"
+        },
+        {
+         "id": "CM2-2.7-o6",
+         "text": "State the condition to reduce a system of coplanar forces to a couple"
+        },
+        {
+         "id": "CM2-2.7-o7",
+         "text": "State the condition to reduce a system of coplanar forces to a single force"
+        },
+        {
+         "id": "CM2-2.7-o8",
+         "text": "Express the conditions for equilibrium of a rigid body under coplanar forces"
+        },
+        {
+         "id": "CM2-2.7-o9",
+         "text": "Solve problems involving rigid bodies under coplanar forces"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.8",
+       "code": "2.8",
+       "title": "Three coplanar forces on a rigid body",
+       "periods": 8,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 58,
+        "end": 58
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.8-t1",
+         "title": "Conditions for equilibrium of three coplanar forces acting on a rigid body",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.8-t2",
+         "title": "Use of",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.8-t2.1",
+           "title": "Triangle law of forces and its converse",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.8-t2.2",
+           "title": "Lami's theorem",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.8-t2.3",
+           "title": "Cotangent rule",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.8-t2.4",
+           "title": "Geometrical properties",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.8-t2.5",
+           "title": "Resolving in two perpendicular directions",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.8-o1",
+         "text": "State conditions for equilibrium of three coplanar forces on a rigid body"
+        },
+        {
+         "id": "CM2-2.8-o2",
+         "text": "Find unknown forces on a rigid body in equilibrium using the triangle law and its converse, Lami's theorem, cotangent rule, geometrical properties or resolution"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.9",
+       "code": "2.9",
+       "title": "Friction",
+       "periods": 10,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 58,
+        "end": 58
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.9-t1",
+         "title": "Introduction of smooth and rough surfaces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t2",
+         "title": "Frictional force and its nature",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t3",
+         "title": "Advantages and disadvantages of friction",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t4",
+         "title": "Limiting frictional force",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t5",
+         "title": "Laws of friction",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t6",
+         "title": "Coefficient of friction",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t7",
+         "title": "Angle of friction",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.9-t8",
+         "title": "Problems involving friction",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.9-o1",
+         "text": "Describe smooth surfaces and rough surfaces"
+        },
+        {
+         "id": "CM2-2.9-o2",
+         "text": "Describe the nature of frictional force"
+        },
+        {
+         "id": "CM2-2.9-o3",
+         "text": "Explain the advantages and disadvantages of friction"
+        },
+        {
+         "id": "CM2-2.9-o4",
+         "text": "Define limiting frictional force"
+        },
+        {
+         "id": "CM2-2.9-o5",
+         "text": "State the laws of friction"
+        },
+        {
+         "id": "CM2-2.9-o6",
+         "text": "Define the angle of friction and the coefficient of friction"
+        },
+        {
+         "id": "CM2-2.9-o7",
+         "text": "Solve problems involving friction"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.10",
+       "code": "2.10",
+       "title": "Jointed rods",
+       "periods": 10,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 58,
+        "end": 58
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.10-t1",
+         "title": "Types of simple joints",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.10-t2",
+         "title": "Distinguishing a movable joint and a rigid joint",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.10-t3",
+         "title": "Forces acting at a smooth joint",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.10-t4",
+         "title": "Applications involving jointed rods",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.10-o1",
+         "text": "State the types of simple joints"
+        },
+        {
+         "id": "CM2-2.10-o2",
+         "text": "Describe movable joints and rigid joints"
+        },
+        {
+         "id": "CM2-2.10-o3",
+         "text": "Mark forces acting on smooth joints"
+        },
+        {
+         "id": "CM2-2.10-o4",
+         "text": "Solve problems involving jointed rods"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.11",
+       "code": "2.11",
+       "title": "Frameworks",
+       "periods": 10,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 59,
+        "end": 59
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.11-t1",
+         "title": "Frameworks with light rods",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.11-t2",
+         "title": "Conditions for equilibrium at each joint of the framework",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.11-t2.1",
+           "title": "Bow's notation and stress diagram",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.11-t2.2",
+           "title": "Calculation of stresses",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.11-o1",
+         "text": "Describe a framework with light rods"
+        },
+        {
+         "id": "CM2-2.11-o2",
+         "text": "State the condition for equilibrium at each joint in the framework"
+        },
+        {
+         "id": "CM2-2.11-o3",
+         "text": "Use Bow's notation"
+        },
+        {
+         "id": "CM2-2.11-o4",
+         "text": "Solve problems involving a framework with light rods"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.12",
+       "code": "2.12",
+       "title": "Centre of mass of symmetrical bodies",
+       "periods": 4,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 59,
+        "end": 59
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.12-t1",
+         "title": "Definition of centre of mass",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.12-t2",
+         "title": "Centre of mass of a plane body symmetrical about a line",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.12-t2.1",
+           "title": "Uniform thin rod",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.12-t2.2",
+           "title": "Uniform rectangular lamina",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.12-t2.3",
+           "title": "Uniform circular ring",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.12-t2.4",
+           "title": "Uniform circular disc",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.12-t3",
+         "title": "Centre of mass of a body symmetrical about a plane",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.12-t3.1",
+           "title": "Uniform hollow or solid cylinder",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.12-t3.2",
+           "title": "Uniform hollow or solid sphere",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.12-t4",
+         "title": "Centre of mass of",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.12-t4.1",
+           "title": "Uniform triangular lamina",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.12-t4.2",
+           "title": "Uniform lamina in the shape of a parallelogram",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.12-o1",
+         "text": "Define the centre of mass of a system of particles in a plane"
+        },
+        {
+         "id": "CM2-2.12-o2",
+         "text": "Define the centre of mass of a lamina"
+        },
+        {
+         "id": "CM2-2.12-o3",
+         "text": "Find the centre of mass of uniform bodies symmetrical about a line"
+        },
+        {
+         "id": "CM2-2.12-o4",
+         "text": "Find the centre of mass of bodies symmetrical about a plane"
+        },
+        {
+         "id": "CM2-2.12-o5",
+         "text": "Find the centre of mass of laminas of different shapes"
+        },
+        {
+         "id": "CM2-2.12-o6",
+         "text": "Find the centre of mass of a uniform triangular lamina using thin rectangular strips"
+        },
+        {
+         "id": "CM2-2.12-o7",
+         "text": "Find the centre of mass of a uniform parallelogram lamina using thin rectangular strips"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.13",
+       "code": "2.13",
+       "title": "Centre of mass by integration",
+       "periods": 6,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 60,
+        "end": 60
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.13-t1",
+         "title": "Centre of mass of uniform continuous symmetrical bodies",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.13-t1.1",
+           "title": "Circular arc, circular sector",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-2.13-t2",
+         "title": "Centre of mass of uniform symmetrical bodies",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-2.13-t2.1",
+           "title": "Hollow right circular cone",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.13-t2.2",
+           "title": "Solid right circular cone",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.13-t2.3",
+           "title": "Hollow hemisphere",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.13-t2.4",
+           "title": "Solid hemisphere",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.13-t2.5",
+           "title": "Segment of a hollow sphere",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-2.13-t2.6",
+           "title": "Segment of a solid sphere",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.13-o1",
+         "text": "Find the centre of mass of uniform bodies symmetrical about a line using integration"
+        },
+        {
+         "id": "CM2-2.13-o2",
+         "text": "Find the centre of mass of uniform bodies symmetrical about a plane using integration"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.14",
+       "code": "2.14",
+       "title": "Composite and remaining bodies",
+       "periods": 4,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 60,
+        "end": 60
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.14-t1",
+         "title": "Centre of mass of composite bodies",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.14-t2",
+         "title": "Centre of mass of remaining bodies",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.14-o1",
+         "text": "Find the centre of mass of composite bodies"
+        },
+        {
+         "id": "CM2-2.14-o2",
+         "text": "Find the centre of mass of remaining bodies"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.15",
+       "code": "2.15",
+       "title": "Centre of gravity",
+       "periods": 0,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 60,
+        "end": 60
+       },
+       "notes": [
+        "No period count is printed for this level."
+       ],
+       "topics": [
+        {
+         "id": "CM2-2.15-t1",
+         "title": "Introduction of centre of gravity",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-2.15-t2",
+         "title": "Coincidence of the centre of gravity and the centre of mass",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.15-o1",
+         "text": "Explain the centre of gravity of a body"
+        },
+        {
+         "id": "CM2-2.15-o2",
+         "text": "State that the centre of mass and centre of gravity are the same under a gravitational field"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.16",
+       "code": "2.16",
+       "title": "Stability of equilibrium",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 60,
+        "end": 60
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.16-t1",
+         "title": "Stability of equilibrium of bodies resting on a plane",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.16-o1",
+         "text": "Explain the stability of bodies in equilibrium using the centre of gravity"
+        }
+       ]
+      },
+      {
+       "id": "CM2-2.17",
+       "code": "2.17",
+       "title": "Suspended bodies",
+       "periods": 2,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 60,
+        "end": 60
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-2.17-t1",
+         "title": "Problems involving suspended bodies",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-2.17-o1",
+         "text": "Solve problems involving suspended bodies"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM2-U03",
+   "number": 3,
+   "title": "Motion in a plane",
+   "periods": 132,
+   "notes": [
+    "The term tables print different period figures for several groups of levels here."
+   ],
+   "competencies": [
+    {
+     "id": "CM2-C03",
+     "number": 3,
+     "statement": "Apply the Newtonian model to describe instantaneous motion in a plane",
+     "levels": [
+      {
+       "id": "CM2-3.1",
+       "code": "3.1",
+       "title": "Graphs for straight-line motion",
+       "periods": 8,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 61,
+        "end": 62
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.1-t1",
+         "title": "Distance and speed and their dimensions and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t2",
+         "title": "Average speed, instantaneous speed, uniform speed",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t3",
+         "title": "Position coordinates",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t4",
+         "title": "Displacement and velocity and their dimensions and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t5",
+         "title": "Average velocity, instantaneous velocity, uniform velocity",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t6",
+         "title": "Displacement–time graphs",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.1-t6.1",
+           "title": "Average velocity between two positions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.1-t6.2",
+           "title": "Instantaneous velocity at a point",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.1-t7",
+         "title": "Average acceleration, its dimensions and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t8",
+         "title": "Instantaneous acceleration, uniform acceleration and retardation",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t9",
+         "title": "Velocity–time graphs",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t10",
+         "title": "The gradient of the velocity–time graph equals the instantaneous acceleration at that instant",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.1-t11",
+         "title": "The signed area between the time axis and the velocity–time graph equals the displacement in that interval",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.1-o1",
+         "text": "Define distance and speed"
+        },
+        {
+         "id": "CM2-3.1-o2",
+         "text": "State the dimensions and units of distance and speed"
+        },
+        {
+         "id": "CM2-3.1-o3",
+         "text": "Define average speed"
+        },
+        {
+         "id": "CM2-3.1-o4",
+         "text": "Define instantaneous speed"
+        },
+        {
+         "id": "CM2-3.1-o5",
+         "text": "Define uniform speed"
+        },
+        {
+         "id": "CM2-3.1-o6",
+         "text": "State the dimensions and standard units of speed"
+        },
+        {
+         "id": "CM2-3.1-o7",
+         "text": "State that distance and speed are scalar quantities"
+        },
+        {
+         "id": "CM2-3.1-o8",
+         "text": "Define position coordinates of a particle in rectilinear motion"
+        },
+        {
+         "id": "CM2-3.1-o9",
+         "text": "Define displacement"
+        },
+        {
+         "id": "CM2-3.1-o10",
+         "text": "State the dimension and units of displacement"
+        },
+        {
+         "id": "CM2-3.1-o11",
+         "text": "Define average velocity"
+        },
+        {
+         "id": "CM2-3.1-o12",
+         "text": "Define instantaneous velocity"
+        },
+        {
+         "id": "CM2-3.1-o13",
+         "text": "Define uniform velocity"
+        },
+        {
+         "id": "CM2-3.1-o14",
+         "text": "State the dimension and units of velocity"
+        },
+        {
+         "id": "CM2-3.1-o15",
+         "text": "Draw a displacement–time graph"
+        },
+        {
+         "id": "CM2-3.1-o16",
+         "text": "Draw a velocity–time graph"
+        },
+        {
+         "id": "CM2-3.1-o17",
+         "text": "Find the average velocity between two positions using the displacement–time graph"
+        },
+        {
+         "id": "CM2-3.1-o18",
+         "text": "Determine instantaneous velocity using the displacement–time graph"
+        },
+        {
+         "id": "CM2-3.1-o19",
+         "text": "Define acceleration"
+        },
+        {
+         "id": "CM2-3.1-o20",
+         "text": "State the dimension and unit of acceleration"
+        },
+        {
+         "id": "CM2-3.1-o21",
+         "text": "Define average acceleration"
+        },
+        {
+         "id": "CM2-3.1-o22",
+         "text": "Define instantaneous acceleration"
+        },
+        {
+         "id": "CM2-3.1-o23",
+         "text": "Define uniform acceleration"
+        },
+        {
+         "id": "CM2-3.1-o24",
+         "text": "Define retardation"
+        },
+        {
+         "id": "CM2-3.1-o25",
+         "text": "Draw the velocity–time graph"
+        },
+        {
+         "id": "CM2-3.1-o26",
+         "text": "Find average acceleration using the velocity–time graph"
+        },
+        {
+         "id": "CM2-3.1-o27",
+         "text": "Find the acceleration at a given instant using the velocity–time graph"
+        },
+        {
+         "id": "CM2-3.1-o28",
+         "text": "Find displacement using the velocity–time graph"
+        },
+        {
+         "id": "CM2-3.1-o29",
+         "text": "Draw velocity–time graphs for different types of motion"
+        },
+        {
+         "id": "CM2-3.1-o30",
+         "text": "Solve problems using displacement–time and velocity–time graphs"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.2",
+       "code": "3.2",
+       "title": "Constant acceleration",
+       "periods": 8,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 63,
+        "end": 63
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.2-t1",
+         "title": "Derivation of constant acceleration formulae",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.2-t1.1",
+           "title": "Using definitions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.2-t1.2",
+           "title": "Using velocity–time graphs",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.2-t2",
+         "title": "Vertical motion under constant acceleration due to gravity",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.2-t2.1",
+           "title": "Use of graphs and kinematic equations",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.2-o1",
+         "text": "Derive kinematic equations for a particle moving with uniform acceleration"
+        },
+        {
+         "id": "CM2-3.2-o2",
+         "text": "Derive kinematic equations using velocity–time graphs"
+        },
+        {
+         "id": "CM2-3.2-o3",
+         "text": "Use kinematic equations for vertical motion under gravity"
+        },
+        {
+         "id": "CM2-3.2-o4",
+         "text": "Use kinematic equations to solve problems"
+        },
+        {
+         "id": "CM2-3.2-o5",
+         "text": "Use velocity–time and displacement–time graphs to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.3",
+       "code": "3.3",
+       "title": "Relative motion in a straight line",
+       "periods": 6,
+       "grade": 12,
+       "term": 2,
+       "pdfPages": {
+        "start": 63,
+        "end": 64
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.3-t1",
+         "title": "Frame of reference for one-dimensional motion",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.3-t2",
+         "title": "Relative motion in a straight line",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.3-t3",
+         "title": "Principle of relative displacement, relative velocity and relative acceleration",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.3-t4",
+         "title": "Use of kinematic equations and graphs when relative acceleration is constant",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.3-o1",
+         "text": "Describe the concept of a frame of reference for two-dimensional motion"
+        },
+        {
+         "id": "CM2-3.3-o2",
+         "text": "Describe the motion of one body relative to another when both move in a straight line"
+        },
+        {
+         "id": "CM2-3.3-o3",
+         "text": "State the principle of relative displacement for two bodies moving along a straight line"
+        },
+        {
+         "id": "CM2-3.3-o4",
+         "text": "State the principle of relative velocity for two bodies moving along a straight line"
+        },
+        {
+         "id": "CM2-3.3-o5",
+         "text": "State the principle of relative acceleration for two bodies moving along a straight line"
+        },
+        {
+         "id": "CM2-3.3-o6",
+         "text": "Use kinematic equations and graphs for two bodies on the same line with constant relative acceleration"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.4",
+       "code": "3.4",
+       "title": "Motion of a particle on a plane",
+       "periods": 6,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 64,
+        "end": 64
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.4-t1",
+         "title": "Position vector relative to the origin of a moving particle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.4-t2",
+         "title": "Velocity and acceleration when the position vector is given as a function of time",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.4-o1",
+         "text": "Find the relation between the Cartesian and polar coordinates of a particle moving on a plane"
+        },
+        {
+         "id": "CM2-3.4-o2",
+         "text": "Find the velocity and acceleration when the position vector is a function of time"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.5",
+       "code": "3.5",
+       "title": "Relative motion on a plane",
+       "periods": 6,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 64,
+        "end": 64
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.5-t1",
+         "title": "Frame of reference",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.5-t2",
+         "title": "Displacement, velocity and acceleration relative to a frame of reference",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.5-t3",
+         "title": "Relative motion of two particles moving on a plane",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.5-t4",
+         "title": "Principles of relative displacement, relative velocity and relative acceleration",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.5-t5",
+         "title": "Path of a particle relative to another particle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.5-t6",
+         "title": "Velocity of a particle relative to another particle",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.5-o1",
+         "text": "Define a frame of reference"
+        },
+        {
+         "id": "CM2-3.5-o2",
+         "text": "Obtain displacement, velocity and acceleration relative to a frame of reference"
+        },
+        {
+         "id": "CM2-3.5-o3",
+         "text": "Explain the principles of relative displacement, velocity and acceleration"
+        },
+        {
+         "id": "CM2-3.5-o4",
+         "text": "Find the path and velocity of a particle relative to another particle"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.6",
+       "code": "3.6",
+       "title": "Solving relative motion problems",
+       "periods": 10,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 65,
+        "end": 65
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.6-t1",
+         "title": "Shortest distance between two particles and the time taken to reach it",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.6-t2",
+         "title": "Time taken and position when two bodies collide",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.6-t3",
+         "title": "Time taken to describe a given path",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.6-t4",
+         "title": "Use of vectors",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.6-o1",
+         "text": "Use the principles of relative motion to solve problems"
+        },
+        {
+         "id": "CM2-3.6-o2",
+         "text": "Find the shortest distance between two particles"
+        },
+        {
+         "id": "CM2-3.6-o3",
+         "text": "Find the requirements for collision of two bodies"
+        },
+        {
+         "id": "CM2-3.6-o4",
+         "text": "Use vectors to solve problems involving relative velocity"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.7",
+       "code": "3.7",
+       "title": "Projectiles",
+       "periods": 8,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 65,
+        "end": 66
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.7-t1",
+         "title": "Horizontal and vertical components of velocity and displacement after time t, given the initial position and velocity",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.7-t2",
+         "title": "Equation of the path of a projectile",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.7-t3",
+         "title": "Maximum height",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.7-t4",
+         "title": "Time of flight",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.7-t5",
+         "title": "Horizontal range",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.7-t5.1",
+           "title": "Two angles of projection which give the same horizontal range",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.7-t5.2",
+           "title": "Maximum horizontal range",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.7-o1",
+         "text": "Introduce the projectile"
+        },
+        {
+         "id": "CM2-3.7-o2",
+         "text": "Describe \"velocity of projection\" and \"angle of projection\""
+        },
+        {
+         "id": "CM2-3.7-o3",
+         "text": "State that projectile motion can be treated as separate horizontal and vertical motions"
+        },
+        {
+         "id": "CM2-3.7-o4",
+         "text": "Apply kinematic equations to interpret the motion of a projectile"
+        },
+        {
+         "id": "CM2-3.7-o5",
+         "text": "Calculate the velocity components after a given time t"
+        },
+        {
+         "id": "CM2-3.7-o6",
+         "text": "Find the displacement components in a given time t"
+        },
+        {
+         "id": "CM2-3.7-o7",
+         "text": "Calculate the maximum height"
+        },
+        {
+         "id": "CM2-3.7-o8",
+         "text": "Calculate the time taken to reach the maximum height"
+        },
+        {
+         "id": "CM2-3.7-o9",
+         "text": "Calculate the horizontal range and its maximum"
+        },
+        {
+         "id": "CM2-3.7-o10",
+         "text": "Prove that in general two angles of projection give the same horizontal range"
+        },
+        {
+         "id": "CM2-3.7-o11",
+         "text": "Find the maximum horizontal range for a given speed"
+        },
+        {
+         "id": "CM2-3.7-o12",
+         "text": "Find the angle of projection giving the maximum range for a given speed"
+        },
+        {
+         "id": "CM2-3.7-o13",
+         "text": "Derive the Cartesian equation of the path of a projectile"
+        },
+        {
+         "id": "CM2-3.7-o14",
+         "text": "Find the time of flight"
+        },
+        {
+         "id": "CM2-3.7-o15",
+         "text": "Find the angles of projection needed to pass through a given point"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.8",
+       "code": "3.8",
+       "title": "Newton's laws of motion",
+       "periods": 15,
+       "grade": 12,
+       "term": 3,
+       "pdfPages": {
+        "start": 67,
+        "end": 67
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.8-t1",
+         "title": "Newton's first law of motion",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t2",
+         "title": "Concept of mass and linear momentum",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t3",
+         "title": "Inertial frame of reference",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t4",
+         "title": "Newton's second law of motion",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t5",
+         "title": "Absolute units and gravitational units of force",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t6",
+         "title": "Distinguishing between weight and mass",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t7",
+         "title": "Newton's third law of motion",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t8",
+         "title": "Application of Newton's laws (under constant force only)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t9",
+         "title": "Bodies in contact and particles connected by a light inextensible string",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t10",
+         "title": "Systems of pulleys (maximum 4 pulleys)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.8-t11",
+         "title": "Wedges",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.8-o1",
+         "text": "State Newton's first law of motion"
+        },
+        {
+         "id": "CM2-3.8-o2",
+         "text": "Define force"
+        },
+        {
+         "id": "CM2-3.8-o3",
+         "text": "Define mass"
+        },
+        {
+         "id": "CM2-3.8-o4",
+         "text": "Define linear momentum of a particle"
+        },
+        {
+         "id": "CM2-3.8-o5",
+         "text": "State that linear momentum is a vector quantity"
+        },
+        {
+         "id": "CM2-3.8-o6",
+         "text": "State the dimensions and unit of linear momentum"
+        },
+        {
+         "id": "CM2-3.8-o7",
+         "text": "Describe an inertial frame of reference"
+        },
+        {
+         "id": "CM2-3.8-o8",
+         "text": "State Newton's second law of motion"
+        },
+        {
+         "id": "CM2-3.8-o9",
+         "text": "Define the newton as the absolute unit of force"
+        },
+        {
+         "id": "CM2-3.8-o10",
+         "text": "Derive F = ma from the second law of motion"
+        },
+        {
+         "id": "CM2-3.8-o11",
+         "text": "Explain the vector nature of F = ma"
+        },
+        {
+         "id": "CM2-3.8-o12",
+         "text": "State the gravitational units of force"
+        },
+        {
+         "id": "CM2-3.8-o13",
+         "text": "Explain the difference between the mass and weight of a body"
+        },
+        {
+         "id": "CM2-3.8-o14",
+         "text": "Describe action and reaction"
+        },
+        {
+         "id": "CM2-3.8-o15",
+         "text": "State Newton's third law of motion"
+        },
+        {
+         "id": "CM2-3.8-o16",
+         "text": "Solve problems using F = ma"
+        },
+        {
+         "id": "CM2-3.8-o17",
+         "text": "Treat bodies in contact and particles connected by light inextensible strings"
+        },
+        {
+         "id": "CM2-3.8-o18",
+         "text": "Solve problems involving pulleys"
+        },
+        {
+         "id": "CM2-3.8-o19",
+         "text": "Solve problems involving wedges"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.9",
+       "code": "3.9",
+       "title": "Mechanical energy",
+       "periods": 2,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 68,
+        "end": 69
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.9-t1",
+         "title": "Definition of work",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.9-t1.1",
+           "title": "Work done by a constant force",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.9-t1.2",
+           "title": "Dimension and units of work",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.9-t2",
+         "title": "Energy, its dimensions and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t3",
+         "title": "Kinetic energy as a type of mechanical energy",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.9-t3.1",
+           "title": "Definition of the kinetic energy of a particle",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.9-t3.2",
+           "title": "Work–energy equation for kinetic energy",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.9-t4",
+         "title": "Dissipative and conservative forces",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t5",
+         "title": "Potential energy as a type of mechanical energy",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t6",
+         "title": "Definition of potential energy",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.9-t6.1",
+           "title": "Definition of gravitational potential energy",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.9-t6.2",
+           "title": "Work–energy equation for potential energy",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.9-t7",
+         "title": "Definition of elastic potential energy",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t8",
+         "title": "Expression for the elastic potential energy",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t9",
+         "title": "The work done by a conservative force is independent of the path described",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.9-t10",
+         "title": "Principle of conservation of mechanical energy and its applications",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.9-o1",
+         "text": "Explain the concept of work"
+        },
+        {
+         "id": "CM2-3.9-o2",
+         "text": "Define work done under a constant force"
+        },
+        {
+         "id": "CM2-3.9-o3",
+         "text": "State the dimension and units of work"
+        },
+        {
+         "id": "CM2-3.9-o4",
+         "text": "Explain energy"
+        },
+        {
+         "id": "CM2-3.9-o5",
+         "text": "State the dimension and units of energy"
+        },
+        {
+         "id": "CM2-3.9-o6",
+         "text": "Explain mechanical energy"
+        },
+        {
+         "id": "CM2-3.9-o7",
+         "text": "Define kinetic energy"
+        },
+        {
+         "id": "CM2-3.9-o8",
+         "text": "Define potential energy"
+        },
+        {
+         "id": "CM2-3.9-o9",
+         "text": "Explain gravitational potential energy"
+        },
+        {
+         "id": "CM2-3.9-o10",
+         "text": "Explain elastic potential energy"
+        },
+        {
+         "id": "CM2-3.9-o11",
+         "text": "Explain conservative forces and dissipative forces"
+        },
+        {
+         "id": "CM2-3.9-o12",
+         "text": "Write work–energy equations"
+        },
+        {
+         "id": "CM2-3.9-o13",
+         "text": "Explain conservation of mechanical energy and apply it to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.10",
+       "code": "3.10",
+       "title": "Power",
+       "periods": 8,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 69,
+        "end": 69
+       },
+       "notes": [
+        "One outcome prints \"impulse is constant\" where the tractive force case appears to be meant."
+       ],
+       "topics": [
+        {
+         "id": "CM2-3.10-t1",
+         "title": "Definition of power, its dimensions and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.10-t2",
+         "title": "Tractive force F (constant case only)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.10-t3",
+         "title": "Definition and application of power = tractive force × velocity (P = F·V)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.10-o1",
+         "text": "Define power"
+        },
+        {
+         "id": "CM2-3.10-o2",
+         "text": "State the units and dimensions of power"
+        },
+        {
+         "id": "CM2-3.10-o3",
+         "text": "Explain tractive force"
+        },
+        {
+         "id": "CM2-3.10-o4",
+         "text": "Derive the formula for power"
+        },
+        {
+         "id": "CM2-3.10-o5",
+         "text": "Use the tractive force to solve problems in the constant case"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.11",
+       "code": "3.11",
+       "title": "Impulsive action",
+       "periods": 5,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 69,
+        "end": 69
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.11-t1",
+         "title": "Impulse as a vector, its dimension and units",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.11-t2",
+         "title": "The formula I = Δ(mv)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.11-t3",
+         "title": "Change in kinetic energy due to an impulsive action",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.11-o1",
+         "text": "Explain impulsive action"
+        },
+        {
+         "id": "CM2-3.11-o2",
+         "text": "State the units and dimension of impulse"
+        },
+        {
+         "id": "CM2-3.11-o3",
+         "text": "Use I = Δ(mv) to solve problems"
+        },
+        {
+         "id": "CM2-3.11-o4",
+         "text": "Find the change in kinetic energy due to an impulse"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.12",
+       "code": "3.12",
+       "title": "Newton's law of restitution",
+       "periods": 10,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 70,
+        "end": 70
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.12-t1",
+         "title": "Newton's law of restitution",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.12-t2",
+         "title": "Coefficient of restitution (e), 0 < e ≤ 1",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.12-t3",
+         "title": "Perfect elasticity (e = 1)",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.12-t4",
+         "title": "Loss of energy when e < 1",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.12-t5",
+         "title": "Direct impact of two smooth elastic spheres",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.12-t6",
+         "title": "Impact of a smooth elastic sphere moving perpendicular to a vertical plane",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.12-o1",
+         "text": "Explain direct impact"
+        },
+        {
+         "id": "CM2-3.12-o2",
+         "text": "State Newton's law of restitution"
+        },
+        {
+         "id": "CM2-3.12-o3",
+         "text": "Define the coefficient of restitution"
+        },
+        {
+         "id": "CM2-3.12-o4",
+         "text": "Explain the direct impact of a sphere on a fixed plane"
+        },
+        {
+         "id": "CM2-3.12-o5",
+         "text": "Calculate the change in kinetic energy"
+        },
+        {
+         "id": "CM2-3.12-o6",
+         "text": "Solve problems involving direct impacts"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.13",
+       "code": "3.13",
+       "title": "Conservation of linear momentum",
+       "periods": 4,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 70,
+        "end": 70
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.13-t1",
+         "title": "Principle of conservation of linear momentum",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.13-o1",
+         "text": "Define linear momentum"
+        },
+        {
+         "id": "CM2-3.13-o2",
+         "text": "Solve problems using the principle of conservation of linear momentum"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.14",
+       "code": "3.14",
+       "title": "Velocity and acceleration in circular motion",
+       "periods": 6,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 70,
+        "end": 70
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.14-t1",
+         "title": "Angular velocity θ̇ and angular acceleration θ̈ of a particle moving on a circle",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.14-t2",
+         "title": "Velocity and acceleration of a particle moving on a circle",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.14-o1",
+         "text": "Define the angular velocity and acceleration of a particle moving in a circle"
+        },
+        {
+         "id": "CM2-3.14-o2",
+         "text": "Find the velocity and acceleration of a particle moving in a circle"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.15",
+       "code": "3.15",
+       "title": "Motion in a horizontal circle",
+       "periods": 4,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 71,
+        "end": 71
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.15-t1",
+         "title": "Motion on a smooth horizontal plane of a particle attached to a light inextensible string whose other end is fixed",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.15-t2",
+         "title": "Conical pendulum",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.15-o1",
+         "text": "Find the magnitude and direction of the force on a particle in a horizontal circle with uniform speed"
+        },
+        {
+         "id": "CM2-3.15-o2",
+         "text": "Solve problems involving motion in a horizontal circle"
+        },
+        {
+         "id": "CM2-3.15-o3",
+         "text": "Solve problems involving the conical pendulum"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.16",
+       "code": "3.16",
+       "title": "Motion in a vertical circle",
+       "periods": 10,
+       "grade": 13,
+       "term": 1,
+       "pdfPages": {
+        "start": 71,
+        "end": 71
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.16-t1",
+         "title": "Applications of the law of conservation of energy",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.16-t2",
+         "title": "Use of the law F = ma",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.16-t3",
+         "title": "Motion of a particle",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.16-t3.1",
+           "title": "On the surface of a smooth sphere",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.16-t3.2",
+           "title": "Inside a hollow smooth sphere",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.16-t3.3",
+           "title": "Suspended from a light inextensible string attached to a fixed point",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.16-t3.4",
+           "title": "Motion of a ring threaded on a fixed smooth circular vertical wire",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.16-t3.5",
+           "title": "Motion of a particle in a vertical tube",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.16-o1",
+         "text": "Explain vertical motion"
+        },
+        {
+         "id": "CM2-3.16-o2",
+         "text": "Discuss the motion of a particle on the outer surface of a fixed smooth sphere in a vertical plane"
+        },
+        {
+         "id": "CM2-3.16-o3",
+         "text": "Discuss the motion of a particle on the inner surface of a fixed smooth sphere in a vertical plane"
+        },
+        {
+         "id": "CM2-3.16-o4",
+         "text": "Find the condition for vertical circular motion of a particle on a light inextensible string"
+        },
+        {
+         "id": "CM2-3.16-o5",
+         "text": "Explain the motion of a ring threaded on a fixed smooth circular wire in a vertical plane"
+        },
+        {
+         "id": "CM2-3.16-o6",
+         "text": "Explain the motion of a particle in a vertical tube"
+        },
+        {
+         "id": "CM2-3.16-o7",
+         "text": "Solve problems including circular motion"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.17",
+       "code": "3.17",
+       "title": "Simple harmonic motion",
+       "periods": 4,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 72,
+        "end": 72
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.17-t1",
+         "title": "Definition of simple harmonic motion",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.17-t2",
+         "title": "Characteristic equation of simple harmonic motion and its solutions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.17-t3",
+         "title": "Velocity as a function of displacement",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.17-t4",
+         "title": "Amplitude and period",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.17-t5",
+         "title": "Displacement as a function of time",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.17-t6",
+         "title": "Interpretation of simple harmonic motion by uniform circular motion, and finding time",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.17-o1",
+         "text": "Define simple harmonic motion (SHM)"
+        },
+        {
+         "id": "CM2-3.17-o2",
+         "text": "Obtain the differential equation of SHM and verify its general solutions"
+        },
+        {
+         "id": "CM2-3.17-o3",
+         "text": "Derive the velocity as a function of displacement"
+        },
+        {
+         "id": "CM2-3.17-o4",
+         "text": "Define the amplitude and period of SHM"
+        },
+        {
+         "id": "CM2-3.17-o5",
+         "text": "Describe displacement as a function of time"
+        },
+        {
+         "id": "CM2-3.17-o6",
+         "text": "Interpret SHM as associated with uniform circular motion"
+        },
+        {
+         "id": "CM2-3.17-o7",
+         "text": "Find time using the associated circular motion"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.18",
+       "code": "3.18",
+       "title": "SHM on a horizontal line",
+       "periods": 6,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 72,
+        "end": 72
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.18-t1",
+         "title": "Using Hooke's law",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-3.18-t1.1",
+           "title": "Tension in an elastic string",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-3.18-t1.2",
+           "title": "Tension or thrust in a spring",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-3.18-t2",
+         "title": "Simple harmonic motion of a particle under elastic forces on a horizontal line",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.18-o1",
+         "text": "Find the tension in an elastic string using Hooke's law"
+        },
+        {
+         "id": "CM2-3.18-o2",
+         "text": "Find the tension or thrust in a spring using Hooke's law"
+        },
+        {
+         "id": "CM2-3.18-o3",
+         "text": "Describe the nature of SHM of a particle on a horizontal line"
+        }
+       ]
+      },
+      {
+       "id": "CM2-3.19",
+       "code": "3.19",
+       "title": "SHM on a vertical line",
+       "periods": 6,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 72,
+        "end": 72
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-3.19-t1",
+         "title": "Simple harmonic motion of a particle on a vertical line under elastic forces and its own weight",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-3.19-t2",
+         "title": "Combination of simple harmonic motion and free motion under gravity",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-3.19-o1",
+         "text": "Explain SHM on a vertical line"
+        },
+        {
+         "id": "CM2-3.19-o2",
+         "text": "Solve problems combining SHM and motion under gravity"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM2-U04",
+   "number": 4,
+   "title": "Probability",
+   "periods": 28,
+   "notes": [],
+   "competencies": [
+    {
+     "id": "CM2-C04",
+     "number": 4,
+     "statement": "Apply mathematical models to analyse events of random experiments",
+     "levels": [
+      {
+       "id": "CM2-4.1",
+       "code": "4.1",
+       "title": "Events of a random experiment",
+       "periods": 4,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 73,
+        "end": 73
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-4.1-t1",
+         "title": "Intuitive idea of probability",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.1-t2",
+         "title": "Definition of a random experiment",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.1-t3",
+         "title": "Definition of sample space and sample points",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-4.1-t3.1",
+           "title": "Finite sample space",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t3.2",
+           "title": "Infinite sample space",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-4.1-t4",
+         "title": "Events",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-4.1-t4.1",
+           "title": "Definition",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.2",
+           "title": "Simple events, compound events, null event and complementary events",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.3",
+           "title": "Union of two events, intersection of two events",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.4",
+           "title": "Mutually exclusive events",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.5",
+           "title": "Exhaustive events",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.6",
+           "title": "Equally probable events",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.1-t4.7",
+           "title": "Event space",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-4.1-o1",
+         "text": "Explain a random experiment"
+        },
+        {
+         "id": "CM2-4.1-o2",
+         "text": "Define sample space and sample point"
+        },
+        {
+         "id": "CM2-4.1-o3",
+         "text": "Define an event"
+        },
+        {
+         "id": "CM2-4.1-o4",
+         "text": "Explain simple, compound, null and complementary events"
+        },
+        {
+         "id": "CM2-4.1-o5",
+         "text": "Classify the union and intersection of events"
+        },
+        {
+         "id": "CM2-4.1-o6",
+         "text": "Explain mutually exclusive events and exhaustive events"
+        },
+        {
+         "id": "CM2-4.1-o7",
+         "text": "Explain equally probable events"
+        },
+        {
+         "id": "CM2-4.1-o8",
+         "text": "Explain event space"
+        }
+       ]
+      },
+      {
+       "id": "CM2-4.2",
+       "code": "4.2",
+       "title": "Probability models",
+       "periods": 6,
+       "grade": 13,
+       "term": 2,
+       "pdfPages": {
+        "start": 73,
+        "end": 74
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-4.2-t1",
+         "title": "Classical definition of probability and its limitations",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.2-t2",
+         "title": "Frequency approximation to probability and its limitations",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.2-t3",
+         "title": "Axiomatic definition of probability and its importance",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.2-t4",
+         "title": "Theorems on probability, with proofs",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-4.2-t4.1",
+           "title": "Let A and B be any two events in a given sample space",
+           "practical": false,
+           "children": [
+            {
+             "id": "CM2-4.2-t4.1.1",
+             "title": "P(A′) = 1 − P(A), where A′ is the complementary event of A",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM2-4.2-t4.1.2",
+             "title": "Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM2-4.2-t4.1.3",
+             "title": "If A ⊆ B, then P(A) ≤ P(B)",
+             "practical": false,
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-4.2-o1",
+         "text": "State the classical definition of probability and its limitations"
+        },
+        {
+         "id": "CM2-4.2-o2",
+         "text": "State the frequency approximation of probability and its limitations"
+        },
+        {
+         "id": "CM2-4.2-o3",
+         "text": "State the axiomatic definition"
+        },
+        {
+         "id": "CM2-4.2-o4",
+         "text": "Explain the importance of the axiomatic definition"
+        },
+        {
+         "id": "CM2-4.2-o5",
+         "text": "Prove the theorems on probability using the axiomatic definition"
+        },
+        {
+         "id": "CM2-4.2-o6",
+         "text": "Solve problems using these theorems"
+        }
+       ]
+      },
+      {
+       "id": "CM2-4.3",
+       "code": "4.3",
+       "title": "Conditional probability",
+       "periods": 8,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 74,
+        "end": 74
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-4.3-t1",
+         "title": "Definition of conditional probability",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.3-t2",
+         "title": "Theorems with proofs, for events A, B, B₁, B₂ in a sample space with P(A) > 0",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-4.3-t2.1",
+           "title": "P(∅|A) = 0",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.3-t2.2",
+           "title": "P(B′|A) = 1 − P(B|A)",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.3-t2.3",
+           "title": "P(B₁|A) = P(B₁ ∩ B₂|A) + P(B₁ ∩ B₂′|A)",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-4.3-t2.4",
+           "title": "P[(B₁ ∪ B₂)|A] = P(B₁|A) + P(B₂|A) − P(B₁ ∩ B₂|A)",
+           "practical": false,
+           "children": []
+          }
+         ]
+        },
+        {
+         "id": "CM2-4.3-t3",
+         "title": "Multiplication rule",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.3-t4",
+         "title": "If A₁, A₂ are events with P(A₁) > 0, then P(A₁ ∩ A₂) = P(A₁)·P(A₂|A₁)",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-4.3-o1",
+         "text": "Define conditional probability"
+        },
+        {
+         "id": "CM2-4.3-o2",
+         "text": "State and prove the theorems on conditional probability"
+        },
+        {
+         "id": "CM2-4.3-o3",
+         "text": "State the multiplication rule"
+        }
+       ]
+      },
+      {
+       "id": "CM2-4.4",
+       "code": "4.4",
+       "title": "Independence of events",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 75,
+        "end": 75
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-4.4-t1",
+         "title": "Independence of two events",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.4-t2",
+         "title": "Independence of three events",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.4-t3",
+         "title": "Pairwise independence",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.4-t4",
+         "title": "Mutual independence",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-4.4-o1",
+         "text": "Define independence of two events"
+        },
+        {
+         "id": "CM2-4.4-o2",
+         "text": "Define independence of three events"
+        },
+        {
+         "id": "CM2-4.4-o3",
+         "text": "Define pairwise independence"
+        },
+        {
+         "id": "CM2-4.4-o4",
+         "text": "Define mutual independence"
+        },
+        {
+         "id": "CM2-4.4-o5",
+         "text": "Use independence of two or three events to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM2-4.5",
+       "code": "4.5",
+       "title": "Bayes' theorem",
+       "periods": 6,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 75,
+        "end": 75
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-4.5-t1",
+         "title": "Partition of a sample space",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.5-t2",
+         "title": "Theorem on total probability, with proof",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-4.5-t3",
+         "title": "Bayes' theorem",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-4.5-o1",
+         "text": "Define a partition of a sample space"
+        },
+        {
+         "id": "CM2-4.5-o2",
+         "text": "State and prove the theorem of total probability"
+        },
+        {
+         "id": "CM2-4.5-o3",
+         "text": "State Bayes' theorem"
+        },
+        {
+         "id": "CM2-4.5-o4",
+         "text": "Solve problems using these theorems"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CM2-U05",
+   "number": 5,
+   "title": "Statistics",
+   "periods": 18,
+   "notes": [
+    "The term table also lists 5.6 to 5.9, which the detailed syllabus does not have."
+   ],
+   "competencies": [
+    {
+     "id": "CM2-C05",
+     "number": 5,
+     "statement": "Apply statistical tools to develop decision-making skills",
+     "levels": [
+      {
+       "id": "CM2-5.1",
+       "code": "5.1",
+       "title": "Nature of statistics",
+       "periods": 1,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 76,
+        "end": 76
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-5.1-t1",
+         "title": "Introduction to statistics",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.1-t2",
+         "title": "Descriptive statistics",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-5.1-o1",
+         "text": "Explain what statistics is"
+        },
+        {
+         "id": "CM2-5.1-o2",
+         "text": "Explain the nature of statistics"
+        }
+       ]
+      },
+      {
+       "id": "CM2-5.2",
+       "code": "5.2",
+       "title": "Measures of central tendency",
+       "periods": 3,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 76,
+        "end": 76
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-5.2-t1",
+         "title": "Arithmetic mean, mode and median",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-5.2-t1.1",
+           "title": "Ungrouped data",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.2-t1.2",
+           "title": "Data with frequency distributions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.2-t1.3",
+           "title": "Grouped data with frequency distributions",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.2-t1.4",
+           "title": "Weighted arithmetic mean",
+           "practical": false,
+           "children": []
+          }
+         ]
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-5.2-o1",
+         "text": "Describe the mean, median and mode as measures of central tendency"
+        },
+        {
+         "id": "CM2-5.2-o2",
+         "text": "Find the measures of central tendency"
+        },
+        {
+         "id": "CM2-5.2-o3",
+         "text": "Find the weighted mean"
+        }
+       ]
+      },
+      {
+       "id": "CM2-5.3",
+       "code": "5.3",
+       "title": "Measures of relative position",
+       "periods": 4,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 76,
+        "end": 76
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-5.3-t1",
+         "title": "Median, quartiles and percentiles for ungrouped and grouped data with frequency distributions",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.3-t2",
+         "title": "Box plots",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-5.3-o1",
+         "text": "Find relative positions in a frequency distribution"
+        },
+        {
+         "id": "CM2-5.3-o2",
+         "text": "Use a box plot to represent data"
+        }
+       ]
+      },
+      {
+       "id": "CM2-5.4",
+       "code": "5.4",
+       "title": "Measures of dispersion",
+       "periods": 8,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 77,
+        "end": 77
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-5.4-t1",
+         "title": "Introduction to measures of dispersion and their importance",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.4-t2",
+         "title": "Types of dispersion measures",
+         "practical": false,
+         "children": [
+          {
+           "id": "CM2-5.4-t2.1",
+           "title": "Range",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.4-t2.2",
+           "title": "Interquartile range and semi-interquartile range",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.4-t2.3",
+           "title": "Mean deviation",
+           "practical": false,
+           "children": []
+          },
+          {
+           "id": "CM2-5.4-t2.4",
+           "title": "Variance and standard deviation for",
+           "practical": false,
+           "children": [
+            {
+             "id": "CM2-5.4-t2.4.1",
+             "title": "Ungrouped data",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM2-5.4-t2.4.2",
+             "title": "Ungrouped data with frequency distributions",
+             "practical": false,
+             "children": []
+            },
+            {
+             "id": "CM2-5.4-t2.4.3",
+             "title": "Grouped data with frequency distributions",
+             "practical": false,
+             "children": []
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "CM2-5.4-t3",
+         "title": "Pooled mean",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.4-t4",
+         "title": "Pooled variance",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.4-t5",
+         "title": "Z-score",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-5.4-o1",
+         "text": "Use suitable measures of dispersion to make decisions about frequency distributions"
+        },
+        {
+         "id": "CM2-5.4-o2",
+         "text": "State the measures of dispersion and their importance"
+        },
+        {
+         "id": "CM2-5.4-o3",
+         "text": "Explain pooled mean and pooled variance"
+        },
+        {
+         "id": "CM2-5.4-o4",
+         "text": "Obtain formulae for the pooled mean and pooled variance"
+        },
+        {
+         "id": "CM2-5.4-o5",
+         "text": "Describe the Z-score"
+        },
+        {
+         "id": "CM2-5.4-o6",
+         "text": "Apply measures of dispersion to solve problems"
+        }
+       ]
+      },
+      {
+       "id": "CM2-5.5",
+       "code": "5.5",
+       "title": "Skewness",
+       "periods": 2,
+       "grade": 13,
+       "term": 3,
+       "pdfPages": {
+        "start": 77,
+        "end": 77
+       },
+       "notes": [],
+       "topics": [
+        {
+         "id": "CM2-5.5-t1",
+         "title": "Introduction to measures of skewness",
+         "practical": false,
+         "children": []
+        },
+        {
+         "id": "CM2-5.5-t2",
+         "title": "Karl Pearson's measures of skewness",
+         "practical": false,
+         "children": []
+        }
+       ],
+       "outcomes": [
+        {
+         "id": "CM2-5.5-o1",
+         "text": "Define the measure of skewness"
+        },
+        {
+         "id": "CM2-5.5-o2",
+         "text": "Determine the shape of a distribution using measures of skewness"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

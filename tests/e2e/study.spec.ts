@@ -1,0 +1,92 @@
+import { expect, test } from "@playwright/test";
+
+test("marketing home links to account pages", async ({page}) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading",{level:1,name:/built to reach every student/})).toBeVisible();
+  await page.getByRole("banner").getByRole("link",{name:"Sign in",exact:true}).click();
+  await expect(page).toHaveURL(/\/login$/);
+  await expect(page.getByRole("heading",{name:/Sign in to/})).toBeVisible();
+  await page.getByRole("button",{name:/^Sign in/}).click();
+  await expect(page.getByText("Enter your email address.",{exact:true})).toBeVisible();
+  await page.getByRole("link",{name:"Create one",exact:true}).click();
+  await expect(page).toHaveURL(/\/signup$/);
+});
+
+test("public catalogue has visible demo subjects, search, and scored practice", async ({page, request}) => {
+  await page.goto("/dashboard");
+  await expect(page.getByRole("heading",{name:"Your study space"})).toBeVisible();
+  await expect(page.getByText("Demo curriculum",{exact:true})).toBeVisible();
+  await page.getByRole("button",{name:"Search lessons"}).click();
+  await page.getByRole("textbox",{name:"Search term"}).fill("isotopes");
+  await page.getByRole("link",{name:/Inside the atom/}).click();
+  await expect(page.getByRole("heading",{name:"Inside the atom"})).toBeVisible();
+  await page.getByRole("radio",{name:"7",exact:true}).check();
+  await page.getByRole("button",{name:"Check answer"}).click();
+  await expect(page.getByRole("status").getByText("Correct",{exact:true})).toBeVisible();
+  const response = await request.get("/api/v1/subjects/chemistry");
+  expect(await response.json()).not.toHaveProperty("questions[0].answer");
+  expect((await request.get("/api/v1/subjects/chemistry?locale=ta")).status()).toBe(404);
+  await page.getByRole("link",{name:"Resource library",exact:true}).click();
+  const note = page.getByRole("link",{name:/Open Motion in one dimension/});
+  await expect(note).toBeVisible();
+  const href = await note.getAttribute("href");
+  expect(href).toBeTruthy();
+  const file = await request.get(href ?? "");
+  expect(file.headers()["content-type"]).toContain("text/plain");
+  expect(await file.text()).toContain("Average velocity");
+  expect((await request.get("/api/v1/lessons/physics-l/videos")).status()).toBe(401);
+});
+
+test("account enrolls, saves lesson and flashcard progress, and keeps notes private", async ({page, browser}) => {
+  await page.goto("/signup");
+  await page.getByLabel("Preferred name").fill("Study Test");
+  await page.getByLabel("Email address").fill(`study-${crypto.randomUUID()}@example.com`);
+  await page.getByLabel("Password",{exact:true}).fill("study-pass-2026-example");
+  await page.getByRole("button",{name:"Create account",exact:true}).click();
+  await expect(page).toHaveURL(/study\/planner/);
+  await page.getByRole("combobox",{name:"Stream",exact:true}).selectOption("bio");
+  await page.getByRole("checkbox",{name:"Biology",exact:true}).check();
+  await page.getByRole("button",{name:"Save study preferences"}).click();
+  await expect(page.getByRole("heading",{name:/My Study Plan/})).toBeVisible();
+  await expect(page.getByRole("link",{name:"Start A tour of the cell"})).toBeVisible();
+  await page.goto("/subjects/biology");
+  await page.getByRole("button",{name:"Mark complete"}).click();
+  await expect(page.getByText("Lesson completed",{exact:true})).toBeVisible();
+  await page.getByRole("button",{name:"Reveal answer"}).click();
+  await page.getByRole("button",{name:"good",exact:true}).click();
+  await expect(page.getByText(/Next review/)).toBeVisible();
+  await page.goto("/study/exams");
+  await page.getByRole("button",{name:"Start timed attempt"}).click();
+  await expect(page).toHaveURL(/assessments\//);
+  const before = await page.request.get(`/api/v1/attempts/${page.url().split("/").pop()}`);
+  expect((await before.json()).items[0]).not.toHaveProperty("answer");
+  expect((await page.request.post("/api/v1/practice/checkpoint-1",{headers:{Origin:"http://localhost:3000"},data:{selected:0,requestKey:crypto.randomUUID()}})).status()).toBe(404);
+  await page.getByRole("radio",{name:"Nucleus",exact:true}).click();
+  await expect(page.getByText("1 of 4 saved")).toBeVisible();
+  await page.getByRole("button",{name:"Submit assessment"}).click();
+  await page.getByRole("button",{name:"Submit now"}).click();
+  await expect(page.getByText("Score 1 of 4")).toBeVisible();
+  await page.goto("/study/notebook");
+  await page.getByLabel("New note").fill("Private sample learning note.");
+  await page.getByRole("button",{name:"Save note"}).click();
+  await expect(page.getByText("Private sample learning note.",{exact:true})).toBeVisible();
+  const guest = await browser.newContext();
+  expect((await guest.request.get("http://localhost:3000/api/v1/notebook")).status()).toBe(401);
+  await guest.close();
+  expect((await page.request.get("/api/v1/admin/audit")).status()).toBe(403);
+  await page.goto("/dashboard");
+  await expect(page.getByRole("heading",{name:"My subjects",exact:true})).toBeVisible();
+  await expect(page.getByText("Lessons completed",{exact:true}).locator("..").getByText("1",{exact:true})).toBeVisible();
+});
+
+test("mobile navigation and theme controls work", async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.goto("/dashboard");
+  await page.getByRole("button",{name:"Open navigation"}).click();
+  await page.getByRole("dialog").getByRole("link",{name:"Flashcards",exact:true}).click();
+  await expect(page.getByRole("heading",{name:"Flashcards",exact:true})).toBeVisible();
+  await page.getByRole("button",{name:"Switch to dark theme"}).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme","dark");
+});

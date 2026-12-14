@@ -1,0 +1,36 @@
+{
+  "id": "training-import-example",
+  "exam": "al",
+  "label": "Illustrative import for training",
+  "demo": true,
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "theme": "blue",
+      "locale": "en",
+      "units": [
+        {
+          "id": "training-unit-1",
+          "title": "Modeling motion",
+          "topics": [
+            {
+              "id": "training-topic-1",
+              "title": "Rate of change",
+              "outcomes": [
+                {
+                  "id": "training-outcome-1",
+                  "code": "DEMO-01",
+                  "statement": "Calculate an average change in position per unit of time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "streams": [
+    { "id": "training-physical", "name": "Physical Science demonstration", "subjects": ["physics"] }
+  ]
+}

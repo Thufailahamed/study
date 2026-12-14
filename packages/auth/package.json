@@ -1,0 +1,1 @@
+{"name": "@study/auth", "private": true, "type": "module", "exports": "./index.ts", "dependencies": {"better-auth": "1.7.30", "drizzle-orm": "^0.45", "@study/database": "workspace:*", "@better-auth/expo": "1.7.30"}}

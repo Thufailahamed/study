@@ -1,0 +1,2941 @@
+{
+  "id": "al-nie-2017",
+  "label": "NIE A/L syllabus · 2017 edition",
+  "effectiveYear": 2017,
+  "verifiedOn": "2026-12-11",
+  "subjects": [
+    {
+      "id": "biology",
+      "title": "Biology",
+      "file": "eALSyl%20Biology.pdf",
+      "sha256": "a3ce550b92dbd59506801d7802d81620d7d40abe6f73afded25350ced2bb5665",
+      "groups": [
+        {
+          "title": "Biology",
+          "topics": [
+            {
+              "title": "Introduction to biology",
+              "page": 6,
+              "periods": 5
+            },
+            {
+              "title": "Chemistry and cell biology of living systems",
+              "page": 6,
+              "periods": 80
+            },
+            {
+              "title": "Evolution and organism diversity",
+              "page": 6,
+              "periods": 60
+            },
+            {
+              "title": "Plant structures and functions",
+              "page": 6,
+              "periods": 80
+            },
+            {
+              "title": "Animal structures and functions",
+              "page": 6,
+              "periods": 195
+            },
+            {
+              "title": "Genetics",
+              "page": 6,
+              "periods": 25
+            },
+            {
+              "title": "Molecular biology and recombinant DNA",
+              "page": 6,
+              "periods": 40
+            },
+            {
+              "title": "Ecology and environmental biology",
+              "page": 6,
+              "periods": 40
+            },
+            {
+              "title": "Microbiology",
+              "page": 6,
+              "periods": 50
+            },
+            {
+              "title": "Biology in practice",
+              "page": 6,
+              "periods": 25
+            }
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "group": 1,
+          "topic": 2,
+          "title": "Cell organization",
+          "page": 13,
+          "summary": "The syllabus addresses cell theory and how cells are organized. It asks learners to compare prokaryotic and eukaryotic cells and study cellular structures such as ribosomes.",
+          "keywords": "organelles prokaryote eukaryote ribosome structure nucleus"
+        },
+        {
+          "group": 1,
+          "topic": 2,
+          "title": "Organelles in eukaryotic cells",
+          "page": 14,
+          "summary": "The cell-structure section includes chemical and structural aspects of cellular organelles and how structure relates to function. It also asks learners to distinguish eukaryotic chromosomes from prokaryotic chromosomes.",
+          "keywords": "organelles two cell types chromosomes eukaryotes prokaryotes"
+        },
+        {
+          "group": 1,
+          "topic": 3,
+          "page": 21,
+          "title": "Natural selection and evolution",
+          "summary": "The evolution unit includes natural selection as a mechanism for evolutionary change. A population can change over generations when individuals with certain heritable traits contribute more offspring than others.",
+          "keywords": "evolution natural selection population inheritance heritable offspring mechanism"
+        },
+        {
+          "group": 1,
+          "topic": 6,
+          "page": 64,
+          "title": "Mendelian heredity",
+          "summary": "The genetics unit introduces Mendelian heredity through Mendel’s pea studies. It includes the basic language used to describe inherited traits and compare an organism’s genetic makeup with its observable characteristics.",
+          "keywords": "mendel mendelian heredity inheritance pea gene allele genotype phenotype genetics"
+        }
+      ],
+      "draft": false,
+      "competencies": [
+        [
+          "1.1.1",
+          8,
+          1,
+          1
+        ],
+        [
+          "1.1.2",
+          8,
+          1,
+          1
+        ],
+        [
+          "2.1.1",
+          10,
+          1,
+          2
+        ],
+        [
+          "2.1.2",
+          10,
+          1,
+          2
+        ],
+        [
+          "2.1.3",
+          10,
+          1,
+          2
+        ],
+        [
+          "2.2.1",
+          12,
+          1,
+          2
+        ],
+        [
+          "2.2.2",
+          13,
+          1,
+          2
+        ],
+        [
+          "2.3.1",
+          14,
+          1,
+          2
+        ],
+        [
+          "2.4.1",
+          15,
+          1,
+          2
+        ],
+        [
+          "2.4.2",
+          16,
+          1,
+          2
+        ],
+        [
+          "2.4.3",
+          17,
+          1,
+          2
+        ],
+        [
+          "2.4.4",
+          19,
+          1,
+          2
+        ],
+        [
+          "3.1.1",
+          20,
+          1,
+          3
+        ],
+        [
+          "3.2.1",
+          21,
+          1,
+          3
+        ],
+        [
+          "3.2.2",
+          22,
+          1,
+          3
+        ],
+        [
+          "3.2.3",
+          22,
+          1,
+          3
+        ],
+        [
+          "3.2.4",
+          23,
+          1,
+          3
+        ],
+        [
+          "3.2.5",
+          24,
+          1,
+          3
+        ],
+        [
+          "3.2.6",
+          24,
+          1,
+          3
+        ],
+        [
+          "3.2.7",
+          25,
+          1,
+          3
+        ],
+        [
+          "4.1.1",
+          26,
+          1,
+          4
+        ],
+        [
+          "4.1.2",
+          27,
+          1,
+          4
+        ],
+        [
+          "4.2.1",
+          28,
+          1,
+          4
+        ],
+        [
+          "4.2.2",
+          28,
+          1,
+          4
+        ],
+        [
+          "4.2.3",
+          29,
+          1,
+          4
+        ],
+        [
+          "4.2.4",
+          30,
+          1,
+          4
+        ],
+        [
+          "4.2.5",
+          30,
+          1,
+          4
+        ],
+        [
+          "4.3.1",
+          31,
+          1,
+          4
+        ],
+        [
+          "4.3.2",
+          31,
+          1,
+          4
+        ],
+        [
+          "4.4.1",
+          31,
+          1,
+          4
+        ],
+        [
+          "4.4.2",
+          32,
+          1,
+          4
+        ],
+        [
+          "4.5.1",
+          33,
+          1,
+          4
+        ],
+        [
+          "4.5.2",
+          33,
+          1,
+          4
+        ],
+        [
+          "4.5.3",
+          34,
+          1,
+          4
+        ],
+        [
+          "5.1.1",
+          35,
+          1,
+          5
+        ],
+        [
+          "5.2.1",
+          37,
+          1,
+          5
+        ],
+        [
+          "5.2.2",
+          37,
+          1,
+          5
+        ],
+        [
+          "5.3.1",
+          39,
+          1,
+          5
+        ],
+        [
+          "5.3.2",
+          40,
+          1,
+          5
+        ],
+        [
+          "5.3.3",
+          42,
+          1,
+          5
+        ],
+        [
+          "5.3.4",
+          43,
+          1,
+          5
+        ],
+        [
+          "5.3.5",
+          43,
+          1,
+          5
+        ],
+        [
+          "5.4.1",
+          44,
+          1,
+          5
+        ],
+        [
+          "5.5.1",
+          46,
+          1,
+          5
+        ],
+        [
+          "5.5.2",
+          47,
+          1,
+          5
+        ],
+        [
+          "5.5.3",
+          47,
+          1,
+          5
+        ],
+        [
+          "5.6.1",
+          49,
+          1,
+          5
+        ],
+        [
+          "5.6.2",
+          49,
+          1,
+          5
+        ],
+        [
+          "5.6.3",
+          51,
+          1,
+          5
+        ],
+        [
+          "5.6.4",
+          52,
+          1,
+          5
+        ],
+        [
+          "5.6.5",
+          52,
+          1,
+          5
+        ],
+        [
+          "5.6.6",
+          53,
+          1,
+          5
+        ],
+        [
+          "5.6.7",
+          54,
+          1,
+          5
+        ],
+        [
+          "5.7.1",
+          54,
+          1,
+          5
+        ],
+        [
+          "5.7.2",
+          55,
+          1,
+          5
+        ],
+        [
+          "5.8.1",
+          55,
+          1,
+          5
+        ],
+        [
+          "5.8.2",
+          56,
+          1,
+          5
+        ],
+        [
+          "5.8.3",
+          57,
+          1,
+          5
+        ],
+        [
+          "5.8.4",
+          58,
+          1,
+          5
+        ],
+        [
+          "5.8.5",
+          59,
+          1,
+          5
+        ],
+        [
+          "5.9.1",
+          60,
+          1,
+          5
+        ],
+        [
+          "5.9.2",
+          61,
+          1,
+          5
+        ],
+        [
+          "5.9.3",
+          62,
+          1,
+          5
+        ],
+        [
+          "5.9.4",
+          63,
+          1,
+          5
+        ],
+        [
+          "6.1.1",
+          64,
+          1,
+          6
+        ],
+        [
+          "6.1.2",
+          65,
+          1,
+          6
+        ],
+        [
+          "6.1.3",
+          65,
+          1,
+          6
+        ],
+        [
+          "6.1.4",
+          67,
+          1,
+          6
+        ],
+        [
+          "6.1.5",
+          68,
+          1,
+          6
+        ],
+        [
+          "7.1.1",
+          69,
+          1,
+          7
+        ],
+        [
+          "7.1.2",
+          70,
+          1,
+          7
+        ],
+        [
+          "7.1.3",
+          70,
+          1,
+          7
+        ],
+        [
+          "7.2.1",
+          71,
+          1,
+          7
+        ],
+        [
+          "7.2.2",
+          72,
+          1,
+          7
+        ],
+        [
+          "7.2.3",
+          72,
+          1,
+          7
+        ],
+        [
+          "8.1.1",
+          74,
+          1,
+          8
+        ],
+        [
+          "8.1.2",
+          74,
+          1,
+          8
+        ],
+        [
+          "8.2.1",
+          75,
+          1,
+          8
+        ],
+        [
+          "8.2.2",
+          75,
+          1,
+          8
+        ],
+        [
+          "8.3.1",
+          76,
+          1,
+          8
+        ],
+        [
+          "8.4.1",
+          77,
+          1,
+          8
+        ],
+        [
+          "8.5.1",
+          78,
+          1,
+          8
+        ],
+        [
+          "9.1.1",
+          79,
+          1,
+          9
+        ],
+        [
+          "9.1.2",
+          80,
+          1,
+          9
+        ],
+        [
+          "9.2.1",
+          80,
+          1,
+          9
+        ],
+        [
+          "9.2.2",
+          82,
+          1,
+          9
+        ],
+        [
+          "9.3.1",
+          83,
+          1,
+          9
+        ],
+        [
+          "9.3.2",
+          84,
+          1,
+          9
+        ],
+        [
+          "9.4.1",
+          84,
+          1,
+          9
+        ],
+        [
+          "9.4.2",
+          85,
+          1,
+          9
+        ],
+        [
+          "9.5.1",
+          85,
+          1,
+          9
+        ],
+        [
+          "10.1.1",
+          87,
+          1,
+          10
+        ],
+        [
+          "10.1.2",
+          87,
+          1,
+          10
+        ],
+        [
+          "10.1.3",
+          88,
+          1,
+          10
+        ],
+        [
+          "10.1.4",
+          88,
+          1,
+          10
+        ],
+        [
+          "10.1.5",
+          89,
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry",
+      "file": "eALSyl%20Chemistry.pdf",
+      "sha256": "c4bcbb2e4c9bb9ee124a4631fc2048ae7bdf44b216b15dc7fc1da89cd1ffd430",
+      "groups": [
+        {
+          "title": "Chemistry",
+          "topics": [
+            {
+              "title": "Atomic structure",
+              "page": 7,
+              "periods": 35
+            },
+            {
+              "title": "Chemical bonding and structure",
+              "page": 7,
+              "periods": 35
+            },
+            {
+              "title": "Quantitative chemistry",
+              "page": 7,
+              "periods": 37
+            },
+            {
+              "title": "Gases and their behaviour",
+              "page": 7,
+              "periods": 32
+            },
+            {
+              "title": "Energy changes in chemistry",
+              "page": 7,
+              "periods": 41
+            },
+            {
+              "title": "s-, p- and d-block chemistry",
+              "page": 7,
+              "periods": 64
+            },
+            {
+              "title": "Foundations of organic chemistry",
+              "page": 7,
+              "periods": 17
+            },
+            {
+              "title": "Hydrocarbons and their halogen derivatives",
+              "page": 7,
+              "periods": 46
+            },
+            {
+              "title": "Organic compounds containing oxygen",
+              "page": 7,
+              "periods": 46
+            },
+            {
+              "title": "Organic compounds containing nitrogen",
+              "page": 7,
+              "periods": 14
+            },
+            {
+              "title": "Rates of chemical reactions",
+              "page": 7,
+              "periods": 41
+            },
+            {
+              "title": "Chemical equilibrium",
+              "page": 7,
+              "periods": 94
+            },
+            {
+              "title": "Electrochemistry",
+              "page": 7,
+              "periods": 33
+            },
+            {
+              "title": "Industrial chemistry and pollution",
+              "page": 7,
+              "periods": 65
+            }
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "group": 1,
+          "topic": 1,
+          "title": "Isotopes and atomic notation",
+          "page": 9,
+          "summary": "The atomic structure unit covers atomic number, mass number and isotopes. The atomic number identifies the number of protons. Isotopes share that proton count and have different neutron counts. The neutron count is the mass number minus the atomic number.",
+          "keywords": "isotope isotopes nuclide neutrons protons calculate mass atomic number"
+        },
+        {
+          "group": 1,
+          "topic": 2,
+          "page": 14,
+          "title": "Ionic and covalent bonds",
+          "summary": "The structure unit asks students to distinguish nonpolar covalent, polar covalent and ionic bonds. In a covalent bond electrons are shared. In ionic bonding, oppositely charged ions attract.",
+          "keywords": "bond bonds chemical bonding ionic covalent polar nonpolar electrons sharing ions"
+        },
+        {
+          "group": 1,
+          "topic": 12,
+          "page": 59,
+          "title": "Chemical equilibrium",
+          "summary": "The equilibrium unit applies the equilibrium constant to homogeneous and heterogeneous systems. It includes writing equilibrium expressions and relating changes in conditions to the position of equilibrium.",
+          "keywords": "equilibrium chemical reversible reaction constant homogeneous heterogeneous concentration"
+        }
+      ],
+      "draft": false,
+      "competencies": [
+        [
+          "1.1",
+          9,
+          1,
+          1
+        ],
+        [
+          "1.2",
+          10,
+          1,
+          1
+        ],
+        [
+          "1.3",
+          11,
+          1,
+          1
+        ],
+        [
+          "1.4",
+          12,
+          1,
+          1
+        ],
+        [
+          "1.5",
+          13,
+          1,
+          1
+        ],
+        [
+          "2.1",
+          14,
+          1,
+          2
+        ],
+        [
+          "2.2",
+          15,
+          1,
+          2
+        ],
+        [
+          "2.3",
+          17,
+          1,
+          2
+        ],
+        [
+          "3.1",
+          18,
+          1,
+          3
+        ],
+        [
+          "3.2",
+          19,
+          1,
+          3
+        ],
+        [
+          "3.3",
+          20,
+          1,
+          3
+        ],
+        [
+          "4.1",
+          21,
+          1,
+          4
+        ],
+        [
+          "4.2",
+          21,
+          1,
+          4
+        ],
+        [
+          "4.3",
+          22,
+          1,
+          4
+        ],
+        [
+          "4.4",
+          23,
+          1,
+          4
+        ],
+        [
+          "4.5",
+          23,
+          1,
+          4
+        ],
+        [
+          "5.1",
+          24,
+          1,
+          5
+        ],
+        [
+          "5.2",
+          25,
+          1,
+          5
+        ],
+        [
+          "5.3",
+          26,
+          1,
+          5
+        ],
+        [
+          "5.4",
+          26,
+          1,
+          5
+        ],
+        [
+          "6.1",
+          28,
+          1,
+          6
+        ],
+        [
+          "6.2",
+          29,
+          1,
+          6
+        ],
+        [
+          "6.3",
+          32,
+          1,
+          6
+        ],
+        [
+          "6.4",
+          33,
+          1,
+          6
+        ],
+        [
+          "6.5",
+          34,
+          1,
+          6
+        ],
+        [
+          "6.6",
+          35,
+          1,
+          6
+        ],
+        [
+          "7.1",
+          36,
+          1,
+          7
+        ],
+        [
+          "7.2",
+          36,
+          1,
+          7
+        ],
+        [
+          "7.3",
+          37,
+          1,
+          7
+        ],
+        [
+          "7.4",
+          38,
+          1,
+          7
+        ],
+        [
+          "8.1",
+          39,
+          1,
+          8
+        ],
+        [
+          "8.2",
+          39,
+          1,
+          8
+        ],
+        [
+          "8.3",
+          42,
+          1,
+          8
+        ],
+        [
+          "8.4",
+          42,
+          1,
+          8
+        ],
+        [
+          "8.5",
+          43,
+          1,
+          8
+        ],
+        [
+          "8.6",
+          43,
+          1,
+          8
+        ],
+        [
+          "8.7",
+          44,
+          1,
+          8
+        ],
+        [
+          "9.1",
+          45,
+          1,
+          9
+        ],
+        [
+          "9.2",
+          46,
+          1,
+          9
+        ],
+        [
+          "9.3",
+          47,
+          1,
+          9
+        ],
+        [
+          "9.4",
+          47,
+          1,
+          9
+        ],
+        [
+          "9.5",
+          49,
+          1,
+          9
+        ],
+        [
+          "9.6",
+          50,
+          1,
+          9
+        ],
+        [
+          "10.1",
+          51,
+          1,
+          10
+        ],
+        [
+          "10.2",
+          51,
+          1,
+          10
+        ],
+        [
+          "10.3",
+          52,
+          1,
+          10
+        ],
+        [
+          "11.1",
+          53,
+          1,
+          11
+        ],
+        [
+          "11.2",
+          55,
+          1,
+          11
+        ],
+        [
+          "11.3",
+          56,
+          1,
+          11
+        ],
+        [
+          "11.4",
+          57,
+          1,
+          11
+        ],
+        [
+          "11.5",
+          58,
+          1,
+          11
+        ],
+        [
+          "12.1",
+          59,
+          1,
+          12
+        ],
+        [
+          "12.2",
+          60,
+          1,
+          12
+        ],
+        [
+          "12.3",
+          62,
+          1,
+          12
+        ],
+        [
+          "12.4",
+          63,
+          1,
+          12
+        ],
+        [
+          "12.5",
+          64,
+          1,
+          12
+        ],
+        [
+          "12.6",
+          65,
+          1,
+          12
+        ],
+        [
+          "12.7",
+          66,
+          1,
+          12
+        ],
+        [
+          "13.1",
+          67,
+          1,
+          13
+        ],
+        [
+          "13.2",
+          68,
+          1,
+          13
+        ],
+        [
+          "13.3",
+          69,
+          1,
+          13
+        ],
+        [
+          "13.4",
+          71,
+          1,
+          13
+        ],
+        [
+          "14.1",
+          72,
+          1,
+          14
+        ],
+        [
+          "14.2",
+          72,
+          1,
+          14
+        ],
+        [
+          "14.3",
+          73,
+          1,
+          14
+        ],
+        [
+          "14.4",
+          73,
+          1,
+          14
+        ],
+        [
+          "14.5",
+          74,
+          1,
+          14
+        ],
+        [
+          "14.6",
+          75,
+          1,
+          14
+        ],
+        [
+          "14.7",
+          76,
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "Physics",
+      "file": "eALSyl%20Physics.pdf",
+      "sha256": "a9e1db067f9998a182d9a915434a0b9c557f9413c7c1ecc5fc980710cf19fdb9",
+      "groups": [
+        {
+          "title": "Physics",
+          "topics": [
+            {
+              "title": "Measurement",
+              "page": 7,
+              "periods": 30
+            },
+            {
+              "title": "Mechanics",
+              "page": 7,
+              "periods": 110
+            },
+            {
+              "title": "Waves and oscillations",
+              "page": 7,
+              "periods": 100
+            },
+            {
+              "title": "Thermal physics",
+              "page": 7,
+              "periods": 60
+            },
+            {
+              "title": "Gravitation",
+              "page": 7,
+              "periods": 20
+            },
+            {
+              "title": "Electrostatics",
+              "page": 7,
+              "periods": 60
+            },
+            {
+              "title": "Magnetic fields",
+              "page": 7,
+              "periods": 40
+            },
+            {
+              "title": "Electric current",
+              "page": 7,
+              "periods": 70
+            },
+            {
+              "title": "Electronics",
+              "page": 7,
+              "periods": 40
+            },
+            {
+              "title": "Mechanical behaviour of materials",
+              "page": 7,
+              "periods": 40
+            },
+            {
+              "title": "Matter and radiation",
+              "page": 7,
+              "periods": 30
+            }
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "group": 1,
+          "topic": 1,
+          "title": "Units and dimensions",
+          "page": 10,
+          "summary": "The measurement unit includes SI base and derived units, prefixes and scientific notation. It also uses dimensional analysis to check equations and work out units of derived quantities.",
+          "keywords": "measurement si units dimensions dimensional derived base quantities prefixes"
+        },
+        {
+          "group": 1,
+          "topic": 2,
+          "title": "Graphs of straight-line motion",
+          "page": 13,
+          "summary": "In mechanics, learners use displacement–time and velocity–time graphs to study straight-line motion. The slope of a displacement–time graph gives velocity. The slope of a velocity–time graph gives acceleration, and its signed area gives displacement.",
+          "keywords": "kinematics displacement acceleration velocity distance time graph motion mechanics slope area gradient"
+        },
+        {
+          "group": 1,
+          "topic": 2,
+          "page": 18,
+          "title": "Work and elastic energy",
+          "summary": "The mechanics unit covers work and energy in translational motion. It asks students to express the elastic potential energy of a stretched or compressed spring in terms of its extension or compression.",
+          "keywords": "elastic potential energy spring compression extension work mechanics"
+        },
+        {
+          "group": 1,
+          "topic": 3,
+          "page": 26,
+          "title": "Refraction and wave speed",
+          "summary": "The waves unit relates refractive index to wave speed and wavelength across a boundary. The wave frequency stays the same across the boundary, so a change in speed changes wavelength.",
+          "keywords": "waves refraction refractive index frequency speed wavelength optical boundary"
+        }
+      ],
+      "draft": false,
+      "competencies": [
+        [
+          "1.1",
+          9,
+          1,
+          1
+        ],
+        [
+          "1.2",
+          10,
+          1,
+          1
+        ],
+        [
+          "1.3",
+          10,
+          1,
+          1
+        ],
+        [
+          "1.4",
+          11,
+          1,
+          1
+        ],
+        [
+          "1.5",
+          12,
+          1,
+          1
+        ],
+        [
+          "2.1",
+          13,
+          1,
+          2
+        ],
+        [
+          "2.2",
+          14,
+          1,
+          2
+        ],
+        [
+          "2.3",
+          15,
+          1,
+          2
+        ],
+        [
+          "2.4",
+          17,
+          1,
+          2
+        ],
+        [
+          "2.5",
+          18,
+          1,
+          2
+        ],
+        [
+          "2.6",
+          19,
+          1,
+          2
+        ],
+        [
+          "2.7",
+          21,
+          1,
+          2
+        ],
+        [
+          "2.8",
+          22,
+          1,
+          2
+        ],
+        [
+          "3.1",
+          23,
+          1,
+          3
+        ],
+        [
+          "3.2",
+          25,
+          1,
+          3
+        ],
+        [
+          "3.3",
+          25,
+          1,
+          3
+        ],
+        [
+          "3.4",
+          27,
+          1,
+          3
+        ],
+        [
+          "3.5",
+          28,
+          1,
+          3
+        ],
+        [
+          "3.6",
+          29,
+          1,
+          3
+        ],
+        [
+          "3.7",
+          30,
+          1,
+          3
+        ],
+        [
+          "3.8",
+          30,
+          1,
+          3
+        ],
+        [
+          "3.9",
+          31,
+          1,
+          3
+        ],
+        [
+          "3.10",
+          33,
+          1,
+          3
+        ],
+        [
+          "3.11",
+          34,
+          1,
+          3
+        ],
+        [
+          "4.1",
+          35,
+          1,
+          4
+        ],
+        [
+          "4.2",
+          36,
+          1,
+          4
+        ],
+        [
+          "4.3",
+          37,
+          1,
+          4
+        ],
+        [
+          "4.4",
+          38,
+          1,
+          4
+        ],
+        [
+          "4.5",
+          38,
+          1,
+          4
+        ],
+        [
+          "4.6",
+          39,
+          1,
+          4
+        ],
+        [
+          "4.7",
+          40,
+          1,
+          4
+        ],
+        [
+          "4.8",
+          41,
+          1,
+          4
+        ],
+        [
+          "4.9",
+          42,
+          1,
+          4
+        ],
+        [
+          "5.1",
+          43,
+          1,
+          5
+        ],
+        [
+          "5.2",
+          44,
+          1,
+          5
+        ],
+        [
+          "6.1",
+          46,
+          1,
+          6
+        ],
+        [
+          "6.2",
+          47,
+          1,
+          6
+        ],
+        [
+          "6.3",
+          47,
+          1,
+          6
+        ],
+        [
+          "6.4",
+          48,
+          1,
+          6
+        ],
+        [
+          "7.1",
+          49,
+          1,
+          7
+        ],
+        [
+          "7.2",
+          49,
+          1,
+          7
+        ],
+        [
+          "7.3",
+          50,
+          1,
+          7
+        ],
+        [
+          "8.1",
+          51,
+          1,
+          8
+        ],
+        [
+          "8.2",
+          52,
+          1,
+          8
+        ],
+        [
+          "8.3",
+          53,
+          1,
+          8
+        ],
+        [
+          "8.4",
+          54,
+          1,
+          8
+        ],
+        [
+          "8.5",
+          54,
+          1,
+          8
+        ],
+        [
+          "8.6",
+          55,
+          1,
+          8
+        ],
+        [
+          "9.1",
+          58,
+          1,
+          9
+        ],
+        [
+          "9.2",
+          59,
+          1,
+          9
+        ],
+        [
+          "9.3",
+          60,
+          1,
+          9
+        ],
+        [
+          "9.4",
+          61,
+          1,
+          9
+        ],
+        [
+          "10.1",
+          62,
+          1,
+          10
+        ],
+        [
+          "10.2",
+          63,
+          1,
+          10
+        ],
+        [
+          "10.3",
+          64,
+          1,
+          10
+        ],
+        [
+          "11.1",
+          65,
+          1,
+          11
+        ],
+        [
+          "11.2",
+          66,
+          1,
+          11
+        ],
+        [
+          "11.3",
+          67,
+          1,
+          11
+        ],
+        [
+          "11.4",
+          67,
+          1,
+          11
+        ],
+        [
+          "11.5",
+          68,
+          1,
+          11
+        ],
+        [
+          "11.6",
+          69,
+          1,
+          11
+        ],
+        [
+          "11.7",
+          70,
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "combined-mathematics",
+      "title": "Combined Mathematics",
+      "file": "eALSyl%20ComMaths.pdf",
+      "sha256": "adeb309c8b5d4fbb08a8be06e2414520bb9fb9b101fc638f21dca55b63b7385b",
+      "groups": [
+        {
+          "title": "Grade 12 · Term 1",
+          "topics": [
+            {
+              "title": "Real numbers",
+              "page": 15,
+              "periods": 2,
+              "component": "I",
+              "codes": "1.1, 1.2"
+            },
+            {
+              "title": "Functions",
+              "page": 15,
+              "periods": 4,
+              "component": "I",
+              "codes": "2.1, 2.2"
+            },
+            {
+              "title": "Measuring angles",
+              "page": 15,
+              "periods": 2,
+              "component": "I",
+              "codes": "8.1, 8.2"
+            },
+            {
+              "title": "Cartesian coordinates and line equations",
+              "page": 15,
+              "periods": 3,
+              "component": "I",
+              "codes": "17.1, 17.2"
+            },
+            {
+              "title": "Circular functions",
+              "page": 15,
+              "periods": 12,
+              "component": "I",
+              "codes": "9.1, 9.2, 9.3, 9.4"
+            },
+            {
+              "title": "Sine and cosine rules",
+              "page": 15,
+              "periods": 1,
+              "component": "I",
+              "codes": "11.1"
+            },
+            {
+              "title": "Polynomials",
+              "page": 15,
+              "periods": 7,
+              "component": "I",
+              "codes": "4.1, 4.2, 4.3"
+            },
+            {
+              "title": "Trigonometric identities",
+              "page": 15,
+              "periods": 14,
+              "component": "I",
+              "codes": "10.1, 10.2, 10.3, 10.4"
+            },
+            {
+              "title": "Rational functions",
+              "page": 15,
+              "periods": 6,
+              "component": "I",
+              "codes": "5.1"
+            },
+            {
+              "title": "Laws of powers and logarithms",
+              "page": 15,
+              "periods": 1,
+              "component": "I",
+              "codes": "6.1"
+            },
+            {
+              "title": "Properties and solutions of inequalities",
+              "page": 15,
+              "periods": 14,
+              "component": "I",
+              "codes": "7.1, 7.2, 7.3"
+            },
+            {
+              "title": "Trigonometric equations",
+              "page": 15,
+              "periods": 4,
+              "component": "I",
+              "codes": "9.5"
+            },
+            {
+              "title": "Vectors",
+              "page": 15,
+              "periods": 14,
+              "component": "II",
+              "codes": "1.1, 1.2, 1.3, 1.4"
+            },
+            {
+              "title": "Coplanar forces at a point",
+              "page": 15,
+              "periods": 11,
+              "component": "II",
+              "codes": "2.1, 2.2, 2.3"
+            }
+          ]
+        },
+        {
+          "title": "Grade 12 · Term 2",
+          "topics": [
+            {
+              "title": "Quadratic functions and equations",
+              "page": 15,
+              "periods": 25,
+              "component": "I",
+              "codes": "3.1, 3.2"
+            },
+            {
+              "title": "Inverse trig functions",
+              "page": 15,
+              "periods": 8,
+              "component": "I",
+              "codes": "12.1, 12.2, 12.3"
+            },
+            {
+              "title": "Further sine and cosine rules",
+              "page": 15,
+              "periods": 6,
+              "component": "I",
+              "codes": "11.2"
+            },
+            {
+              "title": "Limits",
+              "page": 16,
+              "periods": 18,
+              "component": "I",
+              "codes": "13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8"
+            },
+            {
+              "title": "Coplanar forces on rigid bodies",
+              "page": 16,
+              "periods": 23,
+              "component": "II",
+              "codes": "2.4, 2.5, 2.6, 2.7"
+            },
+            {
+              "title": "Straight-line motion",
+              "page": 16,
+              "periods": 23,
+              "component": "II",
+              "codes": "3.1, 3.2, 3.3"
+            }
+          ]
+        },
+        {
+          "title": "Grade 12 · Term 3",
+          "topics": [
+            {
+              "title": "Differentiation",
+              "page": 16,
+              "periods": 30,
+              "component": "I",
+              "codes": "14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8"
+            },
+            {
+              "title": "Uses of derivatives",
+              "page": 16,
+              "periods": 15,
+              "component": "I",
+              "codes": "15.1, 15.2, 15.3, 15.4"
+            },
+            {
+              "title": "Projectile motion",
+              "page": 16,
+              "periods": 10,
+              "component": "II",
+              "codes": "3.7"
+            },
+            {
+              "title": "Equilibrium under three coplanar forces",
+              "page": 16,
+              "periods": 8,
+              "component": "II",
+              "codes": "2.8"
+            },
+            {
+              "title": "Friction",
+              "page": 16,
+              "periods": 10,
+              "component": "II",
+              "codes": "2.9"
+            },
+            {
+              "title": "Relative motion",
+              "page": 16,
+              "periods": 22,
+              "component": "II",
+              "codes": "3.4, 3.5, 3.6"
+            },
+            {
+              "title": "Newton’s laws",
+              "page": 16,
+              "periods": 17,
+              "component": "II",
+              "codes": "3.8"
+            }
+          ]
+        },
+        {
+          "title": "Grade 13 · Term 1",
+          "topics": [
+            {
+              "title": "Straight-line geometry",
+              "page": 17,
+              "periods": 16,
+              "component": "I",
+              "codes": "18.1, 18.2, 18.3, 18.4, 18.5"
+            },
+            {
+              "title": "Integration",
+              "page": 17,
+              "periods": 28,
+              "component": "I",
+              "codes": "16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9"
+            },
+            {
+              "title": "Jointed rods",
+              "page": 17,
+              "periods": 10,
+              "component": "II",
+              "codes": "2.10"
+            },
+            {
+              "title": "Frameworks",
+              "page": 17,
+              "periods": 10,
+              "component": "II",
+              "codes": "2.11"
+            },
+            {
+              "title": "Impulse and collisions",
+              "page": 17,
+              "periods": 16,
+              "component": "II",
+              "codes": "3.11, 3.12, 3.13"
+            },
+            {
+              "title": "Work, energy and power",
+              "page": 17,
+              "periods": 10,
+              "component": "II",
+              "codes": "3.9, 3.10"
+            },
+            {
+              "title": "Circular motion",
+              "page": 17,
+              "periods": 20,
+              "component": "II",
+              "codes": "3.14, 3.15, 3.16"
+            }
+          ]
+        },
+        {
+          "title": "Grade 13 · Term 2",
+          "topics": [
+            {
+              "title": "Circle geometry",
+              "page": 17,
+              "periods": 15,
+              "component": "I",
+              "codes": "26.1, 27.1, 27.2, 27.3, 27.4, 27.5"
+            },
+            {
+              "title": "Permutations and combinations",
+              "page": 17,
+              "periods": 15,
+              "component": "I",
+              "codes": "24.1, 24.2, 24.3, 24.5"
+            },
+            {
+              "title": "Mathematical induction",
+              "page": 17,
+              "periods": 5,
+              "component": "I",
+              "codes": "19.1"
+            },
+            {
+              "title": "Series",
+              "page": 17,
+              "periods": 18,
+              "component": "I",
+              "codes": "20.1, 20.2, 21.1, 21.2"
+            },
+            {
+              "title": "Probability",
+              "page": 18,
+              "periods": 10,
+              "component": "II",
+              "codes": "4.1, 4.2"
+            },
+            {
+              "title": "Simple harmonic motion",
+              "page": 18,
+              "periods": 18,
+              "component": "II",
+              "codes": "3.17, 3.18, 3.19"
+            },
+            {
+              "title": "Centre of mass",
+              "page": 18,
+              "periods": 20,
+              "component": "II",
+              "codes": "2.12, 2.13, 2.14, 2.15, 2.16, 2.17"
+            }
+          ]
+        },
+        {
+          "title": "Grade 13 · Term 3",
+          "topics": [
+            {
+              "title": "Binomial expansion",
+              "page": 18,
+              "periods": 12,
+              "component": "I",
+              "codes": "22.1, 22.2, 22.3"
+            },
+            {
+              "title": "Complex numbers",
+              "page": 18,
+              "periods": 18,
+              "component": "I",
+              "codes": "23.1, 23.2, 23.3, 23.4, 23.5, 23.6"
+            },
+            {
+              "title": "Matrices",
+              "page": 18,
+              "periods": 14,
+              "component": "I",
+              "codes": "25.1, 25.2, 25.3, 25.4"
+            },
+            {
+              "title": "Further probability",
+              "page": 18,
+              "periods": 18,
+              "component": "II",
+              "codes": "4.3, 4.4, 4.5"
+            },
+            {
+              "title": "Statistics",
+              "page": 18,
+              "periods": 18,
+              "component": "II",
+              "codes": "5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9"
+            }
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "group": 3,
+          "topic": 1,
+          "title": "Slope of a tangent",
+          "page": 31,
+          "summary": "The differentiation section introduces a derivative as the local slope of a curve’s tangent. A secant joins two distinct points on the curve, while a tangent describes the limiting slope at a point.",
+          "keywords": "differentiate differentiation derivative tangent secant gradient slope calculus"
+        },
+        {
+          "group": 4,
+          "topic": 2,
+          "page": 35,
+          "title": "Antiderivatives and definite integration",
+          "summary": "Combined Mathematics I introduces indefinite integration as the reverse of differentiation. It also introduces definite integrals and the connection between finding antiderivatives and evaluating a definite integral.",
+          "keywords": "integrate integration definite indefinite antiderivative differentiation calculus"
+        },
+        {
+          "group": 4,
+          "topic": 1,
+          "page": 38,
+          "title": "Straight-line equations",
+          "summary": "The straight-line geometry section studies the parametric equation of a line and its geometry in a Cartesian plane. A parametric description uses a point on the line, a direction, and a variable that ranges along it.",
+          "keywords": "parametric straight line equation cartesian direction vector coordinates geometry"
+        }
+      ],
+      "draft": false,
+      "competencies": [
+        [
+          "1.1",
+          20,
+          1,
+          1
+        ],
+        [
+          "1.2",
+          20,
+          1,
+          1
+        ],
+        [
+          "2.1",
+          20,
+          1,
+          2
+        ],
+        [
+          "2.2",
+          21,
+          1,
+          2
+        ],
+        [
+          "3.1",
+          21,
+          2,
+          1
+        ],
+        [
+          "3.2",
+          21,
+          2,
+          1
+        ],
+        [
+          "4.1",
+          22,
+          1,
+          7
+        ],
+        [
+          "4.2",
+          22,
+          1,
+          7
+        ],
+        [
+          "4.3",
+          22,
+          1,
+          7
+        ],
+        [
+          "5.1",
+          23,
+          1,
+          9
+        ],
+        [
+          "6.1",
+          23,
+          1,
+          10
+        ],
+        [
+          "7.1",
+          24,
+          1,
+          11
+        ],
+        [
+          "7.2",
+          24,
+          1,
+          11
+        ],
+        [
+          "7.3",
+          24,
+          1,
+          11
+        ],
+        [
+          "8.1",
+          25,
+          1,
+          3
+        ],
+        [
+          "8.2",
+          25,
+          1,
+          3
+        ],
+        [
+          "9.1",
+          25,
+          1,
+          5
+        ],
+        [
+          "9.2",
+          25,
+          1,
+          5
+        ],
+        [
+          "9.3",
+          26,
+          1,
+          5
+        ],
+        [
+          "9.4",
+          26,
+          1,
+          5
+        ],
+        [
+          "9.5",
+          26,
+          1,
+          12
+        ],
+        [
+          "10.1",
+          27,
+          1,
+          8
+        ],
+        [
+          "10.2",
+          27,
+          1,
+          8
+        ],
+        [
+          "10.3",
+          27,
+          1,
+          8
+        ],
+        [
+          "10.4",
+          27,
+          1,
+          8
+        ],
+        [
+          "11.1",
+          28,
+          1,
+          6
+        ],
+        [
+          "11.2",
+          28,
+          2,
+          3
+        ],
+        [
+          "12.1",
+          28,
+          2,
+          2
+        ],
+        [
+          "12.2",
+          28,
+          2,
+          2
+        ],
+        [
+          "12.3",
+          28,
+          2,
+          2
+        ],
+        [
+          "13.1",
+          29,
+          2,
+          4
+        ],
+        [
+          "13.2",
+          29,
+          2,
+          4
+        ],
+        [
+          "13.3",
+          29,
+          2,
+          4
+        ],
+        [
+          "13.4",
+          29,
+          2,
+          4
+        ],
+        [
+          "13.5",
+          30,
+          2,
+          4
+        ],
+        [
+          "13.6",
+          30,
+          2,
+          4
+        ],
+        [
+          "13.7",
+          30,
+          2,
+          4
+        ],
+        [
+          "13.8",
+          30,
+          2,
+          4
+        ],
+        [
+          "14.1",
+          31,
+          3,
+          1
+        ],
+        [
+          "14.2",
+          31,
+          3,
+          1
+        ],
+        [
+          "14.3",
+          31,
+          3,
+          1
+        ],
+        [
+          "14.4",
+          31,
+          3,
+          1
+        ],
+        [
+          "14.5",
+          32,
+          3,
+          1
+        ],
+        [
+          "14.6",
+          32,
+          3,
+          1
+        ],
+        [
+          "14.7",
+          33,
+          3,
+          1
+        ],
+        [
+          "14.8",
+          33,
+          3,
+          1
+        ],
+        [
+          "15.1",
+          34,
+          3,
+          2
+        ],
+        [
+          "15.2",
+          34,
+          3,
+          2
+        ],
+        [
+          "15.3",
+          34,
+          3,
+          2
+        ],
+        [
+          "15.4",
+          34,
+          3,
+          2
+        ],
+        [
+          "16.1",
+          35,
+          4,
+          2
+        ],
+        [
+          "16.2",
+          35,
+          4,
+          2
+        ],
+        [
+          "16.3",
+          35,
+          4,
+          2
+        ],
+        [
+          "16.4",
+          35,
+          4,
+          2
+        ],
+        [
+          "16.5",
+          35,
+          4,
+          2
+        ],
+        [
+          "16.6",
+          36,
+          4,
+          2
+        ],
+        [
+          "16.7",
+          36,
+          4,
+          2
+        ],
+        [
+          "16.8",
+          36,
+          4,
+          2
+        ],
+        [
+          "16.9",
+          36,
+          4,
+          2
+        ],
+        [
+          "17.1",
+          37,
+          1,
+          4
+        ],
+        [
+          "17.2",
+          37,
+          1,
+          4
+        ],
+        [
+          "18.1",
+          38,
+          4,
+          1
+        ],
+        [
+          "18.2",
+          38,
+          4,
+          1
+        ],
+        [
+          "18.3",
+          38,
+          4,
+          1
+        ],
+        [
+          "18.4",
+          38,
+          4,
+          1
+        ],
+        [
+          "18.5",
+          38,
+          4,
+          1
+        ],
+        [
+          "19.1",
+          39,
+          5,
+          3
+        ],
+        [
+          "20.1",
+          39,
+          5,
+          4
+        ],
+        [
+          "20.2",
+          40,
+          5,
+          4
+        ],
+        [
+          "21.1",
+          40,
+          5,
+          4
+        ],
+        [
+          "21.2",
+          40,
+          5,
+          4
+        ],
+        [
+          "22.1",
+          41,
+          6,
+          1
+        ],
+        [
+          "22.2",
+          41,
+          6,
+          1
+        ],
+        [
+          "23.1",
+          41,
+          6,
+          2
+        ],
+        [
+          "23.2",
+          42,
+          6,
+          2
+        ],
+        [
+          "23.3",
+          42,
+          6,
+          2
+        ],
+        [
+          "23.4",
+          42,
+          6,
+          2
+        ],
+        [
+          "23.5",
+          43,
+          6,
+          2
+        ],
+        [
+          "23.6",
+          44,
+          6,
+          2
+        ],
+        [
+          "23.7",
+          44,
+          6,
+          2
+        ],
+        [
+          "24.1",
+          45,
+          5,
+          2
+        ],
+        [
+          "24.2",
+          45,
+          5,
+          2
+        ],
+        [
+          "24.3",
+          45,
+          5,
+          2
+        ],
+        [
+          "24.4",
+          46,
+          5,
+          2
+        ],
+        [
+          "25.1",
+          46,
+          6,
+          3
+        ],
+        [
+          "25.2",
+          47,
+          6,
+          3
+        ],
+        [
+          "25.3",
+          47,
+          6,
+          3
+        ],
+        [
+          "25.4",
+          47,
+          6,
+          3
+        ],
+        [
+          "26.1",
+          48,
+          5,
+          1
+        ],
+        [
+          "27.1",
+          48,
+          5,
+          1
+        ],
+        [
+          "27.2",
+          48,
+          5,
+          1
+        ],
+        [
+          "27.3",
+          49,
+          5,
+          1
+        ],
+        [
+          "27.4",
+          49,
+          5,
+          1
+        ],
+        [
+          "27.5",
+          49,
+          5,
+          1
+        ],
+        [
+          "1.1",
+          50,
+          1,
+          13
+        ],
+        [
+          "1.2",
+          51,
+          1,
+          13
+        ],
+        [
+          "1.3",
+          51,
+          1,
+          13
+        ],
+        [
+          "1.4",
+          52,
+          1,
+          13
+        ],
+        [
+          "2.1",
+          52,
+          1,
+          14
+        ],
+        [
+          "2.2",
+          53,
+          1,
+          14
+        ],
+        [
+          "2.3",
+          53,
+          1,
+          14
+        ],
+        [
+          "2.4",
+          54,
+          2,
+          5
+        ],
+        [
+          "2.5",
+          55,
+          2,
+          5
+        ],
+        [
+          "2.6",
+          56,
+          2,
+          5
+        ],
+        [
+          "2.7",
+          57,
+          2,
+          5
+        ],
+        [
+          "2.8",
+          58,
+          3,
+          4
+        ],
+        [
+          "2.9",
+          58,
+          3,
+          5
+        ],
+        [
+          "2.10",
+          58,
+          4,
+          3
+        ],
+        [
+          "2.11",
+          59,
+          4,
+          4
+        ],
+        [
+          "2.12",
+          59,
+          5,
+          7
+        ],
+        [
+          "2.13",
+          60,
+          5,
+          7
+        ],
+        [
+          "2.14",
+          60,
+          5,
+          7
+        ],
+        [
+          "2.15",
+          60,
+          5,
+          7
+        ],
+        [
+          "2.16",
+          60,
+          5,
+          7
+        ],
+        [
+          "2.17",
+          60,
+          5,
+          7
+        ],
+        [
+          "3.1",
+          61,
+          2,
+          6
+        ],
+        [
+          "3.2",
+          63,
+          2,
+          6
+        ],
+        [
+          "3.3",
+          63,
+          2,
+          6
+        ],
+        [
+          "3.4",
+          64,
+          3,
+          6
+        ],
+        [
+          "3.5",
+          64,
+          3,
+          6
+        ],
+        [
+          "3.6",
+          65,
+          3,
+          6
+        ],
+        [
+          "3.7",
+          65,
+          3,
+          3
+        ],
+        [
+          "3.8",
+          67,
+          3,
+          7
+        ],
+        [
+          "3.9",
+          68,
+          4,
+          6
+        ],
+        [
+          "3.10",
+          69,
+          4,
+          6
+        ],
+        [
+          "3.11",
+          69,
+          4,
+          5
+        ],
+        [
+          "3.12",
+          70,
+          4,
+          5
+        ],
+        [
+          "3.13",
+          70,
+          4,
+          5
+        ],
+        [
+          "3.14",
+          70,
+          4,
+          7
+        ],
+        [
+          "3.15",
+          71,
+          4,
+          7
+        ],
+        [
+          "3.16",
+          71,
+          4,
+          7
+        ],
+        [
+          "3.17",
+          72,
+          5,
+          6
+        ],
+        [
+          "3.18",
+          72,
+          5,
+          6
+        ],
+        [
+          "3.19",
+          72,
+          5,
+          6
+        ],
+        [
+          "4.1",
+          73,
+          5,
+          5
+        ],
+        [
+          "4.2",
+          73,
+          5,
+          5
+        ],
+        [
+          "4.3",
+          74,
+          6,
+          4
+        ],
+        [
+          "4.4",
+          75,
+          6,
+          4
+        ],
+        [
+          "4.5",
+          75,
+          6,
+          4
+        ],
+        [
+          "5.1",
+          76,
+          6,
+          5
+        ],
+        [
+          "5.2",
+          76,
+          6,
+          5
+        ],
+        [
+          "5.3",
+          76,
+          6,
+          5
+        ],
+        [
+          "5.4",
+          77,
+          6,
+          5
+        ],
+        [
+          "5.5",
+          77,
+          6,
+          5
+        ]
+      ]
+    }
+  ],
+  "locale": "en"
+}

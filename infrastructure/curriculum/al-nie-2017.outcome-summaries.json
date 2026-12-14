@@ -1,0 +1,368 @@
+{
+  "en": {
+    "biology": [
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 13,
+        "summary": "Distinguish cells with a nucleus from cells without one, and compare the structures found in plant and animal cells.",
+        "keywords": "cell organization organelles nucleus prokaryotic eukaryotic membrane"
+      },
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 13,
+        "summary": "Explain how the plasma membrane and selected organelles contribute to how a cell works.",
+        "keywords": "cell organization organelles nucleus prokaryotic eukaryotic membrane"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 14,
+        "summary": "Identify the stages of the cell cycle and explain the major events in mitosis and meiosis.",
+        "keywords": "cell cycle mitosis meiosis chromosome division"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 14,
+        "summary": "Describe the basic organization of a eukaryotic chromosome.",
+        "keywords": "cell cycle mitosis meiosis chromosome division"
+      }
+    ],
+    "chemistry": [
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 9,
+        "summary": "Distinguish atomic number from mass number and use proton and neutron counts to explain what makes atoms isotopes of the same element.",
+        "keywords": "atomic number mass isotope isotopes protons neutrons rutherford scattering"
+      },
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 9,
+        "summary": "Use evidence from scattering experiments to explain why Rutherford proposed a concentrated atomic nucleus.",
+        "keywords": "atomic number mass isotope isotopes protons neutrons rutherford scattering"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 14,
+        "summary": "Show covalent bonding with shared valence electrons and draw Lewis structures for molecules and groups of ions.",
+        "keywords": "chemical bonding bonds lewis valence covalent ionic electronegativity polar"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 14,
+        "summary": "Compare nonpolar covalent, polar covalent and ionic bonding using differences in electronegativity.",
+        "keywords": "chemical bonding bonds lewis valence covalent ionic electronegativity polar"
+      }
+    ],
+    "physics": [
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "Identify the dimensions of fundamental mechanical quantities and use them to find the dimensions or units of derived quantities.",
+        "keywords": "measurement dimensions dimensional analysis units derived equation consistency"
+      },
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "Check whether the terms of a physical equation are dimensionally consistent.",
+        "keywords": "measurement dimensions dimensional analysis units derived equation consistency"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 13,
+        "summary": "Use displacement–time and velocity–time graphs to determine displacement, velocity and acceleration.",
+        "keywords": "mechanics motion kinematics displacement velocity acceleration graphs"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 13,
+        "summary": "Use constant-acceleration equations to predict motion along a straight path.",
+        "keywords": "mechanics motion kinematics displacement velocity acceleration graphs"
+      }
+    ],
+    "combined-mathematics": [
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 31,
+        "summary": "Explain how the tangent slope describes the instantaneous rate of change at a point on a curve.",
+        "keywords": "differentiation derivative tangent slope limit calculus change"
+      },
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 31,
+        "summary": "Define the derivative using the limit of the average rate of change.",
+        "keywords": "differentiation derivative tangent slope limit calculus change"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 50,
+        "summary": "Distinguish scalar and vector quantities, and represent a vector with a directed segment or algebraic notation.",
+        "keywords": "vectors scalar directed geometry triangle parallelogram"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 50,
+        "summary": "Add vectors geometrically using the triangle or parallelogram rule.",
+        "keywords": "vectors scalar directed geometry triangle parallelogram"
+      }
+    ]
+  },
+  "si": {
+    "biology": [
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 16,
+        "summary": "න්‍යෂ්ටියක් ඇති සහ නැති සෛල වෙන් කර හඳුනාගෙන, ශාක හා සත්ත්ව සෛලවල ව්‍යුහ සසඳන්න.",
+        "keywords": "සෛල සංවිධානය න්‍යෂ්ටිය ඉන්ද්‍රියිකා පටලය"
+      },
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 16,
+        "summary": "ප්ලාස්මා පටලය සහ තෝරාගත් ඉන්ද්‍රියිකා සෛලයේ ක්‍රියාකාරිත්වයට දායක වන ආකාරය පැහැදිලි කරන්න.",
+        "keywords": "සෛල සංවිධානය න්‍යෂ්ටිය ඉන්ද්‍රියිකා පටලය"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 17,
+        "summary": "සෛල චක්‍රයේ අදියර හඳුනාගෙන අනූනනය හා ඌනනය අතරතුර සිදුවන ප්‍රධාන සිදුවීම් පැහැදිලි කරන්න.",
+        "keywords": "සෛල චක්‍රය අනූනනය ඌනනය වර්ණදේහ බෙදීම"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 17,
+        "summary": "සුන්‍යෂ්ටික වර්ණදේහයක මූලික ව්‍යුහය විස්තර කරන්න.",
+        "keywords": "සෛල චක්‍රය අනූනනය ඌනනය වර්ණදේහ බෙදීම"
+      }
+    ],
+    "chemistry": [
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 8,
+        "summary": "පරමාණුක අංකය හා ස්කන්ධ අංකය වෙන් කර හඳුනාගෙන, ප්‍රෝටෝන හා නියුට්‍රෝන ගණන අනුව එකම මූලද්‍රව්‍යයේ සමස්ථානික පැහැදිලි කරන්න.",
+        "keywords": "පරමාණුක අංකය ස්කන්ධ සමස්ථානික ප්‍රෝටෝන නියුට්‍රෝන රදර්ෆර්ඩ්"
+      },
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 8,
+        "summary": "විසිරීම් පරීක්ෂණ සාක්ෂි භාවිත කර රදර්ෆර්ඩ් ඝන පරමාණුක න්‍යෂ්ටියක් යෝජනා කළේ ඇයි දැයි පැහැදිලි කරන්න.",
+        "keywords": "පරමාණුක අංකය ස්කන්ධ සමස්ථානික ප්‍රෝටෝන නියුට්‍රෝන රදර්ෆර්ඩ්"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 12,
+        "summary": "සංයුජතා ඉලෙක්ට්‍රෝන හවුලේ භාවිතයෙන් සහසංයුජ බන්ධන සෑදෙන ආකාරය පෙන්වා අණු හා අයන සඳහා ලුවිස් ව්‍යුහ අඳින්න.",
+        "keywords": "බන්ධන ලුවිස් ඉලෙක්ට්‍රෝන සහසංයුජ අයනික විද්‍යුත් ඍණතාව"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 12,
+        "summary": "විද්‍යුත් ඍණතාවේ වෙනස යොදා නිර්ධ්‍රැවීය සහසංයුජ, ධ්‍රැවීය සහසංයුජ හා අයනික බන්ධන සසඳන්න.",
+        "keywords": "බන්ධන ලුවිස් ඉලෙක්ට්‍රෝන සහසංයුජ අයනික විද්‍යුත් ඍණතාව"
+      }
+    ],
+    "physics": [
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "යාන්ත්‍ර විද්‍යාවේ මූලික රාශිවල මාන හඳුනාගෙන ව්‍යුත්පන්න රාශිවල මාන හෝ ඒකක සොයන්න.",
+        "keywords": "මිනුම් මාන මානික විශ්ලේෂණය ඒකක සමීකරණය"
+      },
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "භෞතික සමීකරණයක පදවල මාන එකිනෙකට ගැළපේදැයි පරීක්ෂා කරන්න.",
+        "keywords": "මිනුම් මාන මානික විශ්ලේෂණය ඒකක සමීකරණය"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 13,
+        "summary": "විස්ථාපන–කාල හා ප්‍රවේග–කාල ප්‍රස්තාර මඟින් විස්ථාපනය, ප්‍රවේගය හා ත්වරණය සොයන්න.",
+        "keywords": "යාන්ත්‍ර චලිතය ප්‍රස්තාර විස්ථාපනය ප්‍රවේගය ත්වරණය"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 13,
+        "summary": "නියත ත්වරණ සමීකරණ යොදා සරල මාර්ගයක චලිතය පුරෝකථනය කරන්න.",
+        "keywords": "යාන්ත්‍ර චලිතය ප්‍රස්තාර විස්ථාපනය ප්‍රවේගය ත්වරණය"
+      }
+    ],
+    "combined-mathematics": [
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 30,
+        "summary": "වක්‍රයක ලක්ෂ්‍යයක ස්පර්ශකයේ අනුක්‍රමණය එම ලක්ෂ්‍යයේ ක්ෂණික විපර්යාස ශීඝ්‍රතාව දක්වන ආකාරය පැහැදිලි කරන්න.",
+        "keywords": "අවකලනය ව්‍යුත්පන්නය ස්පර්ශකය අනුක්‍රමණය සීමාව"
+      },
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 30,
+        "summary": "සාමාන්‍ය විපර්යාස ශීඝ්‍රතාවේ සීමාව යොදා ව්‍යුත්පන්නය අර්ථ දක්වන්න.",
+        "keywords": "අවකලනය ව්‍යුත්පන්නය ස්පර්ශකය අනුක්‍රමණය සීමාව"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 50,
+        "summary": "අදිශ හා දෛශික රාශි වෙන් කර, දිශාගත රේඛා ඛණ්ඩයකින් හෝ වීජීය අංකනයෙන් දෛශිකයක් නිරූපණය කරන්න.",
+        "keywords": "දෛශික අදිශ ත්‍රිකෝණ සමාන්තරාස්‍ර එකතුව"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 50,
+        "summary": "ත්‍රිකෝණ හෝ සමාන්තරාස්‍ර නීතිය භාවිතයෙන් ජ්‍යාමිතිකව දෛශික එකතු කරන්න.",
+        "keywords": "දෛශික අදිශ ත්‍රිකෝණ සමාන්තරාස්‍ර එකතුව"
+      }
+    ]
+  },
+  "ta": {
+    "biology": [
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 20,
+        "summary": "கருவுள்ள கலங்களையும் கருவற்ற கலங்களையும் வேறுபடுத்தி, தாவர மற்றும் விலங்குக் கலங்களின் அமைப்புகளை ஒப்பிடுங்கள்.",
+        "keywords": "கலம் கலங்கள் ஒழுங்கமைப்பு கரு உறுப்புகள் மென்சவ்வு"
+      },
+      {
+        "code": "2.2.2",
+        "component": "",
+        "page": 20,
+        "summary": "பிளாசுமா மென்சவ்வும் தேர்ந்தெடுக்கப்பட்ட கல உறுப்புகளும் கலத்தின் செயல்பாட்டுக்கு எவ்வாறு உதவுகின்றன என்பதை விளக்குங்கள்.",
+        "keywords": "கலம் கலங்கள் ஒழுங்கமைப்பு கரு உறுப்புகள் மென்சவ்வு"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 22,
+        "summary": "கலச் சுழற்சியின் நிலைகளை அடையாளம் கண்டு, இழையுருப்பிரிவு மற்றும் ஒடுக்கற்பிரிவின் முக்கிய நிகழ்வுகளை விளக்குங்கள்.",
+        "keywords": "கலச் கலம் சுழற்சி இழையுருப்பிரிவு ஒடுக்கற்பிரிவு நிறமூர்த்தம்"
+      },
+      {
+        "code": "2.3.1",
+        "component": "",
+        "page": 22,
+        "summary": "உண்மைக் கருவுள்ள கலத்தின் நிறமூர்த்த அடிப்படை அமைப்பை விவரியுங்கள்.",
+        "keywords": "கலச் கலம் சுழற்சி இழையுருப்பிரிவு ஒடுக்கற்பிரிவு நிறமூர்த்தம்"
+      }
+    ],
+    "chemistry": [
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 14,
+        "summary": "அணு எண்ணையும் திணிவு எண்ணையும் வேறுபடுத்தி, புரோத்தன் மற்றும் நியூத்திரன் எண்ணிக்கையால் ஒரு மூலகத்தின் சமதானிகளை விளக்குங்கள்.",
+        "keywords": "அணு எண் திணிவு சமதானி சமதானிகள் புரோத்தன் நியூத்திரன் இரதர்போர்ட்"
+      },
+      {
+        "code": "1.1",
+        "component": "",
+        "page": 14,
+        "summary": "சிதறல் பரிசோதனையின் சான்றுகளை வைத்து இரதர்போர்ட் ஏன் செறிந்த அணுக்கருவை முன்மொழிந்தார் என்பதை விளக்குங்கள்.",
+        "keywords": "அணு எண் திணிவு சமதானி சமதானிகள் புரோத்தன் நியூத்திரன் இரதர்போர்ட்"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 18,
+        "summary": "இணைதிறன் இலத்திரன்களின் பகிர்வால் பங்கீட்டுப் பிணைப்பு உருவாவதை விளக்கி, மூலக்கூறுகளுக்கும் அயன்களுக்கும் லூயிஸ் கட்டமைப்புகளை வரையுங்கள்.",
+        "keywords": "பிணைப்பு இலத்திரன் லூயிஸ் பங்கீடு அயனிப் மின்னெதிர்த்தன்மை"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 18,
+        "summary": "மின்னெதிர்த்தன்மை வேறுபாட்டைக் கொண்டு முனைவற்ற பங்கீடு, முனைவுள்ள பங்கீடு மற்றும் அயனிப் பிணைப்புகளை ஒப்பிடுங்கள்.",
+        "keywords": "பிணைப்பு இலத்திரன் லூயிஸ் பங்கீடு அயனிப் மின்னெதிர்த்தன்மை"
+      }
+    ],
+    "physics": [
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "பொறியியலின் அடிப்படைக் கணியங்களின் பரிமாணங்களை அறிந்து, பெறப்பட்ட கணியங்களின் பரிமாணங்கள் அல்லது அலகுகளைக் கண்டறியுங்கள்.",
+        "keywords": "அளவீடு பரிமாணம் பரிமாணங்கள் பகுப்பாய்வு அலகுகள் சமன்பாடு"
+      },
+      {
+        "code": "1.3",
+        "component": "",
+        "page": 10,
+        "summary": "ஒரு பௌதிகச் சமன்பாட்டின் உறுப்புகள் பரிமாண அடிப்படையில் பொருந்துகின்றனவா எனச் சரிபாருங்கள்.",
+        "keywords": "அளவீடு பரிமாணம் பரிமாணங்கள் பகுப்பாய்வு அலகுகள் சமன்பாடு"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 14,
+        "summary": "இடப்பெயர்ச்சி–நேர மற்றும் வேகம்–நேர வரைபுகளைப் பயன்படுத்தி இடப்பெயர்ச்சி, வேகம், ஆர்முடுகல் ஆகியவற்றைக் கண்டறியுங்கள்.",
+        "keywords": "பொறிமுறையியல் இயக்கம் வரைபு இடப்பெயர்ச்சி வேகம் ஆர்முடுகல்"
+      },
+      {
+        "code": "2.1",
+        "component": "",
+        "page": 14,
+        "summary": "மாறாத ஆர்முடுகலுக்கான சமன்பாடுகளைக் கொண்டு நேர்கோட்டு இயக்கத்தை முன்கணியுங்கள்.",
+        "keywords": "பொறிமுறையியல் இயக்கம் வரைபு இடப்பெயர்ச்சி வேகம் ஆர்முடுகல்"
+      }
+    ],
+    "combined-mathematics": [
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 33,
+        "summary": "வளைவரையின் ஒரு புள்ளியில் தொடுகோட்டின் சாய்வு அக்கண மாற்ற வீதத்தை எவ்வாறு குறிக்கிறது என்பதை விளக்குங்கள்.",
+        "keywords": "வகையீடு வகைக்கெழு தொடுகோடு சாய்வு எல்லை"
+      },
+      {
+        "code": "14.1",
+        "component": "I",
+        "page": 33,
+        "summary": "சராசரி மாற்ற வீதத்தின் எல்லையைப் பயன்படுத்தி வகைக்கெழுவை வரையறையுங்கள்.",
+        "keywords": "வகையீடு வகைக்கெழு தொடுகோடு சாய்வு எல்லை"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 56,
+        "summary": "எண்ணிக்கைக் கணியங்களையும் காவிக் கணியங்களையும் வேறுபடுத்தி, திசையுள்ள கோட்டுத்துண்டு அல்லது அட்சரகணிதக் குறியீட்டால் காவியைப் பிரதிநிதித்துவப்படுத்துங்கள்.",
+        "keywords": "காவி காவிகள் முக்கோணம் இணைகரம் கூட்டல்"
+      },
+      {
+        "code": "1.1",
+        "component": "II",
+        "page": 56,
+        "summary": "முக்கோண அல்லது இணைகர விதியைப் பயன்படுத்திக் காவிகளை வடிவியல் முறையில் கூட்டுங்கள்.",
+        "keywords": "காவி காவிகள் முக்கோணம் இணைகரம் கூட்டல்"
+      }
+    ]
+  }
+}

@@ -1,0 +1,675 @@
+U|1|Vectors|14
+C|1|Manipulate vectors
+L|1.1|Investigating vectors|3|50-51
+! The print lists the outcome on conditions for parallel vectors twice.
+- Introduction of scalar quantities and scalars
+- Introduction of vector quantities and vectors
+- Magnitude and direction of a vector
+- Vector notation
+-- Algebraic and geometric
+-- Null vector
+- Notation for the magnitude (modulus) of a vector
+- Equality of two vectors
+- Triangle law of vector addition
+- Multiplying a vector by a scalar
+- Defining the difference of two vectors as a sum
+- Unit vectors
+- Parallel vectors
+-- Condition for two vectors to be parallel
+- Addition of three or more vectors
+- Resolution of a vector in any directions
+= Explain the difference between scalar quantities and scalars
+= Explain the difference between a vector quantity and a vector
+= Represent a vector geometrically
+= Express the algebraic notation of a vector
+= Define the modulus of a vector
+= Define the null vector
+= Define −a, where a is a vector
+= State the conditions for two vectors to be equal
+= State the triangle law of addition
+= Deduce the parallelogram law of addition
+= Add three or more vectors
+= Multiply a vector by a scalar
+= Subtract a vector from another
+= Identify the angle between two vectors
+= Identify parallel vectors
+= State the conditions for two vectors to be parallel
+= State the conditions for two vectors to be parallel
+= Define a unit vector
+= Resolve a vector in given directions
+L|1.2|Algebra of vectors|1|51
+- Laws for vector addition and multiplication by a scalar
+= State the properties of addition and multiplication by a scalar
+L|1.3|Position vectors|6|51
+- Position vectors
+- Introduction of i and j
+- Position vector relative to the 2D Cartesian coordinate system
+- Addition of two vectors
+- Application of the following results
+-- If a and b are non-zero, non-parallel vectors and λa + μb = 0, then λ = 0 and μ = 0
+= Define position vectors
+= Express the position vector of a point in terms of its Cartesian coordinates
+= Add and subtract vectors in the form xi + yj
+= Prove that if a, b are non-zero, non-parallel and λa + μb = 0, then λ = 0 and μ = 0
+= Apply the above results
+L|1.4|Scalar and vector products|4|52
+! Applications of the vector product are not expected.
+- Definition of the scalar product of two vectors
+- Properties of the scalar product
+-- a·b = b·a (commutative law)
+-- a·(b + c) = a·b + a·c (distributive law)
+- Angle between two vectors
+- Condition for two non-zero vectors to be perpendicular
+- Introduction of k
+- Definition of the vector product of two vectors
+- Properties of the vector product
+-- a ∧ b = −b ∧ a
+= Define the scalar product of two vectors
+= State that the scalar product of two vectors is a scalar
+= State the properties of the scalar product
+= Interpret the scalar product geometrically
+= Find the angle between two non-zero vectors
+= Explain the condition for two non-zero vectors to be perpendicular
+= Define the vector product of two vectors
+= State the properties of the vector product
+
+U|2|Systems of coplanar forces|90
+C|2|Use systems of coplanar forces
+L|2.1|Forces acting on a particle|2|52
+- Concept of a particle
+- Concept of a force and its representation
+- Dimension and unit of force
+- Types of forces
+- Resultant force
+= Describe the concept of a particle
+= Describe the concept of a force
+= State that a force is a localised vector
+= Represent a force geometrically
+= Introduce the dimension and unit of a force
+= Introduce different types of forces in mechanics
+= Describe the resultant of a system of coplanar forces acting at a point
+L|2.2|Two forces on a particle|4|53
+- Resultant of two forces
+- Parallelogram law of forces
+- Equilibrium under two forces
+- Resolution of a force
+-- In two given directions
+-- In two directions perpendicular to each other
+= State the resultant of two forces
+= State the parallelogram law of forces
+= Use the parallelogram law to obtain formulae for the resultant of two forces at a point
+= Solve problems using the parallelogram law of forces
+= Write the condition for a particle to be in equilibrium under two forces
+= Resolve a force into components in two given directions
+= Resolve a force into two perpendicular components
+L|2.3|Coplanar forces on a particle|5|53-54
+! The first learning outcome prints only the word "Expresses"; the rest of the line is missing.
+- Coplanar forces acting on a particle
+- Resolving the system of coplanar forces in two perpendicular directions
+- Resultant of the system of coplanar forces
+-- Method of resolution of forces
+-- Graphical method
+- Conditions for equilibrium
+-- Null resultant vector: R = Xi + Yj = 0
+-- Vector sum = 0 or, equivalently, X = 0 and Y = 0
+-- Completion of the polygon of forces
+= Express (the rest of this outcome is not printed)
+= Determine the resultant of three or more coplanar forces on a particle by resolution
+= Determine graphically the resultant of three or more coplanar forces on a particle
+= State the conditions for a system of coplanar forces on a particle to be in equilibrium
+= Write the conditions for equilibrium: R = 0, X = 0, Y = 0
+= Complete a polygon of forces
+L|2.4|Equilibrium under three forces|5|54
+- Triangle law of forces
+- Converse of the triangle law of forces
+- Lami's theorem
+- Problems involving Lami's theorem
+= Explain equilibrium of a particle under three coplanar forces
+= State the conditions for equilibrium of a particle under three forces
+= State the law of the triangle of forces for equilibrium of three coplanar forces
+= State the converse of the law of the triangle of forces
+= State Lami's theorem for three coplanar forces acting at a point
+= Prove Lami's theorem
+= Solve problems involving equilibrium of three coplanar forces on a particle
+L|2.5|Resultant of forces on a rigid body|4|55
+- Concept of a rigid body
+-- Forces acting on a rigid body
+-- Principle of transmission of forces
+-- Translational and rotational effect of a force
+-- Moment of a force about a point
+-- Dimension and unit of moment
+-- Physical meaning of moment
+-- Magnitude and sense of the moment of a force about a point
+-- Geometric interpretation of moment
+- General principle about moments of forces
+-- The algebraic sum of the moments of the component forces about a point in the plane of a coplanar system equals the moment of the resultant about that point
+= Describe a rigid body
+= State the principle of transmission of forces
+= Explain the translation and rotation of a force
+= Define the moment of a force about a point
+= State the dimensions and units of moments
+= Explain the physical meaning of moment
+= Find the magnitude and sense of the moment about a point
+= Represent the magnitude of the moment of a force about a point geometrically
+= Determine the algebraic sum of the moments of coplanar forces about a point in their plane
+= Use the general principle of moments of a system of forces
+L|2.6|Parallel forces and couples|6|56
+- Resultant of two forces
+-- When the two forces are not parallel
+-- When the two forces are parallel and like
+-- When two forces of unequal magnitude are parallel and unlike
+- Equilibrium under two forces
+- Introduction of a couple
+- Moment of a couple
+-- Magnitude and sense of the moment of a couple
+-- The moment of a couple is independent of the point about which it is taken
+- Equivalence of two coplanar couples
+- Equilibrium under two couples
+- Composition of coplanar couples
+= Find the resultant of two non-parallel forces on a rigid body
+= Find the resultant of two parallel forces
+= State the conditions for equilibrium of two forces on a rigid body
+= Describe a couple
+= Describe the sense of a couple
+= Calculate the magnitude and moment of a couple
+= State that the moment of a couple is independent of the point about which it is taken
+= State the conditions for two coplanar couples to be equivalent
+= State the conditions for two coplanar couples to balance each other
+= Combine coplanar couples
+L|2.7|Coplanar forces on a rigid body|8|57
+- A force F at a point is equivalent to a single force F at any given point together with a couple
+- Reducing a system of coplanar forces to a single force R at a given point together with a couple of moment G
+- Magnitude, direction and line of action of the resultant
+- Conditions for the reduction of a system of coplanar forces to
+-- A single force: R ≠ 0 (X ≠ 0 or Y ≠ 0)
+-- A couple: R = 0 (X = 0 and Y = 0) and G ≠ 0
+-- Equilibrium: R = 0 (X = 0 and Y = 0) and G = 0
+-- Single force at another point: R ≠ 0, G ≠ 0
+- Problems involving equilibrium of rigid bodies under coplanar forces
+= Reduce a couple and a single force in its plane to a single force
+= Show that a force at a point is equivalent to an equal force at another point with a couple
+= Reduce a system of coplanar forces to a single force at O with a couple of moment G
+= Find the magnitude, direction and line of action of a system of coplanar forces
+= Reduce a system of coplanar forces to a single force at a given point in the plane
+= State the condition to reduce a system of coplanar forces to a couple
+= State the condition to reduce a system of coplanar forces to a single force
+= Express the conditions for equilibrium of a rigid body under coplanar forces
+= Solve problems involving rigid bodies under coplanar forces
+L|2.8|Three coplanar forces on a rigid body|8|58
+- Conditions for equilibrium of three coplanar forces acting on a rigid body
+- Use of
+-- Triangle law of forces and its converse
+-- Lami's theorem
+-- Cotangent rule
+-- Geometrical properties
+-- Resolving in two perpendicular directions
+= State conditions for equilibrium of three coplanar forces on a rigid body
+= Find unknown forces on a rigid body in equilibrium using the triangle law and its converse, Lami's theorem, cotangent rule, geometrical properties or resolution
+L|2.9|Friction|10|58
+- Introduction of smooth and rough surfaces
+- Frictional force and its nature
+- Advantages and disadvantages of friction
+- Limiting frictional force
+- Laws of friction
+- Coefficient of friction
+- Angle of friction
+- Problems involving friction
+= Describe smooth surfaces and rough surfaces
+= Describe the nature of frictional force
+= Explain the advantages and disadvantages of friction
+= Define limiting frictional force
+= State the laws of friction
+= Define the angle of friction and the coefficient of friction
+= Solve problems involving friction
+L|2.10|Jointed rods|10|58
+- Types of simple joints
+- Distinguishing a movable joint and a rigid joint
+- Forces acting at a smooth joint
+- Applications involving jointed rods
+= State the types of simple joints
+= Describe movable joints and rigid joints
+= Mark forces acting on smooth joints
+= Solve problems involving jointed rods
+L|2.11|Frameworks|10|59
+- Frameworks with light rods
+- Conditions for equilibrium at each joint of the framework
+-- Bow's notation and stress diagram
+-- Calculation of stresses
+= Describe a framework with light rods
+= State the condition for equilibrium at each joint in the framework
+= Use Bow's notation
+= Solve problems involving a framework with light rods
+L|2.12|Centre of mass of symmetrical bodies|4|59
+- Definition of centre of mass
+- Centre of mass of a plane body symmetrical about a line
+-- Uniform thin rod
+-- Uniform rectangular lamina
+-- Uniform circular ring
+-- Uniform circular disc
+- Centre of mass of a body symmetrical about a plane
+-- Uniform hollow or solid cylinder
+-- Uniform hollow or solid sphere
+- Centre of mass of
+-- Uniform triangular lamina
+-- Uniform lamina in the shape of a parallelogram
+= Define the centre of mass of a system of particles in a plane
+= Define the centre of mass of a lamina
+= Find the centre of mass of uniform bodies symmetrical about a line
+= Find the centre of mass of bodies symmetrical about a plane
+= Find the centre of mass of laminas of different shapes
+= Find the centre of mass of a uniform triangular lamina using thin rectangular strips
+= Find the centre of mass of a uniform parallelogram lamina using thin rectangular strips
+L|2.13|Centre of mass by integration|6|60
+- Centre of mass of uniform continuous symmetrical bodies
+-- Circular arc, circular sector
+- Centre of mass of uniform symmetrical bodies
+-- Hollow right circular cone
+-- Solid right circular cone
+-- Hollow hemisphere
+-- Solid hemisphere
+-- Segment of a hollow sphere
+-- Segment of a solid sphere
+= Find the centre of mass of uniform bodies symmetrical about a line using integration
+= Find the centre of mass of uniform bodies symmetrical about a plane using integration
+L|2.14|Composite and remaining bodies|4|60
+- Centre of mass of composite bodies
+- Centre of mass of remaining bodies
+= Find the centre of mass of composite bodies
+= Find the centre of mass of remaining bodies
+L|2.15|Centre of gravity|0|60
+! No period count is printed for this level.
+- Introduction of centre of gravity
+- Coincidence of the centre of gravity and the centre of mass
+= Explain the centre of gravity of a body
+= State that the centre of mass and centre of gravity are the same under a gravitational field
+L|2.16|Stability of equilibrium|2|60
+- Stability of equilibrium of bodies resting on a plane
+= Explain the stability of bodies in equilibrium using the centre of gravity
+L|2.17|Suspended bodies|2|60
+- Problems involving suspended bodies
+= Solve problems involving suspended bodies
+
+U|3|Motion in a plane|132
+! The term tables print different period figures for several groups of levels here.
+C|3|Apply the Newtonian model to describe instantaneous motion in a plane
+L|3.1|Graphs for straight-line motion|8|61-62
+- Distance and speed and their dimensions and units
+- Average speed, instantaneous speed, uniform speed
+- Position coordinates
+- Displacement and velocity and their dimensions and units
+- Average velocity, instantaneous velocity, uniform velocity
+- Displacement–time graphs
+-- Average velocity between two positions
+-- Instantaneous velocity at a point
+- Average acceleration, its dimensions and units
+- Instantaneous acceleration, uniform acceleration and retardation
+- Velocity–time graphs
+- The gradient of the velocity–time graph equals the instantaneous acceleration at that instant
+- The signed area between the time axis and the velocity–time graph equals the displacement in that interval
+= Define distance and speed
+= State the dimensions and units of distance and speed
+= Define average speed
+= Define instantaneous speed
+= Define uniform speed
+= State the dimensions and standard units of speed
+= State that distance and speed are scalar quantities
+= Define position coordinates of a particle in rectilinear motion
+= Define displacement
+= State the dimension and units of displacement
+= Define average velocity
+= Define instantaneous velocity
+= Define uniform velocity
+= State the dimension and units of velocity
+= Draw a displacement–time graph
+= Draw a velocity–time graph
+= Find the average velocity between two positions using the displacement–time graph
+= Determine instantaneous velocity using the displacement–time graph
+= Define acceleration
+= State the dimension and unit of acceleration
+= Define average acceleration
+= Define instantaneous acceleration
+= Define uniform acceleration
+= Define retardation
+= Draw the velocity–time graph
+= Find average acceleration using the velocity–time graph
+= Find the acceleration at a given instant using the velocity–time graph
+= Find displacement using the velocity–time graph
+= Draw velocity–time graphs for different types of motion
+= Solve problems using displacement–time and velocity–time graphs
+L|3.2|Constant acceleration|8|63
+- Derivation of constant acceleration formulae
+-- Using definitions
+-- Using velocity–time graphs
+- Vertical motion under constant acceleration due to gravity
+-- Use of graphs and kinematic equations
+= Derive kinematic equations for a particle moving with uniform acceleration
+= Derive kinematic equations using velocity–time graphs
+= Use kinematic equations for vertical motion under gravity
+= Use kinematic equations to solve problems
+= Use velocity–time and displacement–time graphs to solve problems
+L|3.3|Relative motion in a straight line|6|63-64
+- Frame of reference for one-dimensional motion
+- Relative motion in a straight line
+- Principle of relative displacement, relative velocity and relative acceleration
+- Use of kinematic equations and graphs when relative acceleration is constant
+= Describe the concept of a frame of reference for two-dimensional motion
+= Describe the motion of one body relative to another when both move in a straight line
+= State the principle of relative displacement for two bodies moving along a straight line
+= State the principle of relative velocity for two bodies moving along a straight line
+= State the principle of relative acceleration for two bodies moving along a straight line
+= Use kinematic equations and graphs for two bodies on the same line with constant relative acceleration
+L|3.4|Motion of a particle on a plane|6|64
+- Position vector relative to the origin of a moving particle
+- Velocity and acceleration when the position vector is given as a function of time
+= Find the relation between the Cartesian and polar coordinates of a particle moving on a plane
+= Find the velocity and acceleration when the position vector is a function of time
+L|3.5|Relative motion on a plane|6|64
+- Frame of reference
+- Displacement, velocity and acceleration relative to a frame of reference
+- Relative motion of two particles moving on a plane
+- Principles of relative displacement, relative velocity and relative acceleration
+- Path of a particle relative to another particle
+- Velocity of a particle relative to another particle
+= Define a frame of reference
+= Obtain displacement, velocity and acceleration relative to a frame of reference
+= Explain the principles of relative displacement, velocity and acceleration
+= Find the path and velocity of a particle relative to another particle
+L|3.6|Solving relative motion problems|10|65
+- Shortest distance between two particles and the time taken to reach it
+- Time taken and position when two bodies collide
+- Time taken to describe a given path
+- Use of vectors
+= Use the principles of relative motion to solve problems
+= Find the shortest distance between two particles
+= Find the requirements for collision of two bodies
+= Use vectors to solve problems involving relative velocity
+L|3.7|Projectiles|8|65-66
+- Horizontal and vertical components of velocity and displacement after time t, given the initial position and velocity
+- Equation of the path of a projectile
+- Maximum height
+- Time of flight
+- Horizontal range
+-- Two angles of projection which give the same horizontal range
+-- Maximum horizontal range
+= Introduce the projectile
+= Describe "velocity of projection" and "angle of projection"
+= State that projectile motion can be treated as separate horizontal and vertical motions
+= Apply kinematic equations to interpret the motion of a projectile
+= Calculate the velocity components after a given time t
+= Find the displacement components in a given time t
+= Calculate the maximum height
+= Calculate the time taken to reach the maximum height
+= Calculate the horizontal range and its maximum
+= Prove that in general two angles of projection give the same horizontal range
+= Find the maximum horizontal range for a given speed
+= Find the angle of projection giving the maximum range for a given speed
+= Derive the Cartesian equation of the path of a projectile
+= Find the time of flight
+= Find the angles of projection needed to pass through a given point
+L|3.8|Newton's laws of motion|15|67
+- Newton's first law of motion
+- Concept of mass and linear momentum
+- Inertial frame of reference
+- Newton's second law of motion
+- Absolute units and gravitational units of force
+- Distinguishing between weight and mass
+- Newton's third law of motion
+- Application of Newton's laws (under constant force only)
+- Bodies in contact and particles connected by a light inextensible string
+- Systems of pulleys (maximum 4 pulleys)
+- Wedges
+= State Newton's first law of motion
+= Define force
+= Define mass
+= Define linear momentum of a particle
+= State that linear momentum is a vector quantity
+= State the dimensions and unit of linear momentum
+= Describe an inertial frame of reference
+= State Newton's second law of motion
+= Define the newton as the absolute unit of force
+= Derive F = ma from the second law of motion
+= Explain the vector nature of F = ma
+= State the gravitational units of force
+= Explain the difference between the mass and weight of a body
+= Describe action and reaction
+= State Newton's third law of motion
+= Solve problems using F = ma
+= Treat bodies in contact and particles connected by light inextensible strings
+= Solve problems involving pulleys
+= Solve problems involving wedges
+L|3.9|Mechanical energy|2|68-69
+- Definition of work
+-- Work done by a constant force
+-- Dimension and units of work
+- Energy, its dimensions and units
+- Kinetic energy as a type of mechanical energy
+-- Definition of the kinetic energy of a particle
+-- Work–energy equation for kinetic energy
+- Dissipative and conservative forces
+- Potential energy as a type of mechanical energy
+- Definition of potential energy
+-- Definition of gravitational potential energy
+-- Work–energy equation for potential energy
+- Definition of elastic potential energy
+- Expression for the elastic potential energy
+- The work done by a conservative force is independent of the path described
+- Principle of conservation of mechanical energy and its applications
+= Explain the concept of work
+= Define work done under a constant force
+= State the dimension and units of work
+= Explain energy
+= State the dimension and units of energy
+= Explain mechanical energy
+= Define kinetic energy
+= Define potential energy
+= Explain gravitational potential energy
+= Explain elastic potential energy
+= Explain conservative forces and dissipative forces
+= Write work–energy equations
+= Explain conservation of mechanical energy and apply it to solve problems
+L|3.10|Power|8|69
+! One outcome prints "impulse is constant" where the tractive force case appears to be meant.
+- Definition of power, its dimensions and units
+- Tractive force F (constant case only)
+- Definition and application of power = tractive force × velocity (P = F·V)
+= Define power
+= State the units and dimensions of power
+= Explain tractive force
+= Derive the formula for power
+= Use the tractive force to solve problems in the constant case
+L|3.11|Impulsive action|5|69
+- Impulse as a vector, its dimension and units
+- The formula I = Δ(mv)
+- Change in kinetic energy due to an impulsive action
+= Explain impulsive action
+= State the units and dimension of impulse
+= Use I = Δ(mv) to solve problems
+= Find the change in kinetic energy due to an impulse
+L|3.12|Newton's law of restitution|10|70
+- Newton's law of restitution
+- Coefficient of restitution (e), 0 < e ≤ 1
+- Perfect elasticity (e = 1)
+- Loss of energy when e < 1
+- Direct impact of two smooth elastic spheres
+- Impact of a smooth elastic sphere moving perpendicular to a vertical plane
+= Explain direct impact
+= State Newton's law of restitution
+= Define the coefficient of restitution
+= Explain the direct impact of a sphere on a fixed plane
+= Calculate the change in kinetic energy
+= Solve problems involving direct impacts
+L|3.13|Conservation of linear momentum|4|70
+- Principle of conservation of linear momentum
+= Define linear momentum
+= Solve problems using the principle of conservation of linear momentum
+L|3.14|Velocity and acceleration in circular motion|6|70
+- Angular velocity θ̇ and angular acceleration θ̈ of a particle moving on a circle
+- Velocity and acceleration of a particle moving on a circle
+= Define the angular velocity and acceleration of a particle moving in a circle
+= Find the velocity and acceleration of a particle moving in a circle
+L|3.15|Motion in a horizontal circle|4|71
+- Motion on a smooth horizontal plane of a particle attached to a light inextensible string whose other end is fixed
+- Conical pendulum
+= Find the magnitude and direction of the force on a particle in a horizontal circle with uniform speed
+= Solve problems involving motion in a horizontal circle
+= Solve problems involving the conical pendulum
+L|3.16|Motion in a vertical circle|10|71
+- Applications of the law of conservation of energy
+- Use of the law F = ma
+- Motion of a particle
+-- On the surface of a smooth sphere
+-- Inside a hollow smooth sphere
+-- Suspended from a light inextensible string attached to a fixed point
+-- Motion of a ring threaded on a fixed smooth circular vertical wire
+-- Motion of a particle in a vertical tube
+= Explain vertical motion
+= Discuss the motion of a particle on the outer surface of a fixed smooth sphere in a vertical plane
+= Discuss the motion of a particle on the inner surface of a fixed smooth sphere in a vertical plane
+= Find the condition for vertical circular motion of a particle on a light inextensible string
+= Explain the motion of a ring threaded on a fixed smooth circular wire in a vertical plane
+= Explain the motion of a particle in a vertical tube
+= Solve problems including circular motion
+L|3.17|Simple harmonic motion|4|72
+- Definition of simple harmonic motion
+- Characteristic equation of simple harmonic motion and its solutions
+- Velocity as a function of displacement
+- Amplitude and period
+- Displacement as a function of time
+- Interpretation of simple harmonic motion by uniform circular motion, and finding time
+= Define simple harmonic motion (SHM)
+= Obtain the differential equation of SHM and verify its general solutions
+= Derive the velocity as a function of displacement
+= Define the amplitude and period of SHM
+= Describe displacement as a function of time
+= Interpret SHM as associated with uniform circular motion
+= Find time using the associated circular motion
+L|3.18|SHM on a horizontal line|6|72
+- Using Hooke's law
+-- Tension in an elastic string
+-- Tension or thrust in a spring
+- Simple harmonic motion of a particle under elastic forces on a horizontal line
+= Find the tension in an elastic string using Hooke's law
+= Find the tension or thrust in a spring using Hooke's law
+= Describe the nature of SHM of a particle on a horizontal line
+L|3.19|SHM on a vertical line|6|72
+- Simple harmonic motion of a particle on a vertical line under elastic forces and its own weight
+- Combination of simple harmonic motion and free motion under gravity
+= Explain SHM on a vertical line
+= Solve problems combining SHM and motion under gravity
+
+U|4|Probability|28
+C|4|Apply mathematical models to analyse events of random experiments
+L|4.1|Events of a random experiment|4|73
+- Intuitive idea of probability
+- Definition of a random experiment
+- Definition of sample space and sample points
+-- Finite sample space
+-- Infinite sample space
+- Events
+-- Definition
+-- Simple events, compound events, null event and complementary events
+-- Union of two events, intersection of two events
+-- Mutually exclusive events
+-- Exhaustive events
+-- Equally probable events
+-- Event space
+= Explain a random experiment
+= Define sample space and sample point
+= Define an event
+= Explain simple, compound, null and complementary events
+= Classify the union and intersection of events
+= Explain mutually exclusive events and exhaustive events
+= Explain equally probable events
+= Explain event space
+L|4.2|Probability models|6|73-74
+- Classical definition of probability and its limitations
+- Frequency approximation to probability and its limitations
+- Axiomatic definition of probability and its importance
+- Theorems on probability, with proofs
+-- Let A and B be any two events in a given sample space
+--- P(A′) = 1 − P(A), where A′ is the complementary event of A
+--- Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+--- If A ⊆ B, then P(A) ≤ P(B)
+= State the classical definition of probability and its limitations
+= State the frequency approximation of probability and its limitations
+= State the axiomatic definition
+= Explain the importance of the axiomatic definition
+= Prove the theorems on probability using the axiomatic definition
+= Solve problems using these theorems
+L|4.3|Conditional probability|8|74
+- Definition of conditional probability
+- Theorems with proofs, for events A, B, B₁, B₂ in a sample space with P(A) > 0
+-- P(∅|A) = 0
+-- P(B′|A) = 1 − P(B|A)
+-- P(B₁|A) = P(B₁ ∩ B₂|A) + P(B₁ ∩ B₂′|A)
+-- P[(B₁ ∪ B₂)|A] = P(B₁|A) + P(B₂|A) − P(B₁ ∩ B₂|A)
+- Multiplication rule
+- If A₁, A₂ are events with P(A₁) > 0, then P(A₁ ∩ A₂) = P(A₁)·P(A₂|A₁)
+= Define conditional probability
+= State and prove the theorems on conditional probability
+= State the multiplication rule
+L|4.4|Independence of events|4|75
+- Independence of two events
+- Independence of three events
+- Pairwise independence
+- Mutual independence
+= Define independence of two events
+= Define independence of three events
+= Define pairwise independence
+= Define mutual independence
+= Use independence of two or three events to solve problems
+L|4.5|Bayes' theorem|6|75
+- Partition of a sample space
+- Theorem on total probability, with proof
+- Bayes' theorem
+= Define a partition of a sample space
+= State and prove the theorem of total probability
+= State Bayes' theorem
+= Solve problems using these theorems
+
+U|5|Statistics|18
+! The term table also lists 5.6 to 5.9, which the detailed syllabus does not have.
+C|5|Apply statistical tools to develop decision-making skills
+L|5.1|Nature of statistics|1|76
+- Introduction to statistics
+- Descriptive statistics
+= Explain what statistics is
+= Explain the nature of statistics
+L|5.2|Measures of central tendency|3|76
+- Arithmetic mean, mode and median
+-- Ungrouped data
+-- Data with frequency distributions
+-- Grouped data with frequency distributions
+-- Weighted arithmetic mean
+= Describe the mean, median and mode as measures of central tendency
+= Find the measures of central tendency
+= Find the weighted mean
+L|5.3|Measures of relative position|4|76
+- Median, quartiles and percentiles for ungrouped and grouped data with frequency distributions
+- Box plots
+= Find relative positions in a frequency distribution
+= Use a box plot to represent data
+L|5.4|Measures of dispersion|8|77
+- Introduction to measures of dispersion and their importance
+- Types of dispersion measures
+-- Range
+-- Interquartile range and semi-interquartile range
+-- Mean deviation
+-- Variance and standard deviation for
+--- Ungrouped data
+--- Ungrouped data with frequency distributions
+--- Grouped data with frequency distributions
+- Pooled mean
+- Pooled variance
+- Z-score
+= Use suitable measures of dispersion to make decisions about frequency distributions
+= State the measures of dispersion and their importance
+= Explain pooled mean and pooled variance
+= Obtain formulae for the pooled mean and pooled variance
+= Describe the Z-score
+= Apply measures of dispersion to solve problems
+L|5.5|Skewness|2|77
+- Introduction to measures of skewness
+- Karl Pearson's measures of skewness
+= Define the measure of skewness
+= Determine the shape of a distribution using measures of skewness
