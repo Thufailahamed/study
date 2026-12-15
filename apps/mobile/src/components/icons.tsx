@@ -7,7 +7,8 @@ export type IconName =
   | "chevronLeft" | "chevronRight" | "chevronsRight" | "clock" | "check" | "share" | "trash" | "filter"
   | "globe" | "sparkle" | "layers" | "logout" | "close" | "cloudOff" | "external" | "folder" | "eye"
   | "mail" | "lock" | "shield" | "info" | "star" | "calendar" | "flask" | "calculator" | "leaf" | "pen" | "trophy"
-  | "palette" | "chart" | "cpu" | "heart" | "compass" | "briefcase" | "grad" | "chevronDown" | "grid" | "list";
+  | "palette" | "chart" | "cpu" | "heart" | "compass" | "briefcase" | "grad" | "chevronDown" | "grid" | "list"
+  | "crown" | "flame" | "trendUp";
 
 interface Props { name: IconName; size?: number; color?: string; strokeWidth?: number; filled?: boolean }
 
@@ -17,6 +18,12 @@ export function Icon({ name, size = 22, color = colors.ink, strokeWidth = 1.8, f
   const fill = filled ? color : "none";
   const body = (() => {
     switch (name) {
+      case "crown":
+        return <Path {...stroke} fill={fill} d="M4 8.5 8 12l4-6.5L16 12l4-3.5-1.6 9.5H5.6zM5.8 20.5h12.4" />;
+      case "flame":
+        return <Path {...stroke} fill={fill} d="M12 21c-3.9 0-6.5-2.6-6.5-6.1 0-3.2 2.3-5 3.6-7.4.4 1.6 1.2 2.6 2.2 3.2C11.6 7.3 13 5 15.2 3c.2 3 3.3 5.6 3.3 10.4 0 4.6-2.8 7.6-6.5 7.6Z" />;
+      case "trendUp":
+        return <Path {...stroke} d="M3.5 17 9.5 11l4 4 7-7.5M15 7.5h5.5V13" />;
       case "home":
         return <Path {...stroke} fill={fill} d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-5.5h-6v5.5H5.5A1.5 1.5 0 0 1 4 19z" />;
       case "papers":

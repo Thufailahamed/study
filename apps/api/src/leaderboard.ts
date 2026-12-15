@@ -63,10 +63,11 @@ export function registerLeaderboard(api: Api) {
     rules: z.array(z.object({ action, points: z.number(), dailyLimit: z.number().nullable() })),
     adRewards: z.object({ enabled: z.boolean() }),
     activity: z.array(z.object({ action, points: z.number(), day: z.string() })),
+    daily: z.array(z.object({ day: z.string(), points: z.number() })),
   })) }), async (c) => {
     const user = await pointsStudent(c.env, c.req.raw.headers);
     const db = c.env.DB;
-    const [summary, activity, rules] = await Promise.all([
+    const [summary, activity, rules, daily] = await Promise.all([
       db.prepare(`
         SELECT COALESCE((SELECT points FROM leaderboard_score WHERE period = 'all' AND user_id = ?1), 0) AS total,
           COALESCE((SELECT points FROM leaderboard_score WHERE period = ${weekStart} AND user_id = ?1), 0) AS weekPoints,
@@ -81,10 +82,16 @@ export function registerLeaderboard(api: Api) {
         SELECT action, points, CASE WHEN action != 'rewarded_ad' THEN daily_limit END AS dailyLimit
         FROM point_rule ORDER BY rowid
       `).all<{ action: Action; points: number; dailyLimit: number | null }>(),
+      db.prepare(`
+        SELECT earned_day AS day, SUM(points) AS points FROM point_event
+        WHERE user_id = ? AND earned_day >= date(${today}, '-13 days')
+        GROUP BY earned_day ORDER BY earned_day
+      `).bind(user.id).all<{ day: string; points: number }>(),
     ]);
     const { total = 0, weekPoints = 0, alias = null, visible = 0 } = summary ?? {};
     return c.json({
       total, weekPoints, alias, visible: Boolean(visible), activity: activity.results,
+      daily: daily.results,
       rules: rules.results, adRewards: { enabled: adUnits(c.env).length > 0 },
     }, 200);
   });
@@ -102,7 +109,7 @@ export function registerLeaderboard(api: Api) {
 
   api.openapi(createRoute({ method: "get", path: "/leaderboard", security,
     request: { query: z.object({ period: z.enum(["week", "all"]).default("week") }) },
-    responses: response(z.object({ entries: z.array(entry), you: entry.nullable() })) }), async (c) => {
+    responses: response(z.object({ entries: z.array(entry), you: entry.nullable(), participants: z.number() })) }), async (c) => {
     const user = await pointsStudent(c.env, c.req.raw.headers);
     const { period } = c.req.valid("query");
     const { results } = await c.env.DB.prepare(`
@@ -115,15 +122,18 @@ export function registerLeaderboard(api: Api) {
       ), top AS (
         SELECT * FROM standings ORDER BY rank, alias LIMIT 50
       )
-      SELECT *, 1 AS listed FROM top
+      SELECT *, 1 AS listed, (SELECT COUNT(*) FROM standings) AS participants FROM top
       UNION ALL
-      SELECT *, 0 AS listed FROM standings WHERE isYou = 1 AND alias NOT IN (SELECT alias FROM top)
+      SELECT *, 0 AS listed, (SELECT COUNT(*) FROM standings) AS participants FROM standings WHERE isYou = 1 AND alias NOT IN (SELECT alias FROM top)
       ORDER BY rank, alias
     `).bind(user.id, period).all<{
-      rank: number; alias: string; points: number; isYou: number; listed: number;
+      rank: number; alias: string; points: number; isYou: number; listed: number; participants: number;
     }>();
     const toEntry = ({ rank, alias, points, isYou }: typeof results[number]) => ({ rank, alias, points, isYou: Boolean(isYou) });
     const you = results.find((row) => row.isYou);
-    return c.json({ entries: results.filter((row) => row.listed).map(toEntry), you: you ? toEntry(you) : null }, 200);
+    return c.json({
+      entries: results.filter((row) => row.listed).map(toEntry), you: you ? toEntry(you) : null,
+      participants: results[0]?.participants ?? 0,
+    }, 200);
   });
 }

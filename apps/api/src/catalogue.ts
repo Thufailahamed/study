@@ -49,7 +49,7 @@ export async function subjectDetail(db: D1Database, id: string, locale: string) 
     AND (NOT EXISTS(SELECT 1 FROM curriculum_source d WHERE d.syllabus_id=s.id AND d.subject_id=sub.id AND d.locale=ss.locale)
       OR EXISTS(SELECT 1 FROM visible_topics t JOIN lesson l ON l.topic_id=t.topic_id AND l.status='published'
         WHERE t.syllabus_id=s.id AND t.subject_id=sub.id AND t.locale=ss.locale))
-    ORDER BY s.demo DESC,s.effective_from DESC,s.id LIMIT 1`).bind(id,locale)
+    ORDER BY s.demo ASC,s.effective_from DESC,s.id LIMIT 1`).bind(id,locale)
     .first<{id: string; name: string; theme: string; syllabus_id: string}>();
   if (!subject) return null;
   const [topics, lessons, outcomes, questions, cards] = await Promise.all([

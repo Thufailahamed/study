@@ -17,13 +17,13 @@ export const usePapers = (filters: PaperFilters, limit = 30) => useInfiniteQuery
 
 export const usePaper = (id: string) => useQuery({ queryKey: ["paper", id], queryFn: () => api<Paper>(`/papers/${encodeURIComponent(id)}`) });
 
-export const useCatalogue = () => useQuery({ queryKey: ["catalogue"], queryFn: () => api<Catalogue>("/catalogue"), staleTime: 30 * 60 * 1000 });
+export const useCatalogue = () => useQuery({ queryKey: ["catalogue"], queryFn: () => api<Catalogue>("/catalogue"), staleTime: 60 * 1000 });
 
 export const useSubject = (id: string, medium: Medium, enabled = true) => useQuery({
   queryKey: ["subject", id, medium],
   queryFn: () => api<SubjectDetail>(`/subjects/${encodeURIComponent(id)}${query({ locale: medium })}`),
   enabled,
-  staleTime: 30 * 60 * 1000,
+  staleTime: 60 * 1000,
   retry: (count, error) => (error as { status?: number }).status !== 404 && count < 2,
 });
 

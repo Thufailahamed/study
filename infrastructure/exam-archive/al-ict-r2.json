@@ -1233,6 +1233,31 @@
       "source_subject": "ICT"
     },
     {
+      "id": "ict-2020-ta-marking-scheme",
+      "year": 2020,
+      "label_year": "2020",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2020 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2020/ta/ict-2020-ta-marking-scheme.pdf",
+      "bytes": 5664962,
+      "pages": 59,
+      "sha256": "5a90007207ca0ecfa0166314f519e8a3874e22006a001f5fe39561a45e6fb147",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2020-al-ict-past-paper-new-syllabus-tamil-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2020/2020-al-ict-past-paper-new-syllabus-tamil-medium-marking-scheme.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
       "id": "ict-2019-en-new",
       "year": 2019,
       "label_year": "2019",
@@ -1515,6 +1540,31 @@
       "source_name": "Past Papers WiKi",
       "source_url": "https://pastpapers.wiki/2019-a-l-ict-marking-scheme-sinhala-medium-old-syllabus/",
       "original_pdf_url": "https://pastpapers.wiki/download/22920/2019-a-l/62141/2019-a-l-ict-marking-scheme-sinhala-medium-old-syllabus.pdf",
+      "evidence": "First page checked for year, medium and paper type",
+      "source_subject": "ICT"
+    },
+    {
+      "id": "ict-2019-ta-marking-scheme",
+      "year": 2019,
+      "label_year": "2019",
+      "subject": "Information & Communication Technology",
+      "subject_code": "20",
+      "medium": "ta",
+      "kind": "Marking scheme",
+      "parts": [
+        "I",
+        "II"
+      ],
+      "section": null,
+      "syllabus_variant": "New",
+      "title": "2019 ICT marking scheme · New Syllabus",
+      "r2_key": "past-papers/al/ict/2019/ta/ict-2019-ta-marking-scheme.pdf",
+      "bytes": 30346297,
+      "pages": 31,
+      "sha256": "02ad262a60063fd509fc96ef15968bb496793e2ea7013727b80d034cea3dfb56",
+      "source_name": "Paper Vault",
+      "source_url": "https://papervault.edu.lk/2019-al-ict-past-paper-tamil-medium/",
+      "original_pdf_url": "https://files.papervault.edu.lk/papers/al/ict/past-papers/tamil/2019/2019-al-ict-past-paper-tamil-medium-marking-scheme.pdf",
       "evidence": "First page checked for year, medium and paper type",
       "source_subject": "ICT"
     },

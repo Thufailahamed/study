@@ -16,10 +16,12 @@ export interface Points {
   rules: { action: PointAction; points: number; dailyLimit: number | null }[];
   adRewards?: { enabled: boolean };
   activity: { action: PointAction; points: number; day: string }[];
+  /** Points per Sri Lanka day for the last 14 days; absent on older API versions. */
+  daily?: { day: string; points: number }[];
 }
 
 export interface RankEntry { rank: number; alias: string; points: number; isYou: boolean }
-interface Ranking { entries: RankEntry[]; you: RankEntry | null }
+export interface Ranking { entries: RankEntry[]; you: RankEntry | null; participants?: number }
 
 export const accountHeaders = (userId: string) => ({ "X-Luma-Account": userId });
 

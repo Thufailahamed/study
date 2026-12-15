@@ -45,7 +45,7 @@ export default function PaperDetail() {
       <Backdrop variant="hero" />
       <ScrollView bounces={false} overScrollMode="never" contentContainerStyle={{ paddingTop: insets.top + 8, paddingHorizontal: 20, paddingBottom: insets.bottom + 130 }} showsVerticalScrollIndicator={false}>
         <View style={styles.header}>
-          <IconButton name="chevronLeft" label="Back" onPress={() => router.back()} />
+          <IconButton name="chevronLeft" label="Back" onPress={() => (router.canGoBack() ? router.back() : router.replace("/papers"))} />
           <Txt weight="bold" size={18} style={{ flex: 1, textAlign: "center" }}>Paper</Txt>
           <IconButton name="share" label="Share" onPress={() => saved && downloads.share(key)} tint={saved ? colors.ink : colors.muted} />
         </View>
