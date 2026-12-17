@@ -74,3 +74,95 @@ export function registerPaperAssessments(api:Api) {
     return c.json({ok:true},200);
   });
 }
+
+export function buildWrittenGuidanceHint(responseText: string, answerParts: Array<[string, string[]]>, checkedCount: number) {
+  const totalParts = answerParts.reduce((sum, [, lines]) => sum + Math.max(lines.length, 1), 0);
+  const wordCount = responseText.trim() ? responseText.trim().split(/\s+/).length : 0;
+  const tips: string[] = [];
+  if (wordCount === 0) {
+    tips.push("Guidance: Write your full step-by-step working before checking the marking scheme.");
+  } else if (wordCount < 15) {
+    tips.push("Guidance: Your answer is brief — check whether you stated all intermediate equations, units, and final numerical values.");
+  } else {
+    tips.push("Guidance: Compare each step of your working against the marking-scheme criteria below and verify SI units.");
+  }
+  if (totalParts > 0 && checkedCount < totalParts) {
+    tips.push(`Guidance: You matched ${checkedCount} of ${totalParts} marking-scheme points; review the unchecked subparts for missed marks.`);
+  }
+  return tips.join(" ");
+}
+
+export function registerWrittenFeedback(api: Api) {
+  api.openapi(createRoute({
+    method: "get",
+    path: "/attempts/{id}/written/feedback",
+    security: [{ cookie: [] }],
+    request: { params },
+    responses: response(z.object({
+      items: z.array(z.object({
+        question_id: z.string(),
+        self_score: z.number(),
+        max_score: z.number(),
+        checked_criteria: z.array(z.string()),
+        ai_hint: z.string().nullable(),
+        guidance_note: z.string().nullable(),
+      })),
+    })),
+  }), async (c) => {
+    const user = await student(c.env, c.req.raw.headers);
+    const attemptId = c.req.valid("param").id;
+    const rowsResult = await c.env.DB.prepare(
+      "SELECT question_id, self_score, max_score, checked_criteria, ai_hint, guidance_note FROM written_feedback WHERE attempt_id=? AND user_id=?",
+    ).bind(attemptId, user.id).all<{
+      question_id: string; self_score: number; max_score: number;
+      checked_criteria: string; ai_hint: string | null; guidance_note: string | null;
+    }>();
+    return c.json({
+      items: rowsResult.results.map((r) => ({
+        ...r,
+        checked_criteria: JSON.parse(r.checked_criteria) as string[],
+      })),
+    }, 200);
+  });
+
+  api.openapi(createRoute({
+    method: "post",
+    path: "/attempts/{id}/written/feedback",
+    security: [{ cookie: [] }],
+    request: {
+      params,
+      body: body(z.object({
+        question: id,
+        selfScore: z.number().min(0).max(100),
+        maxScore: z.number().min(1).max(100),
+        checkedCriteria: z.array(z.string().max(120)).max(50),
+        responseText: z.string().max(12000).default(""),
+        answerParts: z.array(z.tuple([z.string(), z.array(z.string())])).default([]),
+      })),
+    },
+    responses: response(z.object({
+      ok: z.boolean(),
+      aiHint: z.string(),
+      guidanceLabel: z.string(),
+    })),
+  }), async (c) => {
+    const user = await student(c.env, c.req.raw.headers);
+    const attemptId = c.req.valid("param").id;
+    const { question, selfScore, maxScore, checkedCriteria, responseText, answerParts } = c.req.valid("json");
+    const aiHint = buildWrittenGuidanceHint(responseText, answerParts, checkedCriteria.length);
+    const guidanceLabel = "Self-marking guidance only — not an official Department of Examinations score.";
+
+    await c.env.DB.prepare(
+      `INSERT INTO written_feedback(id, attempt_id, user_id, question_id, self_score, max_score, checked_criteria, ai_hint, guidance_note)
+       VALUES(?,?,?,?,?,?,?,?,?)
+       ON CONFLICT(attempt_id, question_id, user_id) DO UPDATE SET
+         self_score=excluded.self_score, max_score=excluded.max_score, checked_criteria=excluded.checked_criteria,
+         ai_hint=excluded.ai_hint, guidance_note=excluded.guidance_note, updated_at=CURRENT_TIMESTAMP`,
+    ).bind(
+      crypto.randomUUID(), attemptId, user.id, question, selfScore, maxScore,
+      JSON.stringify(checkedCriteria), aiHint, guidanceLabel,
+    ).run();
+
+    return c.json({ ok: true, aiHint, guidanceLabel }, 200);
+  });
+}

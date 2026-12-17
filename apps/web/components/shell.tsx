@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
 import { Dialog } from "radix-ui";
-import { ArrowDownRight, ArrowRight, BookOpen, CalendarDays, ChevronRight, CircleHelp, ClipboardCheck, Compass, Layers3, LayoutDashboard, LibraryBig, Menu, NotebookPen, Search, Settings2, Sparkles, Timer, X } from "lucide-react";
+import { ArrowDownRight, ArrowRight, Award, BookOpen, Calculator, CalendarClock, CalendarDays, ChevronRight, CircleHelp, ClipboardCheck, Compass, FlaskConical, Languages, Layers3, LayoutDashboard, LibraryBig, Menu, NotebookPen, Search, Settings2, Sparkles, Target, Timer, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { api } from "@/lib/api";
 import { useStudent } from "@/lib/queries";
@@ -27,7 +27,15 @@ const sections = [
   ] },
   { label: "PLAN", links: [
     { label: "Study planner", href: "/study/planner", icon: CalendarDays },
+    { label: "Exam logistics", href: "/study/logistics", icon: CalendarClock },
+    { label: "Admissions & Z-score", href: "/study/admissions", icon: Calculator },
     { label: "Settings", href: "/study/settings", icon: Settings2 },
+  ] },
+  { label: "TOOLS & GUIDES", links: [
+    { label: "Topic question bank", href: "/study/topic-bank", icon: Target },
+    { label: "Live mock exams", href: "/study/mocks", icon: Award },
+    { label: "Trilingual glossary", href: "/study/glossary", icon: Languages },
+    { label: "Practicals & sheets", href: "/study/practicals", icon: FlaskConical },
   ] },
 ];
 

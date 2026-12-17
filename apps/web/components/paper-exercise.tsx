@@ -308,6 +308,7 @@ export function PaperExercise({paper,items,locked = false,busy = false,finished 
         {(active.response || active.sketch?.length) && !dirty && <small role="status" className="pp-saved"><Check size={14} />Response saved</small>}
       </div>}
       {!onWrite && <p className="muted pp-written-note">{structure ? "Answers are saved on this device as you type. Compare them with the marking scheme to self-review." : "Use the printed subpart labels to review your working. Written responses are for self-review."}</p>}
+      {(practice || finished) && <WrittenRubricGuidance questionNumber={number} responseText={finished ? active.response ?? "" : draft.text} answerParts={active.answerParts ?? []} />}
     </div> : <fieldset disabled={!enabled} className="pp-answer">
       <legend>Your answer</legend>
       <div className={`past-paper-choices pp-choices${transcription?.choices || choiceLabels || active.choiceRegions ? " pp-transcribed-choices" : ""}`}>{[0,1,2,3,4].map(choice => {
@@ -479,6 +480,49 @@ export function PaperExercise({paper,items,locked = false,busy = false,finished 
       {keys}
       {startOver}
     </aside>
+  </div>;
+}
+
+function WrittenRubricGuidance({ questionNumber, responseText, answerParts }: {
+  questionNumber: number;
+  responseText: string;
+  answerParts: AnswerParts;
+}) {
+  const criteria = answerParts.flatMap(([label, lines]) =>
+    lines.length ? lines.map((line, idx) => ({ id: `${label}:${idx}`, text: `${label}: ${line}` })) : [{ id: label, text: label }],
+  );
+  const [checked, setChecked] = useState<Record<string, boolean>>({});
+  const checkedCount = Object.values(checked).filter(Boolean).length;
+  const wordCount = responseText.trim() ? responseText.trim().split(/\s+/).length : 0;
+
+  const hint = wordCount === 0
+    ? "Guidance: Draft your working above first, then tick each marking-scheme criterion you satisfied."
+    : wordCount < 15
+      ? "Guidance: Your response is brief — verify you included intermediate equations, SI units, and final values."
+      : criteria.length > 0 && checkedCount < criteria.length
+        ? `Guidance: You checked ${checkedCount} of ${criteria.length} marking-scheme points. Review unchecked subparts for missed method/accuracy marks.`
+        : "Guidance: All listed marking-scheme checkpoints are ticked. Double-check units and significant figures.";
+
+  return <div className="panel stack" aria-label={`Self-marking rubric for Question ${questionNumber}`}>
+    <div className="actions" style={{ justifyContent: "space-between" }}>
+      <strong>Rubric Self-Marking (Guidance Only)</strong>
+      {criteria.length > 0 && <span className="mode-tag">{checkedCount}/{criteria.length} points</span>}
+    </div>
+    <small className="muted">Self-marking guidance only — not an official Department of Examinations score.</small>
+    {criteria.length > 0 ? (
+      <div className="stack">
+        {criteria.map((c) => (
+          <label key={c.id} className="actions" style={{ alignItems: "flex-start", gap: 8 }}>
+            <input type="checkbox" checked={Boolean(checked[c.id])}
+              onChange={(e) => setChecked((prev) => ({ ...prev, [c.id]: e.target.checked }))} />
+            <span>{c.text}</span>
+          </label>
+        ))}
+      </div>
+    ) : (
+      <small className="muted">No itemized marking-scheme checkpoints loaded for this question; use the linked marking scheme PDF to self-review.</small>
+    )}
+    <p className="muted">{hint}</p>
   </div>;
 }
 

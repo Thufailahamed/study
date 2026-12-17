@@ -105,6 +105,22 @@ export function registerPapers(api: Api) {
     return c.json(facets, 200);
   });
 
+  api.openapi(createRoute({ method: "get", path: "/papers/downloaded", responses: response(z.object({
+    items: z.array(z.object({
+      id: z.string(), filename: z.string(), relative_path: z.string(),
+      subject_id: z.string(), medium: z.string(), year: z.number(),
+      kind: z.string(), sha256: z.string(), bytes: z.number(),
+    })),
+  })) }), async (c) => {
+    const result = await c.env.DB.prepare(
+      "SELECT id, filename, relative_path, subject_id, medium, year, kind, sha256, bytes FROM downloaded_paper ORDER BY year DESC, filename ASC",
+    ).all<{
+      id: string; filename: string; relative_path: string; subject_id: string;
+      medium: string; year: number; kind: string; sha256: string; bytes: number;
+    }>();
+    return c.json({ items: result.results }, 200);
+  });
+
   api.openapi(createRoute({ method: "get", path: "/papers/{id}", request: { params: z.object({ id: z.string().min(1).max(100) }) },
     responses: response(paperSchema) }), (c) => {
     const paper = byId.get(c.req.valid("param").id);
